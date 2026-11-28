@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-28T08:25:48.441Z",
+  "at": "2026-11-28T15:38:55.429Z",
   "exitCode": 0,
-  "elapsedSec": 85,
-  "newMatches": 37,
-  "total": 37,
-  "scanned": 292,
+  "elapsedSec": 120,
+  "newMatches": 32,
+  "total": 32,
+  "scanned": 289,
   "perQuery": {
     "machine learning": 50,
     "artificial intelligence": 50,
@@ -13,10 +13,10 @@
     "computer vision": 50,
     "research scientist": 50,
     "quantitative": 50,
-    "quant trading": 9,
+    "quant trading": 8,
     "algorithmic trading": 14
   },
   "loginWall": false,
-  "lastOkAt": "2026-11-28T08:25:48.441Z",
+  "lastOkAt": "2026-11-28T15:38:55.429Z",
   "mode": "handshake-own-session"
 }
