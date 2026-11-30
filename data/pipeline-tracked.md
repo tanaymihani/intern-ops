@@ -798,4 +798,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004 | SambaNova | Machine Learning Engineer Intern | Austin, Texas, United States; San Jose, California, United States | posted: 2026-11-25
 
+- [ ] https://bmo.wd3.myworkdayjobs.com/external/job/New-York-NY-USA/Global-Markets-Summer-Analyst-2028-Internship---New-York_R260032927 | Bmo | Global Markets Summer Analyst 2028 Internship - New York | New York, NY, USA | posted: 2026-11-30
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8414710 | Waymo | 2027 Summer Intern, PhD, Generative Sensor Simulation | Mountain View, California, United States | posted: 2026-11-30
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8418200 | Waymo | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA, USA | posted: 2026-11-30
+
 ## Processed
