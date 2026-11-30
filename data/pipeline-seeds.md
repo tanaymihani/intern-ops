@@ -179,4 +179,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e | base-power | Quantitative Developer Intern | Austin, TX | posted: 2026-11-25
 
+- [ ] https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a | cocodelivery | ML Engineer Internship | LA | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58 | standinsurance | Applied Science Software Engineering Intern, Summer 2027 | San Francisco | posted: 2026-11-30
+
 ## Processed
