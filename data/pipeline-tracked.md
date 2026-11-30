@@ -802,4 +802,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.withwaymo.com/jobs?gh_jid=8414710 | Waymo | 2027 Summer Intern, PhD, Generative Sensor Simulation | Mountain View, California, United States | posted: 2026-11-30
 - [ ] https://careers.withwaymo.com/jobs?gh_jid=8418200 | Waymo | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA, USA | posted: 2026-11-30
 
+- [ ] https://bmo.wd3.myworkdayjobs.com/external/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926-1 | Bmo | Global Markets Technical Summer Analyst 2028 Internship - New York | New York, NY, USA | posted: 2026-11-30
+
 ## Processed
