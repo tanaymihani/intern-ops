@@ -299,3 +299,6 @@
 - [ ] https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434 | contoro | Robotics Software Engineer Intern, Autonomy \[Automation\] | Austin, TX | posted: 2026-11-23
 
 - [ ] https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7 | illumio | AI-Based Scale & Performance Test Automation Intern | Sunnyvale, California - HQ | posted: 2026-11-24
+
+- [ ] https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a | cocodelivery | ML Engineer Internship | LA | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58 | standinsurance | Applied Science Software Engineering Intern, Summer 2027 | San Francisco | posted: 2026-11-30
