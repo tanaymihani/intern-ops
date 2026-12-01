@@ -1,19 +1,20 @@
 {
-  "at": "2026-12-01T15:40:05.839Z",
+  "at": "2026-12-01T18:04:07.192Z",
   "exitCode": 0,
-  "elapsedSec": 163,
-  "newMatches": 58,
-  "total": 2094,
+  "elapsedSec": 127,
+  "newMatches": 33,
+  "total": 2095,
+  "blocked": "LinkedIn blocked (429)",
   "errors": 0,
   "days": 2,
-  "queries": 6,
+  "queries": 3,
   "batch": [
-    "data science co-op",
-    "quantitative research intern",
-    "quantitative trading intern",
-    "quantitative developer intern",
-    "quantitative analyst intern",
-    "quant intern"
+    "trading intern",
+    "algorithmic trading intern",
+    "quant co-op",
+    "machine learning intern",
+    "machine learning engineer intern",
+    "AI engineer intern"
   ],
   "mode": "linkedin-guest-search"
 }
