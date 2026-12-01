@@ -808,4 +808,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d | Zoox | PhD Data Scientist Intern \[Summer 2027\] | Foster City, CA; Boston, MA | posted: 2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6275128004 | Snorkel AI | Research Internship — Open Benchmarks Red Team | San Francisco, CA (Hybrid) | posted: 2026-12-01
+
 ## Processed
