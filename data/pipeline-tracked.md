@@ -810,4 +810,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6275128004 | Snorkel AI | Research Internship — Open Benchmarks Red Team | San Francisco, CA (Hybrid) | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6275141004 | Snorkel AI | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | posted: 2026-12-01
+
 ## Processed
