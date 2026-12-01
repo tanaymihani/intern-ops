@@ -814,4 +814,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d | Wayve | Intern, Spatial AI | Vancouver, Canada · Sunnyvale, California USA · Sunnyvale · United States | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006 | SharkNinja | Applied AI & Analytics Intern | Needham, MA, United States | posted: 2026-12-01
+
 ## Processed
