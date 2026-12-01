@@ -806,4 +806,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/solidigm/744000164417609 | Solidigm | AI Software Engineer Intern | San Jose, CA, United States | posted: 2026-11-30
 
+- [ ] https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d | Zoox | PhD Data Scientist Intern \[Summer 2027\] | Foster City, CA; Boston, MA | posted: 2026-11-30
+
 ## Processed
