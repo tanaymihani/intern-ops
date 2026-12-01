@@ -818,4 +818,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6275583004 | Snorkel AI | Research Internship — Frontier Benchmarks & Environments | San Francisco, CA (Hybrid) | posted: 2026-12-01
 
+- [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-AI-Platform-Engineering-Internship_REQ383829 | Tmobile | Summer 2027 AI Platform Engineering Internship | 2 Locations | posted: 2026-12-01
+
 ## Processed
