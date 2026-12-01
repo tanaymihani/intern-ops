@@ -816,4 +816,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006 | SharkNinja | Applied AI & Analytics Intern | Needham, MA, United States | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6275583004 | Snorkel AI | Research Internship — Frontier Benchmarks & Environments | San Francisco, CA (Hybrid) | posted: 2026-12-01
+
 ## Processed
