@@ -1,22 +1,22 @@
 {
-  "at": "2026-12-01T10:21:02.882Z",
+  "at": "2026-12-01T17:34:41.378Z",
   "exitCode": 0,
-  "elapsedSec": 100,
+  "elapsedSec": 108,
   "newMatches": 32,
   "total": 32,
-  "scanned": 267,
+  "scanned": 279,
   "perQuery": {
     "machine learning": 24,
     "artificial intelligence": 50,
-    "data science": 49,
+    "data science": 50,
     "deep learning": 50,
     "computer vision": 50,
     "research scientist": 50,
     "quantitative": 50,
-    "quant trading": 7,
-    "algorithmic trading": 13
+    "quant trading": 8,
+    "algorithmic trading": 15
   },
   "loginWall": false,
-  "lastOkAt": "2026-12-01T10:21:02.882Z",
+  "lastOkAt": "2026-12-01T17:34:41.378Z",
   "mode": "handshake-own-session"
 }
