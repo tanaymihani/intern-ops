@@ -804,4 +804,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bmo.wd3.myworkdayjobs.com/external/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926-1 | Bmo | Global Markets Technical Summer Analyst 2028 Internship - New York | New York, NY, USA | posted: 2026-11-30
 
+- [ ] https://jobs.smartrecruiters.com/solidigm/744000164417609 | Solidigm | AI Software Engineer Intern | San Jose, CA, United States | posted: 2026-11-30
+
 ## Processed
