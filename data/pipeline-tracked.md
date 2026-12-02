@@ -820,4 +820,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-AI-Platform-Engineering-Internship_REQ383829 | Tmobile | Summer 2027 AI Platform Engineering Internship | 2 Locations | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6277005004 | Snorkel AI | Research Internship — RL | San Francisco, CA (Hybrid) | posted: 2026-12-02
+
 ## Processed
