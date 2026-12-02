@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-02T08:34:08.256Z",
+  "at": "2026-12-02T10:45:37.748Z",
   "exitCode": 0,
-  "elapsedSec": 101,
-  "newMatches": 24,
-  "total": 2109,
+  "elapsedSec": 104,
+  "newMatches": 10,
+  "total": 2105,
   "blocked": "LinkedIn blocked (429)",
   "errors": 0,
   "days": 2,
   "queries": 1,
   "batch": [
-    "quant intern",
     "trading intern",
     "algorithmic trading intern",
     "quant co-op",
     "machine learning intern",
-    "machine learning engineer intern"
+    "machine learning engineer intern",
+    "AI engineer intern"
   ],
   "mode": "linkedin-guest-search"
 }
