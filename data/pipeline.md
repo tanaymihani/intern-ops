@@ -304,3 +304,7 @@
 - [ ] https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58 | standinsurance | Applied Science Software Engineering Intern, Summer 2027 | San Francisco | posted: 2026-11-30
 
 - [ ] https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d | zoox | PhD Data Scientist Intern \[Summer 2027\] | Foster City, CA; Boston, MA | posted: 2026-11-30
+
+- [ ] https://www.calicolabs.com/careers/?gh_jid=8967962002 | Calico | Intern, Machine Learning for Molecule Design (MS or PhD) | South San Francisco, CA | posted: 2026-12-02
+- [ ] https://www.calicolabs.com/careers/?gh_jid=8967959002 | Calico | Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD) | South San Francisco, CA | posted: 2026-12-02
+- [ ] https://www.calicolabs.com/careers/?gh_jid=8967953002 | Calico | Intern, Machine Learning and Genomics (MS or PhD) | South San Francisco, CA | posted: 2026-12-02
