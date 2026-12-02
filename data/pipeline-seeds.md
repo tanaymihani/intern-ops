@@ -188,4 +188,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.calicolabs.com/careers/?gh_jid=8967959002 | Calico | Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD) | South San Francisco, CA | posted: 2026-12-02
 - [ ] https://www.calicolabs.com/careers/?gh_jid=8967953002 | Calico | Intern, Machine Learning and Genomics (MS or PhD) | South San Francisco, CA | posted: 2026-12-02
 
+- [ ] https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006 | SharkNinja | Applied AI & Analytics Intern | Needham, MA, United States | posted: 2026-12-01
+
 ## Processed
