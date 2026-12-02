@@ -822,4 +822,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/snorkelai/jobs/6277005004 | Snorkel AI | Research Internship — RL | San Francisco, CA (Hybrid) | posted: 2026-12-02
 
+- [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002 | Samsung Research America Internship | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, New Jersey, United States | posted: 2026-12-02
+
 ## Processed
