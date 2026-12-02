@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-02T00:47:50.292Z",
+  "at": "2026-12-02T03:30:23.201Z",
   "exitCode": 0,
-  "elapsedSec": 90,
-  "newMatches": 37,
-  "total": 37,
-  "scanned": 294,
+  "elapsedSec": 86,
+  "newMatches": 36,
+  "total": 36,
+  "scanned": 297,
   "perQuery": {
     "machine learning": 49,
     "artificial intelligence": 50,
@@ -17,6 +17,6 @@
     "algorithmic trading": 15
   },
   "loginWall": false,
-  "lastOkAt": "2026-12-02T00:47:50.292Z",
+  "lastOkAt": "2026-12-02T03:30:23.201Z",
   "mode": "handshake-own-session"
 }
