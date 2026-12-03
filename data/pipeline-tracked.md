@@ -824,4 +824,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002 | Samsung Research America Internship | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, New Jersey, United States | posted: 2026-12-02
 
+- [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028 | Tmobile | Summer 2027 Data Science Internship | 2 Locations | posted: 2026-12-03
+
 ## Processed
