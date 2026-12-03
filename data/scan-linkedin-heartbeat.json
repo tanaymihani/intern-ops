@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-03T01:14:16.993Z",
+  "at": "2026-12-03T03:40:20.178Z",
   "exitCode": 0,
-  "elapsedSec": 66,
-  "newMatches": 108,
-  "total": 2130,
+  "elapsedSec": 62,
+  "newMatches": 120,
+  "total": 2128,
   "errors": 0,
   "days": 2,
   "queries": 6,
   "batch": [
-    "algorithmic trading intern",
-    "quant co-op",
-    "machine learning intern",
-    "machine learning engineer intern",
-    "AI engineer intern",
-    "artificial intelligence intern"
+    "AI research intern",
+    "data science intern",
+    "data scientist intern",
+    "deep learning intern",
+    "computer vision intern",
+    "NLP intern"
   ],
   "mode": "linkedin-guest-search"
 }
