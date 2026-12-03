@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-03T04:56:54.292Z",
+  "at": "2026-12-03T05:34:58.924Z",
   "exitCode": 0,
-  "elapsedSec": 1,
-  "newMatches": 73,
+  "elapsedSec": 2,
+  "newMatches": 72,
   "counts": {
     "janestreet": 34,
     "sig": 32,
-    "deshaw": 7
+    "deshaw": 6
   },
   "errors": {},
   "mode": "quant-firm-sites"
