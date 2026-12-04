@@ -470,4 +470,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909 | roche | 2027 Summer Intern - AI for Drug Discovery | South San Francisco | posted: 2026-11-24
 
+- [ ] https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331 | swib | Data Scientist Intern | Madison Wisconsin | posted: 2026-12-02
+
 ## Processed
