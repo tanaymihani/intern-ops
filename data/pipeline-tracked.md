@@ -826,4 +826,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028 | Tmobile | Summer 2027 Data Science Internship | 2 Locations | posted: 2026-12-03
 
+- [ ] https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | London · Yerevan · Armenia · Austin · United States | posted: 2026-12-04
+
 ## Processed
