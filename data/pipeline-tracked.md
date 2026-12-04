@@ -830,4 +830,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364 | Tmobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | posted: 2026-12-04
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048 | General Motors | 2027 Summer Intern - AI Acceleration Engineering | Warren, Michigan, United States of America | posted: 2026-12-04
+
 ## Processed
