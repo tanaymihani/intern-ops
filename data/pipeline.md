@@ -310,3 +310,5 @@
 - [ ] https://www.calicolabs.com/careers/?gh_jid=8967953002 | Calico | Intern, Machine Learning and Genomics (MS or PhD) | South San Francisco, CA | posted: 2026-12-02
 
 - [ ] https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8 | teza-technologies | Teza 2027 "Quantitative Research" Internship | London · Yerevan · Armenia · Austin · United States | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3 | rescale | Intern - Agentic AI Solutions | Remote (United States) | posted: 2026-12-04
