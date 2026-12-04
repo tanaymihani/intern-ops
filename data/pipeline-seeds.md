@@ -190,4 +190,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006 | SharkNinja | Applied AI & Analytics Intern | Needham, MA, United States | posted: 2026-12-01
 
+- [ ] https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3 | rescale | Intern - Agentic AI Solutions | Remote (United States) | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8 | teza-technologies | Teza 2027 "Quantitative Research" Internship | London · Yerevan · Armenia · Austin · United States | posted: 2026-12-04
+
 ## Processed
