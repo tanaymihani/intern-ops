@@ -832,4 +832,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048 | General Motors | 2027 Summer Intern - AI Acceleration Engineering | Warren, Michigan, United States of America | posted: 2026-12-04
 
+- [ ] https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006 | Gelber Group | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | posted: 2026-12-04
+
 ## Processed
