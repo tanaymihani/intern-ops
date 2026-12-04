@@ -312,3 +312,6 @@
 - [ ] https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8 | teza-technologies | Teza 2027 "Quantitative Research" Internship | London · Yerevan · Armenia · Austin · United States | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3 | rescale | Intern - Agentic AI Solutions | Remote (United States) | posted: 2026-12-04
+
+- [ ] https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56 | spotify | 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) | New York, NY | posted: 2026-11-30
+- [ ] https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94 | spotify | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | New York, NY | posted: 2026-11-30
