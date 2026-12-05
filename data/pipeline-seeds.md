@@ -197,4 +197,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56 | spotify | 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) | New York, NY | posted: 2026-11-30
 - [ ] https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94 | spotify | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | New York, NY | posted: 2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007 | DLH | AI & Technology Support Intern (Job 1552) | United States - Remote | posted: 2026-12-04
+
 ## Processed
