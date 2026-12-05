@@ -834,4 +834,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006 | Gelber Group | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | posted: 2026-12-04
 
+- [ ] https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689 | Snap | Research Intern - UMAP 2027 | Bellevue, Washington | posted: 2026-12-05
+
 ## Processed
