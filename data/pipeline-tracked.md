@@ -836,4 +836,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689 | Snap | Research Intern - UMAP 2027 | Bellevue, Washington | posted: 2026-12-05
 
+- [ ] https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851 | Amgen | Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027) | United States - Remote | posted: 2026-12-06
+
 ## Processed
