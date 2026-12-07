@@ -846,4 +846,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4538647009 | GRVTY | AI Scientist Intern | Cambridge, Massachusetts, United States | posted: 2026-12-07
 
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8458009 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | posted: 2026-12-07
+
 ## Processed
