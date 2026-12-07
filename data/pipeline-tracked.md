@@ -844,4 +844,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002 | Samsung Research America Internship | 2027 Spring/Summer Intern, Memory and Personalization | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-07
 
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4538647009 | GRVTY | AI Scientist Intern | Cambridge, Massachusetts, United States | posted: 2026-12-07
+
 ## Processed
