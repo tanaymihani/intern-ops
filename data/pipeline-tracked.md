@@ -838,4 +838,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851 | Amgen | Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027) | United States - Remote | posted: 2026-12-06
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1 | Capital One | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | posted: 2026-12-07
+
 ## Processed
