@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-07T16:06:59.334Z",
+  "at": "2026-12-07T23:20:08.534Z",
   "exitCode": 0,
-  "elapsedSec": 22,
-  "boards": 129,
-  "checked": 279,
-  "newlyClosed": 0,
-  "totalClosed": 96,
-  "errors": 3,
+  "elapsedSec": 7,
+  "boards": 130,
+  "checked": 282,
+  "newlyClosed": 4,
+  "totalClosed": 100,
+  "errors": 2,
   "mode": "ats-board-liveness"
 }
