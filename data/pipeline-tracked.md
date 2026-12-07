@@ -842,4 +842,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://www.pinterestcareers.com/jobs/?gh_jid=8443043 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | posted: 2026-12-07
 
+- [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002 | Samsung Research America Internship | 2027 Spring/Summer Intern, Memory and Personalization | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-07
+
 ## Processed
