@@ -317,3 +317,5 @@
 - [ ] https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94 | spotify | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | New York, NY | posted: 2026-11-30
 
 - [ ] https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912 | rescale | Intern - Software Engineer, AI | Remote (United States) | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537 | g2 | AI Engineering Intern | Chicago, IL · Remote | posted: 2026-12-07
