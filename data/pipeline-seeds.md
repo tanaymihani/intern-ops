@@ -199,4 +199,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007 | DLH | AI & Technology Support Intern (Job 1552) | United States - Remote | posted: 2026-12-04
 
+- [ ] https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537 | g2 | AI Engineering Intern | Chicago, IL · Remote | posted: 2026-12-07
+
 ## Processed
