@@ -474,4 +474,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1 | capitalone | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | posted: 2026-12-07
 
+- [ ] https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308 | bristolmyerssquibb | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US | posted: 2026-12-07
+
 ## Processed
