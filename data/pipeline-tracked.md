@@ -854,4 +854,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Software-Tooling-Intern--AI---Developer-Productivity_R0154502 | Hitachi | Software Tooling Intern (AI & Developer Productivity | Santa Clara, California, United States | posted: 2026-12-08
 
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8464008 | Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | posted: 2026-12-08
+
 ## Processed
