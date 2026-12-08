@@ -848,4 +848,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.withwaymo.com/jobs?gh_jid=8458009 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | posted: 2026-12-07
 
+- [ ] https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478 | Amgen | Graduate Intern Computational Biology (Summer 2027) | United States - Remote | posted: 2026-12-08
+
 ## Processed
