@@ -850,4 +850,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478 | Amgen | Graduate Intern Computational Biology (Summer 2027) | United States - Remote | posted: 2026-12-08
 
+- [ ] https://jobs.smartrecruiters.com/Eurofins/744000165971955 | Eurofins | 6-month internship - AI & Software Engineering | Nantes, Pays de la Loire, fr | posted: 2026-12-08
+
 ## Processed
