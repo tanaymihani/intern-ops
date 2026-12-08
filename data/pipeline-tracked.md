@@ -852,4 +852,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/Eurofins/744000165971955 | Eurofins | 6-month internship - AI & Software Engineering | Nantes, Pays de la Loire, fr | posted: 2026-12-08
 
+- [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Software-Tooling-Intern--AI---Developer-Productivity_R0154502 | Hitachi | Software Tooling Intern (AI & Developer Productivity | Santa Clara, California, United States | posted: 2026-12-08
+
 ## Processed
