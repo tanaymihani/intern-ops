@@ -319,3 +319,5 @@
 - [ ] https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912 | rescale | Intern - Software Engineer, AI | Remote (United States) | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537 | g2 | AI Engineering Intern | Chicago, IL · Remote | posted: 2026-12-07
+
+- [ ] https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269 | bayesianhealth | Data Science Intern | Remote | posted: 2026-12-09
