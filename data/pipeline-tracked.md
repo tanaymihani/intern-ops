@@ -862,4 +862,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1 | Caterpillar Inc. | 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE) | 4 Locations | posted: 2026-12-09
 
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8465430 | Waymo | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California, United States | posted: 2026-12-09
+
 ## Processed
