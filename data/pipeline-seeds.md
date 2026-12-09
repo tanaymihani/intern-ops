@@ -201,4 +201,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537 | g2 | AI Engineering Intern | Chicago, IL · Remote | posted: 2026-12-07
 
+- [ ] https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269 | bayesianhealth | Data Science Intern | Remote | posted: 2026-12-09
+
 ## Processed
