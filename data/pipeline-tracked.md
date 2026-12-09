@@ -860,4 +860,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575 | General Motors | 2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | Warren, Michigan, United States of America | posted: 2026-12-09
 
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1 | Caterpillar Inc. | 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE) | 4 Locations | posted: 2026-12-09
+
 ## Processed
