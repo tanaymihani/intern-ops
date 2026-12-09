@@ -858,4 +858,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002 | Samsung Research America Internship | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-09
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575 | General Motors | 2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | Warren, Michigan, United States of America | posted: 2026-12-09
+
 ## Processed
