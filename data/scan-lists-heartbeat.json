@@ -1,17 +1,15 @@
 {
-  "at": "2026-12-09T08:54:58.056Z",
+  "at": "2026-12-09T09:31:43.928Z",
   "exitCode": 0,
-  "elapsedSec": 122,
-  "newMatches": 2745,
+  "elapsedSec": 5,
+  "newMatches": 2743,
   "counts": {
-    "simplify": 1344,
+    "simplify": 1342,
     "cscareers": 579,
     "speedyapply": 708,
     "nwquant": 71,
     "jrlist": 43
   },
-  "errors": {
-    "simplify": "This operation was aborted"
-  },
+  "errors": {},
   "mode": "curated-github-lists"
 }
