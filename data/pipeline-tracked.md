@@ -864,4 +864,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.withwaymo.com/jobs?gh_jid=8465430 | Waymo | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California, United States | posted: 2026-12-09
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068 | Hewlett Packard Enterprise | AI Efficiency Intern | San Jose, California, United States of America | posted: 2026-12-10
+
 ## Processed
