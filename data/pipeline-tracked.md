@@ -872,4 +872,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f | Basecamp Research | AI for Biology Fellowship Program | Boston | posted: 2026-12-10
 
+- [ ] https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852 | General Dynamics Information Technology | Summer 2027 Artificial Intelligence/Machine Learning Associate Internship | USA VA Chantilly | posted: 2026-12-10
+- [ ] https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275 | General Dynamics Information Technology | 2027 Summer Intern - Defense Angencies (AI/ML) | USA VA Falls Church | posted: 2026-12-10
+
 ## Processed
