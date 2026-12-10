@@ -870,4 +870,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002 | Samsung Research America Internship | 2027 Summer Intern, Software Engineer, Knox Security | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-10
 
+- [ ] https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f | Basecamp Research | AI for Biology Fellowship Program | Boston | posted: 2026-12-10
+
 ## Processed
