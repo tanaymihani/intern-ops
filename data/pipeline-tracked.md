@@ -866,4 +866,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068 | Hewlett Packard Enterprise | AI Efficiency Intern | San Jose, California, United States of America | posted: 2026-12-10
 
+- [ ] https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb | Humble Robotics | Autonomy Engineer, Data - 2027 Internship | San Francisco | posted: 2026-12-10
+
 ## Processed
