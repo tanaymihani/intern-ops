@@ -883,4 +883,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121 | CME Group | Applied AI Research Internship - Year Round | Chicago - 20 S. Wacker | posted: 2026-12-11
 
+- [ ] https://job-boards.greenhouse.io/truveta/jobs/6290567004 | Truveta | ML PhD Intern - LLMs & Generative AI | Seattle, WA | posted: 2026-12-11
+
 ## Processed
