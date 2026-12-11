@@ -879,4 +879,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8448489 | Planet | Intern, Software Engineer - Enterprise AI | San Francisco, CA | posted: 2026-12-11
 
+- [ ] https://assurant.wd1.myworkdayjobs.com/assurant_careers/job/Atlanta-GA/XMLNAME-2027-Summer-Intern--Digital---AI-Transformation-Intern_R-116556 | Assurant | 2027 Summer Intern: Digital & AI Transformation Intern | Atlanta, GA | posted: 2026-12-11
+
 ## Processed
