@@ -885,4 +885,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/truveta/jobs/6290567004 | Truveta | ML PhD Intern - LLMs & Generative AI | Seattle, WA | posted: 2026-12-11
 
+- [ ] https://job-boards.greenhouse.io/cssmerge/jobs/8982022002 | ATOMS Careers page | AI Research Intern (PhD) | San Francisco, CA | posted: 2026-12-11
+- [ ] https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1 | General Dynamics Information Technology | Summer 2027 Artificial Intelligence / Software Developer Internship | USA VA Sterling | posted: 2026-12-11
+
 ## Processed
