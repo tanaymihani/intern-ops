@@ -877,4 +877,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://astrazeneca.wd3.myworkdayjobs.com/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331 | AstraZeneca | Process Development AI & Data Science Engineering Intern | US – Santa Monica Colorado Avenue – CA | posted: 2026-12-10
 
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8448489 | Planet | Intern, Software Engineer - Enterprise AI | San Francisco, CA | posted: 2026-12-11
+
 ## Processed
