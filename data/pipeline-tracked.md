@@ -881,4 +881,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://assurant.wd1.myworkdayjobs.com/assurant_careers/job/Atlanta-GA/XMLNAME-2027-Summer-Intern--Digital---AI-Transformation-Intern_R-116556 | Assurant | 2027 Summer Intern: Digital & AI Transformation Intern | Atlanta, GA | posted: 2026-12-11
 
+- [ ] https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121 | CME Group | Applied AI Research Internship - Year Round | Chicago - 20 S. Wacker | posted: 2026-12-11
+
 ## Processed
