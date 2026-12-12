@@ -888,4 +888,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/cssmerge/jobs/8982022002 | ATOMS Careers page | AI Research Intern (PhD) | San Francisco, CA | posted: 2026-12-11
 - [ ] https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1 | General Dynamics Information Technology | Summer 2027 Artificial Intelligence / Software Developer Internship | USA VA Sterling | posted: 2026-12-11
 
+- [ ] https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | USA VA Falls Church | posted: 2026-12-12
+
 ## Processed
