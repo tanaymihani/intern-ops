@@ -478,4 +478,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1 | baxter | Intern - Data Science | Round Lake, Illinois | posted: 2026-12-08
 
+- [ ] https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664 | bristolmyerssquibb | Data Science Intern (MS/PhD)-Summer 2027 | Remote - United States - US | posted: 2026-12-12
+
 ## Processed
