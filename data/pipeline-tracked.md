@@ -894,4 +894,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e | Mistral AI | Applied Scientist (Internship) | San Francisco · Palo Alto · United States · New York | posted: 2026-12-14
 
+- [ ] https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639 | Skydio | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States | posted: 2026-12-14
+- [ ] https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1 | CIBC | 2027 Summer Intern Data Science and Reporting | Chicago, IL | posted: 2026-12-14
+
 ## Processed
