@@ -890,4 +890,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | USA VA Falls Church | posted: 2026-12-12
 
+- [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324 | Statestreet | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | Boston, Massachusetts | posted: 2026-12-14
+
 ## Processed
