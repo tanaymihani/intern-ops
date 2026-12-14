@@ -892,4 +892,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324 | Statestreet | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | Boston, Massachusetts | posted: 2026-12-14
 
+- [ ] https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e | Mistral AI | Applied Scientist (Internship) | San Francisco · Palo Alto · United States · New York | posted: 2026-12-14
+
 ## Processed
