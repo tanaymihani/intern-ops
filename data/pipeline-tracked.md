@@ -897,4 +897,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639 | Skydio | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States | posted: 2026-12-14
 - [ ] https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1 | CIBC | 2027 Summer Intern Data Science and Reporting | Chicago, IL | posted: 2026-12-14
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1 | Salesforce | Summer 2027 Intern - AI Builder | New York - New York | posted: 2026-12-14
+
 ## Processed
