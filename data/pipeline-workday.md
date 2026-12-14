@@ -483,4 +483,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293 | salesforce | Summer 2027 Intern - AI Builder | New York - New York | posted: 2026-12-14
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1 | salesforce | Summer 2027 Intern - AI Builder | New York - New York | posted: 2026-12-14
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1 | salesforce | Summer 2027 Intern - AI Builder | New York - New York | posted: 2026-12-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300 | salesforce | Summer 2027 Intern - AI Builder | New York - New York | posted: 2026-12-14
+
 ## Processed
