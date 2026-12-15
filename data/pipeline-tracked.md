@@ -907,4 +907,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815 | Fannie Mae | Campus – Data Science Intern (Analytics & Modeling Program) | Washington, DC | posted: 2026-12-15
 
+- [ ] https://instacart.careers/job/?gh_jid=8487902 | Instacart | Machine Learning Engineer, PhD Intern | United States - Remote | posted: 2026-12-15
+- [ ] https://instacart.careers/job/?gh_jid=8487972 | Instacart | Machine Learning PhD Intern, Economics | United States - Remote | posted: 2026-12-15
+
 ## Processed
