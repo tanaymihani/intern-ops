@@ -903,4 +903,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52 | Skydio | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States | posted: 2026-12-15
 
+- [ ] https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f | Silna | Applied AI Engineer Intern | NYC | posted: 2026-12-15
+
 ## Processed
