@@ -901,4 +901,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541 | Workday (Early Career) | Data Scientist Intern | USA, CA, Pleasanton | posted: 2026-12-15
 
+- [ ] https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52 | Skydio | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States | posted: 2026-12-15
+
 ## Processed
