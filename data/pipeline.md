@@ -321,3 +321,5 @@
 - [ ] https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537 | g2 | AI Engineering Intern | Chicago, IL · Remote | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269 | bayesianhealth | Data Science Intern | Remote | posted: 2026-12-09
+
+- [ ] https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d | esrtreit | AI Intern | New York, New York, United States | posted: 2026-12-15
