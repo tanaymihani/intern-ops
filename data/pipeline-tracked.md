@@ -905,4 +905,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f | Silna | Applied AI Engineer Intern | NYC | posted: 2026-12-15
 
+- [ ] https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815 | Fannie Mae | Campus – Data Science Intern (Analytics & Modeling Program) | Washington, DC | posted: 2026-12-15
+
 ## Processed
