@@ -203,4 +203,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269 | bayesianhealth | Data Science Intern | Remote | posted: 2026-12-09
 
+- [ ] https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d | esrtreit | AI Intern | New York, New York, United States | posted: 2026-12-15
+
 ## Processed
