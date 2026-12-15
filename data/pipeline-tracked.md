@@ -899,4 +899,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1 | Salesforce | Summer 2027 Intern - AI Builder | New York - New York | posted: 2026-12-14
 
+- [ ] https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541 | Workday (Early Career) | Data Scientist Intern | USA, CA, Pleasanton | posted: 2026-12-15
+
 ## Processed
