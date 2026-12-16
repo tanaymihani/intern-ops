@@ -910,4 +910,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://instacart.careers/job/?gh_jid=8487902 | Instacart | Machine Learning Engineer, PhD Intern | United States - Remote | posted: 2026-12-15
 - [ ] https://instacart.careers/job/?gh_jid=8487972 | Instacart | Machine Learning PhD Intern, Economics | United States - Remote | posted: 2026-12-15
 
+- [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135 | Tmobile | Summer 2027 AI Product Innovation Internship | Bellevue, Washington | posted: 2026-12-16
+
 ## Processed
