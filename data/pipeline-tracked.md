@@ -914,4 +914,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002 | Samsung Research America Internship | 2027 Summer Intern, Speech Research (ASR Interpretability) | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-16
 
+- [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002 | Samsung Research America Internship | 2027 Summer Intern, Speech Research (Voice Isolation) | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-16
+
 ## Processed
