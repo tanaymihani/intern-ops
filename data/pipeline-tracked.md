@@ -920,4 +920,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://instacart.careers/job/?gh_jid=8488275 | Instacart | Data Science PhD Intern | United States - Remote | posted: 2026-12-16
 
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8458821 | Planet | Intern, Edge AI | San Francisco, CA | posted: 2026-12-17
+
 ## Processed
