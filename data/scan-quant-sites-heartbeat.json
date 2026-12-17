@@ -1,13 +1,15 @@
 {
-  "at": "2026-12-17T15:43:55.892Z",
+  "at": "2026-12-17T16:21:40.370Z",
   "exitCode": 0,
-  "elapsedSec": 2,
+  "elapsedSec": 11,
   "newMatches": 71,
   "counts": {
     "janestreet": 34,
     "sig": 32,
     "deshaw": 5
   },
-  "errors": {},
+  "errors": {
+    "sig": "fetch failed"
+  },
   "mode": "quant-firm-sites"
 }
