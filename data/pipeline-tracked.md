@@ -922,4 +922,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8458821 | Planet | Intern, Edge AI | San Francisco, CA | posted: 2026-12-17
 
+- [ ] https://job-boards.greenhouse.io/schonfeld/jobs/8498386 | Schonfeld | 2027 Quantitative Research Intern | Greenwich, Connecticut, United States | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/schonfeld/jobs/8498389 | Schonfeld | 2027 Software Engineering Intern | Greenwich, Connecticut, United States | posted: 2026-12-17
+
 ## Processed
