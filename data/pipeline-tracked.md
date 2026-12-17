@@ -927,4 +927,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/prophet/jobs/4765482005 | Prophet | Software Engineer Intern — AI Foundry & Digital Growth | New York | posted: 2026-12-17
 
+- [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118 | Hitachi | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | posted: 2026-12-17
+
 ## Processed
