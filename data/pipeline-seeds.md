@@ -205,4 +205,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d | esrtreit | AI Intern | New York, New York, United States | posted: 2026-12-15
 
+- [ ] https://jobs.lever.co/viseven/fbc41b5c-44eb-4dcd-a826-1e462e278585 | viseven | AI Research & Enablement Intern (Learning function / part-time) | Remote, Ukraine | posted: 2026-12-17
+
 ## Processed
