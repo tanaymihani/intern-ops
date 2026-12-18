@@ -489,4 +489,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://vertexinc.wd1.myworkdayjobs.com/referrals/job/Remote-USA/AI---Automation-Intern--People---Culture_JR102890 | vertexinc | AI & Automation Intern, People + Culture | Remote USA | posted: 2026-12-15
 - [ ] https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/Remote-USA/AI---Automation-Intern--People---Culture_JR102890-1 | vertexinc | AI & Automation Intern, People + Culture | Remote USA | posted: 2026-12-15
 
+- [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329 | roche | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco | posted: 2026-12-17
+
 ## Processed
