@@ -207,4 +207,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/viseven/fbc41b5c-44eb-4dcd-a826-1e462e278585 | viseven | AI Research & Enablement Intern (Learning function / part-time) | Remote, Ukraine | posted: 2026-12-17
 
+- [ ] https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e | kira | AI Research Engineering Intern (Summer '27) | New York | posted: 2026-12-18
+
 ## Processed
