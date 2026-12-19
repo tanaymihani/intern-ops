@@ -211,4 +211,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://www.netradyne.com/company/careers?gh_jid=4763270005 | Netradyne | AI Research & Engineering Intern-1 | San Diego, California, United States | posted: 2026-12-16
 
+- [ ] https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e | exowatt | Physical Systems & AI Spring Intern (Austin) | Austin, TX; Miami, FL | posted: 2026-12-19
+
 ## Processed
