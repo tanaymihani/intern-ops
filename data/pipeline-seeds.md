@@ -209,4 +209,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e | kira | AI Research Engineering Intern (Summer '27) | New York | posted: 2026-12-18
 
+- [ ] https://www.netradyne.com/company/careers?gh_jid=4763270005 | Netradyne | AI Research & Engineering Intern-1 | San Diego, California, United States | posted: 2026-12-16
+
 ## Processed
