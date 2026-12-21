@@ -942,4 +942,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460 | Statestreet | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | 2 Locations | posted: 2026-12-21
 
+- [ ] https://motional.com/open-positions/?gh_jid=8241034003#/8241034003 | Motional | 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | posted: 2026-12-21
+
 ## Processed
