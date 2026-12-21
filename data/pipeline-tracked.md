@@ -940,4 +940,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.airbnb.com/positions/8506861?gh_jid=8506861 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | posted: 2026-12-21
 
+- [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460 | Statestreet | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | 2 Locations | posted: 2026-12-21
+
 ## Processed
