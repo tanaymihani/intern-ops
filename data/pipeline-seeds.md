@@ -213,4 +213,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e | exowatt | Physical Systems & AI Spring Intern (Austin) | Austin, TX; Miami, FL | posted: 2026-12-19
 
+- [ ] https://careers.airbnb.com/positions/8506861?gh_jid=8506861 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | posted: 2026-12-21
+
 ## Processed
