@@ -934,4 +934,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://motional.com/open-positions/?gh_jid=8240164003#/8240164003 | Motional | 2027 Research Engineering Intern – PhD – Actions (Motion Planning) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | posted: 2026-12-21
 
+- [ ] https://motional.com/open-positions/?gh_jid=8240616003#/8240616003 | Motional | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | posted: 2026-12-21
+
 ## Processed
