@@ -929,4 +929,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118 | Hitachi | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | posted: 2026-12-17
 
+- [ ] https://motional.com/open-positions/?gh_jid=8238599003#/8238599003 | Motional | 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania, United States | posted: 2026-12-21
+- [ ] https://motional.com/open-positions/?gh_jid=8238532003#/8238532003 | Motional | 2027 Research Engineering Intern – PhD – Behaviors | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | posted: 2026-12-21
+
 ## Processed
