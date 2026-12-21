@@ -944,4 +944,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://motional.com/open-positions/?gh_jid=8241034003#/8241034003 | Motional | 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | posted: 2026-12-21
 
+- [ ] https://ryder.wd5.myworkdayjobs.com/rydercareers/job/USA---Remote-FL/AI-Intern_R192323 | Ryder | AI Intern | USA - Remote FL | posted: 2026-12-21
+
 ## Processed
