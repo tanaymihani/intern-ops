@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-21T01:52:31.669Z",
+  "at": "2026-12-21T04:17:53.795Z",
   "exitCode": 0,
-  "elapsedSec": 243,
-  "newMatches": 77,
+  "elapsedSec": 152,
+  "newMatches": 51,
   "total": 2054,
   "errors": 0,
   "days": 2,
   "queries": 6,
   "batch": [
-    "generative AI intern",
-    "research scientist intern",
-    "applied scientist intern",
-    "robotics learning intern",
-    "machine learning co-op",
-    "data science co-op"
+    "quantitative research intern",
+    "quantitative trading intern",
+    "quantitative developer intern",
+    "quantitative analyst intern",
+    "quant intern",
+    "trading intern"
   ],
   "mode": "linkedin-guest-search"
 }
