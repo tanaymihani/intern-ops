@@ -946,4 +946,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://ryder.wd5.myworkdayjobs.com/rydercareers/job/USA---Remote-FL/AI-Intern_R192323 | Ryder | AI Intern | USA - Remote FL | posted: 2026-12-21
 
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8508232 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | posted: 2026-12-22
+
 ## Processed
