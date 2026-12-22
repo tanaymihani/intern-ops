@@ -215,4 +215,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.airbnb.com/positions/8506861?gh_jid=8506861 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | posted: 2026-12-21
 
+- [ ] https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27 | cobot | AI Research Engineer Intern | Seattle | posted: 2026-12-16
+
 ## Processed
