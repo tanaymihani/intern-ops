@@ -952,4 +952,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002 | Samsung Research America Internship | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4 | Silna | AI Deployment Analyst Intern | NYC | posted: 2026-12-23
+
 ## Processed
