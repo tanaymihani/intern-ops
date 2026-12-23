@@ -950,4 +950,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002 | Samsung Research America Internship | 2027 Summer Intern, Agentic Browser Research Engineer | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-23
 
+- [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002 | Samsung Research America Internship | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-23
+
 ## Processed
