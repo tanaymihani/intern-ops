@@ -948,4 +948,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.withwaymo.com/jobs?gh_jid=8508232 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | posted: 2026-12-22
 
+- [ ] https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002 | Samsung Research America Internship | 2027 Summer Intern, Agentic Browser Research Engineer | 665 Clyde Avenue, Mountain View, CA, USA | posted: 2026-12-23
+
 ## Processed
