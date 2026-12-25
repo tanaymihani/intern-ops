@@ -954,4 +954,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4 | Silna | AI Deployment Analyst Intern | NYC | posted: 2026-12-23
 
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017624281 | City of New York | Data Science Graduate Intern | New York City, NY, United States | posted: 2026-12-25
+
 ## Processed
