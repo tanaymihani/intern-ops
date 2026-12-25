@@ -1,15 +1,17 @@
 {
-  "at": "2026-12-25T05:04:25.749Z",
+  "at": "2026-12-25T05:42:10.347Z",
   "exitCode": 0,
-  "elapsedSec": 1,
-  "newMatches": 2893,
+  "elapsedSec": 2,
+  "newMatches": 2875,
   "counts": {
     "simplify": 1433,
     "cscareers": 651,
     "speedyapply": 680,
     "nwquant": 71,
-    "jrlist": 58
+    "jrlist": 40
   },
-  "errors": {},
+  "errors": {
+    "simplify": "HTTP 503 Backend.max_conn reached"
+  },
   "mode": "curated-github-lists"
 }
