@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-26T21:21:56.365Z",
+  "at": "2026-12-26T21:59:17.835Z",
   "exitCode": 0,
-  "elapsedSec": 1,
-  "newMatches": 3027,
+  "elapsedSec": 2,
+  "newMatches": 3028,
   "counts": {
     "simplify": 1538,
     "cscareers": 672,
     "speedyapply": 690,
     "nwquant": 71,
-    "jrlist": 56
+    "jrlist": 57
   },
   "errors": {},
   "mode": "curated-github-lists"
