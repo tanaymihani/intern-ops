@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-26T03:03:56.144Z",
+  "at": "2026-12-26T03:39:58.664Z",
   "exitCode": 0,
-  "elapsedSec": 0,
-  "newMatches": 2890,
+  "elapsedSec": 1,
+  "newMatches": 2925,
   "counts": {
     "simplify": 1467,
     "cscareers": 660,
     "speedyapply": 692,
     "nwquant": 71,
-    "jrlist": 0
+    "jrlist": 35
   },
   "errors": {
     "simplify": "HTTP 503 Backend.max_conn reached",
