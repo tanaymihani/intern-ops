@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-27T12:50:20.765Z",
+  "at": "2026-12-27T13:03:09.670Z",
   "exitCode": 0,
-  "elapsedSec": 157,
-  "newMatches": 99,
-  "total": 2012,
+  "elapsedSec": 249,
+  "newMatches": 103,
+  "total": 2013,
   "errors": 0,
   "days": 2,
   "queries": 6,
   "batch": [
-    "data science intern",
-    "data scientist intern",
-    "deep learning intern",
-    "computer vision intern",
-    "NLP intern",
-    "LLM intern"
+    "generative AI intern",
+    "research scientist intern",
+    "applied scientist intern",
+    "robotics learning intern",
+    "machine learning co-op",
+    "data science co-op"
   ],
   "mode": "linkedin-guest-search"
 }
