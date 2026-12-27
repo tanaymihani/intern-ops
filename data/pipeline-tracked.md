@@ -956,4 +956,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017624281 | City of New York | Data Science Graduate Intern | New York City, NY, United States | posted: 2026-12-25
 
+- [ ] https://job-boards.greenhouse.io/clear/jobs/8507036 | CLEAR - Corporate | Conversational AI & Member Experience Intern | New York, New York, United States | posted: 2026-12-27
+
 ## Processed
