@@ -958,4 +958,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/clear/jobs/8507036 | CLEAR - Corporate | Conversational AI & Member Experience Intern | New York, New York, United States | posted: 2026-12-27
 
+- [ ] https://bmo.wd3.myworkdayjobs.com/external/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1 | Bmo | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | posted: 2026-12-28
+
 ## Processed
