@@ -960,4 +960,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bmo.wd3.myworkdayjobs.com/external/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1 | Bmo | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | posted: 2026-12-28
 
+- [ ] https://job-boards.greenhouse.io/engineersgate/jobs/8521152 | Engineers Gate | Quantitative Researcher Intern | New York | posted: 2026-12-29
+
 ## Processed
