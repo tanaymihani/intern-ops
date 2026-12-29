@@ -962,4 +962,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/engineersgate/jobs/8521152 | Engineers Gate | Quantitative Researcher Intern | New York | posted: 2026-12-29
 
+- [ ] https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404 | Royal Philips | Intern – Data AI/ML Engineering – Plymouth, MN – Summer 2027 | Plymouth, Minnesota, United States | posted: 2026-12-29
+
 ## Processed
