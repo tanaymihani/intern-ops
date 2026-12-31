@@ -966,4 +966,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/glydways/jobs/5340331007 | Glydways | Autonomy Software Engineering Intern | Remote · Remote | posted: 2026-12-29
 
+- [ ] https://nuro.ai/careersitem?gh_jid=8470421 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | posted: 2026-12-31
+
 ## Processed
