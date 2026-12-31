@@ -217,4 +217,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27 | cobot | AI Research Engineer Intern | Seattle | posted: 2026-12-16
 
+- [ ] https://jobs.ashbyhq.com/0g/62bdd70b-7d42-4e81-ac97-06cc32ed4008 | 0g | AI Education & Certification Intern | Singapore · Remote | posted: 2026-12-31
+
 ## Processed
