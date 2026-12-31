@@ -333,3 +333,5 @@
 - [ ] https://careers.airbnb.com/positions/8506861?gh_jid=8506861 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | posted: 2026-12-21
 
 - [ ] https://job-boards.greenhouse.io/clear/jobs/8507036 | CLEAR - Corporate | Conversational AI & Member Experience Intern | New York, New York, United States | posted: 2026-12-27
+
+- [ ] https://jobs.ashbyhq.com/0g/62bdd70b-7d42-4e81-ac97-06cc32ed4008 | 0g | AI Education & Certification Intern | Singapore · Remote | posted: 2026-12-31
