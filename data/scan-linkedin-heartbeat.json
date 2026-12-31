@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-31T09:52:06.959Z",
-  "exitCode": 0,
-  "elapsedSec": 210,
-  "newMatches": 72,
-  "total": 1977,
+  "at": "2026-12-31T12:12:43.072Z",
+  "exitCode": 1,
+  "elapsedSec": 90,
+  "newMatches": 0,
+  "total": 1976,
   "blocked": "LinkedIn blocked (429)",
   "errors": 0,
   "days": 2,
-  "queries": 3,
+  "queries": 0,
   "batch": [
-    "artificial intelligence intern",
-    "AI research intern",
-    "data science intern",
     "data scientist intern",
     "deep learning intern",
-    "computer vision intern"
+    "computer vision intern",
+    "NLP intern",
+    "LLM intern",
+    "generative AI intern"
   ],
   "mode": "linkedin-guest-search"
 }
