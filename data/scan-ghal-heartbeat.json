@@ -1,8 +1,8 @@
 {
-  "at": "2027-01-01T19:03:36.403Z",
+  "at": "2027-01-01T19:12:00.245Z",
   "since": 4,
   "exitCode": 0,
-  "elapsedSec": 138.2,
+  "elapsedSec": 67.8,
   "incomplete": false,
   "mode": "ghal-reverse-actions",
   "ats": [
@@ -10,5 +10,5 @@
     "ashby",
     "lever"
   ],
-  "lastOkAt": "2027-01-01T19:03:36.403Z"
+  "lastOkAt": "2027-01-01T19:12:00.245Z"
 }
