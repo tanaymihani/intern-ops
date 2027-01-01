@@ -970,4 +970,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cibc.wd3.myworkdayjobs.com/search/job/New-York-NY/XMLNAME-2028-Global-Markets-Summer-Analyst_2625302-1 | CIBC | 2028 Global Markets Summer Analyst | New York, NY | posted: 2027-01-01
 
+- [ ] https://truist.wd1.myworkdayjobs.com/careers/job/New-York-NY/XMLNAME-2028-Sales---Trading-Summer-Analyst--Internship-_R0123156-1 | Truist | 2028 Sales & Trading Summer Analyst (Internship) | 3 Locations | posted: 2027-01-01
+
 ## Processed
