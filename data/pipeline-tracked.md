@@ -968,4 +968,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://nuro.ai/careersitem?gh_jid=8470421 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | posted: 2026-12-31
 
+- [ ] https://cibc.wd3.myworkdayjobs.com/search/job/New-York-NY/XMLNAME-2028-Global-Markets-Summer-Analyst_2625302-1 | CIBC | 2028 Global Markets Summer Analyst | New York, NY | posted: 2027-01-01
+
 ## Processed
