@@ -1,1405 +1,4 @@
 timestamp	company	status
-2027-01-02T06:17:44.571Z	SWIFT	unknown
-2027-01-02T06:17:44.571Z	Hewlett Packard Enterprise	reachable
-2027-01-02T06:17:44.571Z	Hewlett Packard Enterprise	reachable
-2027-01-02T06:17:44.571Z	CDM Smith	unknown
-2027-01-02T06:17:44.571Z	Michels	reachable
-2027-01-02T06:17:44.571Z	Coffman Engineers	reachable
-2027-01-02T06:17:44.571Z	NCR Voyix	unknown
-2027-01-02T06:17:44.571Z	Fidelity Investments	unknown
-2027-01-02T06:17:44.571Z	Vanden Recycling	reachable
-2027-01-02T06:17:44.571Z	Omnissa	reachable
-2027-01-02T06:17:44.571Z	Varda Space Industries	reachable
-2027-01-02T06:17:44.571Z	Langan	reachable
-2027-01-02T06:17:44.571Z	Accordion	reachable
-2027-01-02T06:17:44.571Z	Acme Corp	empty
-2027-01-02T06:17:44.571Z	Alpaca	reachable
-2027-01-02T06:17:44.571Z	Amperesand	reachable
-2027-01-02T06:17:44.571Z	Applytocuebox	reachable
-2027-01-02T06:17:44.571Z	Aptoslabs	reachable
-2027-01-02T06:17:44.571Z	Armada	reachable
-2027-01-02T06:17:44.571Z	Arvaintelligence	reachable
-2027-01-02T06:17:44.571Z	Aurora Innovation	slug_gone
-2027-01-02T06:17:44.571Z	Bandwidth	reachable
-2027-01-02T06:17:44.571Z	Boxinc	reachable
-2027-01-02T06:17:44.571Z	Btig27	reachable
-2027-01-02T06:17:44.571Z	Calyxo	reachable
-2027-01-02T06:17:44.571Z	Chainguard	reachable
-2027-01-02T06:17:44.571Z	Chime	reachable
-2027-01-02T06:17:44.571Z	Clear	reachable
-2027-01-02T06:17:44.571Z	Clockworksystems	reachable
-2027-01-02T06:17:44.571Z	Cloudflare	unknown
-2027-01-02T06:17:44.571Z	Cssmerge	reachable
-2027-01-02T06:17:44.571Z	Ctccampusboard	reachable
-2027-01-02T06:17:44.571Z	Debtbook	slug_gone
-2027-01-02T06:17:44.571Z	Discord	reachable
-2027-01-02T06:17:44.571Z	Dnsfilter	slug_gone
-2027-01-02T06:17:44.571Z	Drweng	reachable
-2027-01-02T06:17:44.571Z	Flexport	reachable
-2027-01-02T06:17:44.571Z	Flock Homes	reachable
-2027-01-02T06:17:44.571Z	Forwardnetworks	reachable
-2027-01-02T06:17:44.571Z	Fourkites	reachable
-2027-01-02T06:17:44.571Z	Gitlab	reachable
-2027-01-02T06:17:44.571Z	Goldenstate	reachable
-2027-01-02T06:17:44.571Z	Hyannisportresearch	reachable
-2027-01-02T06:17:44.571Z	Impact	reachable
-2027-01-02T06:17:44.571Z	Incidentiq	reachable
-2027-01-02T06:17:44.571Z	Instawork	reachable
-2027-01-02T06:17:44.571Z	Katalyst	reachable
-2027-01-02T06:17:44.571Z	Li Thermal Works	reachable
-2027-01-02T06:17:44.571Z	Lumimeds	reachable
-2027-01-02T06:17:44.571Z	Mitratech	reachable
-2027-01-02T06:17:44.571Z	Mozilla	reachable
-2027-01-02T06:17:44.571Z	Muonspace	reachable
-2027-01-02T06:17:44.571Z	Mw Tech Grad	reachable
-2027-01-02T06:17:44.571Z	Neo4j	reachable
-2027-01-02T06:17:44.571Z	Neweratech	reachable
-2027-01-02T06:17:44.571Z	Nortal	reachable
-2027-01-02T06:17:44.571Z	OneTrust	reachable
-2027-01-02T06:17:44.571Z	Pansophiclearning	reachable
-2027-01-02T06:17:44.571Z	Pathrobotics	reachable
-2027-01-02T06:17:44.571Z	Perfectserve	reachable
-2027-01-02T06:17:44.571Z	Prophet	reachable
-2027-01-02T06:17:44.571Z	Qualia	reachable
-2027-01-02T06:17:44.571Z	Radiclehealth	reachable
-2027-01-02T06:17:44.571Z	Reddit	reachable
-2027-01-02T06:17:44.571Z	Reliant	empty
-2027-01-02T06:17:44.571Z	Roo	reachable
-2027-01-02T06:17:44.571Z	Scaleai	reachable
-2027-01-02T06:17:44.571Z	Scopely	reachable
-2027-01-02T06:17:44.571Z	Scotch	reachable
-2027-01-02T06:17:44.571Z	Simplisafe	empty
-2027-01-02T06:17:44.571Z	Slideinsurance	slug_gone
-2027-01-02T06:17:44.571Z	Smartbear	reachable
-2027-01-02T06:17:44.571Z	Smartsheet	reachable
-2027-01-02T06:17:44.571Z	Sonyinteractiveentertainmentglobal	reachable
-2027-01-02T06:17:44.571Z	Thetradedesk	reachable
-2027-01-02T06:17:44.571Z	Theweathercompany	reachable
-2027-01-02T06:17:44.571Z	Togetherai	reachable
-2027-01-02T06:17:44.571Z	Topsort	reachable
-2027-01-02T06:17:44.571Z	Tripledotstudios	reachable
-2027-01-02T06:17:44.571Z	Twilio	reachable
-2027-01-02T06:17:44.571Z	Zyngacareers	reachable
-2027-01-02T06:17:44.571Z	a2z Radiology AI	reachable
-2027-01-02T06:17:44.571Z	AKASA	reachable
-2027-01-02T06:17:44.571Z	Ambrook	reachable
-2027-01-02T06:17:44.571Z	Anomaly	reachable
-2027-01-02T06:17:44.571Z	Applied Intuition	reachable
-2027-01-02T06:17:44.571Z	Augmodo	reachable
-2027-01-02T06:17:44.571Z	Beacon AI	reachable
-2027-01-02T06:17:44.571Z	Blissway Inc.	reachable
-2027-01-02T06:17:44.571Z	Blossom Health	reachable
-2027-01-02T06:17:44.571Z	Careerswift	reachable
-2027-01-02T06:17:44.571Z	Centerfield	reachable
-2027-01-02T06:17:44.571Z	Ciridae	reachable
-2027-01-02T06:17:44.571Z	Clark	reachable
-2027-01-02T06:17:44.571Z	Clera	reachable
-2027-01-02T06:17:44.571Z	Cogent Security	reachable
-2027-01-02T06:17:44.571Z	Cohere	reachable
-2027-01-02T06:17:44.571Z	Conversion	reachable
-2027-01-02T06:17:44.571Z	Crogl	reachable
-2027-01-02T06:17:44.571Z	Crusoe	reachable
-2027-01-02T06:17:44.571Z	Edra	reachable
-2027-01-02T06:17:44.571Z	Ent	reachable
-2027-01-02T06:17:44.571Z	Exa	reachable
-2027-01-02T06:17:44.571Z	Exegy	reachable
-2027-01-02T06:17:44.571Z	Finch	reachable
-2027-01-02T06:17:44.571Z	Fireworks	slug_gone
-2027-01-02T06:17:44.571Z	Folio	reachable
-2027-01-02T06:17:44.571Z	Forward Deployed Engineer @ Sift Stack, Inc.	reachable
-2027-01-02T06:17:44.571Z	GovWell	reachable
-2027-01-02T06:17:44.571Z	GrabAGun	reachable
-2027-01-02T06:17:44.571Z	Gumloop	reachable
-2027-01-02T06:17:44.571Z	Harvey	reachable
-2027-01-02T06:17:44.571Z	Hatz AI	reachable
-2027-01-02T06:17:44.571Z	Hinge Health	reachable
-2027-01-02T06:17:44.571Z	interface.ai	reachable
-2027-01-02T06:17:44.571Z	Julius AI	reachable
-2027-01-02T06:17:44.571Z	Kustomer	empty
-2027-01-02T06:17:44.571Z	Lambda	reachable
-2027-01-02T06:17:44.571Z	Lightfield	reachable
-2027-01-02T06:17:44.571Z	LiteLLM	reachable
-2027-01-02T06:17:44.571Z	LlamaIndex	reachable
-2027-01-02T06:17:44.571Z	LM Studio	reachable
-2027-01-02T06:17:44.571Z	Melius	reachable
-2027-01-02T06:17:44.571Z	MeridianLink	reachable
-2027-01-02T06:17:44.571Z	MintMCP	slug_gone
-2027-01-02T06:17:44.571Z	Mirage	reachable
-2027-01-02T06:17:44.571Z	Namespace	reachable
-2027-01-02T06:17:44.571Z	Niural	reachable
-2027-01-02T06:17:44.571Z	Northwood Space	reachable
-2027-01-02T06:17:44.571Z	Novig	slug_gone
-2027-01-02T06:17:44.571Z	Nuna	reachable
-2027-01-02T06:17:44.571Z	Ollama	reachable
-2027-01-02T06:17:44.571Z	Oscilar	reachable
-2027-01-02T06:17:44.571Z	Outpost	reachable
-2027-01-02T06:17:44.571Z	Pariveda	reachable
-2027-01-02T06:17:44.571Z	Plane Software, Inc.	reachable
-2027-01-02T06:17:44.571Z	Plaud	reachable
-2027-01-02T06:17:44.571Z	Pogo Technologies, Inc.	reachable
-2027-01-02T06:17:44.571Z	Polymarket	reachable
-2027-01-02T06:17:44.571Z	Reframe Systems	reachable
-2027-01-02T06:17:44.571Z	Retell AI	reachable
-2027-01-02T06:17:44.571Z	Runpod	reachable
-2027-01-02T06:17:44.571Z	Sage Care Inc	reachable
-2027-01-02T06:17:44.571Z	SecureBio	reachable
-2027-01-02T06:17:44.571Z	Snowflake	reachable
-2027-01-02T06:17:44.571Z	SPAN	reachable
-2027-01-02T06:17:44.571Z	Spear AI	reachable
-2027-01-02T06:17:44.571Z	Strala	reachable
-2027-01-02T06:17:44.571Z	Tempo	reachable
-2027-01-02T06:17:44.571Z	Terranova	reachable
-2027-01-02T06:17:44.571Z	Thinking Machines Lab	reachable
-2027-01-02T06:17:44.571Z	Trovy	reachable
-2027-01-02T06:17:44.571Z	Valstad	reachable
-2027-01-02T06:17:44.571Z	Watershed	reachable
-2027-01-02T06:17:44.571Z	WeaveGrid, Inc.	empty
-2027-01-02T06:17:44.571Z	Whatnot	slug_gone
-2027-01-02T06:17:44.571Z	Whoop	reachable
-2027-01-02T06:17:44.571Z	Zoomlogi	reachable
-2027-01-02T06:17:44.571Z	Agate Software	reachable
-2027-01-02T06:17:44.571Z	AIFund	reachable
-2027-01-02T06:17:44.571Z	FieldAI	reachable
-2027-01-02T06:17:44.571Z	Greenlight Financial Technology	reachable
-2027-01-02T06:17:44.571Z	Ketch	reachable
-2027-01-02T06:17:44.571Z	Lyra Health	reachable
-2027-01-02T06:17:44.571Z	Palantir Technologies	reachable
-2027-01-02T06:17:44.571Z	PlusAI	reachable
-2027-01-02T06:17:44.571Z	Qrypt	reachable
-2027-01-02T06:17:44.571Z	Simbe Robotics	reachable
-2027-01-02T06:17:44.571Z	Software Engineer	reachable
-2027-01-02T06:17:44.571Z	Zanskar	reachable
-2027-01-02T06:17:44.571Z	Aaon	reachable
-2027-01-02T06:17:44.571Z	Abbott	unknown
-2027-01-02T06:17:44.571Z	Amainc	reachable
-2027-01-02T06:17:44.571Z	Amgen	unknown
-2027-01-02T06:17:44.571Z	Arrowstreetcapital	unknown
-2027-01-02T06:17:44.571Z	Aveva	unknown
-2027-01-02T06:17:44.571Z	Axos	unknown
-2027-01-02T06:17:44.571Z	Ballardspahr	unknown
-2027-01-02T06:17:44.571Z	Bcbst	unknown
-2027-01-02T06:17:44.571Z	Bmo	reachable
-2027-01-02T06:17:44.571Z	Cboe	unknown
-2027-01-02T06:17:44.571Z	Cisco	unknown
-2027-01-02T06:17:44.571Z	Costar	unknown
-2027-01-02T06:17:44.571Z	Crateandbarrel	reachable
-2027-01-02T06:17:44.571Z	Cvshealth	unknown
-2027-01-02T06:17:44.571Z	Enovis	unknown
-2027-01-02T06:17:44.571Z	Entrust	unknown
-2027-01-02T06:17:44.571Z	Equiniti	unknown
-2027-01-02T06:17:44.571Z	Expedia	reachable
-2027-01-02T06:17:44.571Z	Fiserv	unknown
-2027-01-02T06:17:44.571Z	Gartner	unknown
-2027-01-02T06:17:44.571Z	Genpact	reachable
-2027-01-02T06:17:44.571Z	Gtlaw	unknown
-2027-01-02T06:17:44.571Z	Harbourvest	reachable
-2027-01-02T06:17:44.571Z	Hmhw	reachable
-2027-01-02T06:17:44.571Z	Hpe	unknown
-2027-01-02T06:17:44.571Z	Intel	unknown
-2027-01-02T06:17:44.571Z	Jd	unknown
-2027-01-02T06:17:44.571Z	Jj	reachable
-2027-01-02T06:17:44.571Z	Lowes	unknown
-2027-01-02T06:17:44.571Z	Manh	unknown
-2027-01-02T06:17:44.571Z	Masco	unknown
-2027-01-02T06:17:44.571Z	Medtronic	unknown
-2027-01-02T06:17:44.571Z	Mimecast	unknown
-2027-01-02T06:17:44.571Z	My7elevenhr	reachable
-2027-01-02T06:17:44.571Z	Ncino	unknown
-2027-01-02T06:17:44.571Z	Ncr	unknown
-2027-01-02T06:17:44.571Z	Nike	reachable
-2027-01-02T06:17:44.571Z	Nordsonhcm	unknown
-2027-01-02T06:17:44.571Z	Nordstrom	unknown
-2027-01-02T06:17:44.571Z	Onedigital	reachable
-2027-01-02T06:17:44.571Z	Onehealthineers	unknown
-2027-01-02T06:17:44.571Z	Osv Amerisure	unknown
-2027-01-02T06:17:44.571Z	Pnc	unknown
-2027-01-02T06:17:44.571Z	Redfcu	unknown
-2027-01-02T06:17:44.571Z	Redhat	reachable
-2027-01-02T06:17:44.571Z	Regeneron	unknown
-2027-01-02T06:17:44.571Z	Remitly	unknown
-2027-01-02T06:17:44.571Z	Repligen	reachable
-2027-01-02T06:17:44.571Z	Rockwellautomation	unknown
-2027-01-02T06:17:44.571Z	Sailpoint	unknown
-2027-01-02T06:17:44.571Z	Salesforce	reachable
-2027-01-02T06:17:44.571Z	Sallie Mae	unknown
-2027-01-02T06:17:44.571Z	Scj	reachable
-2027-01-02T06:17:44.571Z	Shipt	unknown
-2027-01-02T06:17:44.571Z	Signetjewelers	unknown
-2027-01-02T06:17:44.571Z	Statestreet	unknown
-2027-01-02T06:17:44.571Z	Synchronyfinancial	unknown
-2027-01-02T06:17:44.571Z	Tamus	reachable
-2027-01-02T06:17:44.571Z	Td	unknown
-2027-01-02T06:17:44.571Z	Tmobile	reachable
-2027-01-02T06:17:44.571Z	Towerloan	reachable
-2027-01-02T06:17:44.571Z	Transunion	reachable
-2027-01-02T06:17:44.571Z	Travelers	reachable
-2027-01-02T06:17:44.571Z	Truist	reachable
-2027-01-02T06:17:44.571Z	Uhaul	reachable
-2027-01-02T06:17:44.571Z	vanguard	unknown
-2027-01-02T06:17:44.571Z	Verizon	reachable
-2027-01-02T06:17:44.571Z	Walmart	unknown
-2027-01-02T06:17:44.571Z	Warnerbros	unknown
-2027-01-02T06:17:44.571Z	Afficiency	reachable
-2027-01-02T06:17:44.571Z	Bertelsmann Jobs	reachable
-2027-01-02T06:17:44.571Z	Cint	empty
-2027-01-02T06:17:44.571Z	Eurofins	reachable
-2027-01-02T06:17:44.571Z	Experian	reachable
-2027-01-02T06:17:44.571Z	IPTGlobal	reachable
-2027-01-02T06:17:44.571Z	LinkedIn3	reachable
-2027-01-02T06:17:44.571Z	NBCUniversal3	reachable
-2027-01-02T06:17:44.571Z	ServiceNow	reachable
-2027-01-02T06:17:44.571Z	WellmarkInc	reachable
-2027-01-02T06:17:44.571Z	Alaskaair	network
-2027-01-02T06:17:44.571Z	Arccorp	network
-2027-01-02T06:17:44.571Z	Benjaminmoore	network
-2027-01-02T06:17:44.571Z	Berkley	network
-2027-01-02T06:17:44.571Z	Cadmusgroup	network
-2027-01-02T06:17:44.571Z	Career Schwab	network
-2027-01-02T06:17:44.571Z	Cdcmcareers Ulta	network
-2027-01-02T06:17:44.571Z	Cirrusaircraft	network
-2027-01-02T06:17:44.571Z	Confidential Mheducation	network
-2027-01-02T06:17:44.571Z	Directapply Origamirisk	network
-2027-01-02T06:17:44.571Z	External Firstcitizens	network
-2027-01-02T06:17:44.571Z	Githubinc	network
-2027-01-02T06:17:44.571Z	Greensky	network
-2027-01-02T06:17:44.571Z	Heb	network
-2027-01-02T06:17:44.571Z	Hrblock	network
-2027-01-02T06:17:44.571Z	Iehp	network
-2027-01-02T06:17:44.571Z	Kimley Horn	network
-2027-01-02T06:17:44.571Z	Leviton	network
-2027-01-02T06:17:44.571Z	Nffinc	network
-2027-01-02T06:17:44.571Z	Nfiindustries	network
-2027-01-02T06:17:44.571Z	Panasonic	network
-2027-01-02T06:17:44.571Z	Primehealthcare	network
-2027-01-02T06:17:44.571Z	Publicis Groupe	network
-2027-01-02T06:17:44.571Z	Publicisgroupe	network
-2027-01-02T06:17:44.571Z	Republic Finance	network
-2027-01-02T06:17:44.571Z	Sas	network
-2027-01-02T06:17:44.571Z	Studentopportunities Lutron	network
-2027-01-02T06:17:44.571Z	Tdindustries	network
-2027-01-02T06:17:44.571Z	Uhsinc	network
-2027-01-02T06:17:44.571Z	Us Careers Rivian	network
-2027-01-02T06:17:44.571Z	Uscareers Docusign	network
-2027-01-02T06:17:44.571Z	Uscareers2 Asm	network
-2027-01-02T06:17:44.571Z	Wendys	network
-2027-01-02T06:17:44.571Z	Applied	reachable
-2027-01-02T06:17:44.571Z	Battleface	empty
-2027-01-02T06:17:44.571Z	Investure	reachable
-2027-01-02T06:17:44.571Z	Selector	reachable
-2027-01-02T06:17:44.571Z	Softerware	empty
-2027-01-02T06:17:44.571Z	Visiquate	reachable
-2027-01-02T06:17:44.571Z	BrightPlan	empty
-2027-01-02T06:17:44.571Z	Solidigm	reachable
-2027-01-02T06:17:44.571Z	NewsBreak	reachable
-2027-01-02T06:17:44.571Z	Facet	reachable
-2027-01-02T06:17:44.571Z	SiFive	unknown
-2027-01-02T06:17:44.571Z	Wells Fargo	unknown
-2027-01-02T06:17:44.571Z	Waymo	reachable
-2027-01-02T06:17:44.571Z	SBT Global	reachable
-2027-01-02T06:17:44.571Z	K2 Space	reachable
-2027-01-02T06:17:44.571Z	Radiant	reachable
-2027-01-02T06:17:44.571Z	SpaceX	reachable
-2027-01-02T06:17:44.571Z	Axon	reachable
-2027-01-02T06:17:44.571Z	Redwood Materials	reachable
-2027-01-02T06:17:44.571Z	Freeform	reachable
-2027-01-02T06:17:44.571Z	Greenhouse	reachable
-2027-01-02T06:17:44.571Z	BIP Ventures	slug_gone
-2027-01-02T06:17:44.571Z	JobNimbus	reachable
-2027-01-02T06:17:44.571Z	Glydways	reachable
-2027-01-02T06:17:44.571Z	KPFF	reachable
-2027-01-02T06:17:44.571Z	Kelso Industries	reachable
-2027-01-02T06:17:44.571Z	GRVTY	reachable
-2027-01-02T06:17:44.571Z	Eventual	reachable
-2027-01-02T06:17:44.571Z	K Health	reachable
-2027-01-02T06:17:44.571Z	Mach Industries	slug_gone
-2027-01-02T06:17:44.571Z	Burns Engineering	reachable
-2027-01-02T06:17:44.571Z	GPTZero	empty
-2027-01-02T06:17:44.571Z	Zoox	reachable
-2027-01-02T06:17:44.571Z	Latitude AI	reachable
-2027-01-02T06:17:44.571Z	SageOx	reachable
-2027-01-02T06:17:44.571Z	K Group Companies	reachable
-2027-01-02T06:17:44.571Z	Systems Engineering Solutions	slug_gone
-2027-01-02T06:17:44.571Z	The Nuclear Company	reachable
-2027-01-02T06:17:44.571Z	Skilled Wound Care	reachable
-2027-01-02T06:17:44.571Z	Worldwide TechServices	reachable
-2027-01-02T06:17:44.571Z	TeleTracking	reachable
-2027-01-02T06:17:44.571Z	GrayMatter Robotics	reachable
-2027-01-02T06:17:44.571Z	Renew Home	slug_gone
-2027-01-02T06:17:44.571Z	Translucent	reachable
-2027-01-02T06:17:44.571Z	Trillium	reachable
-2027-01-02T06:17:44.571Z	Ziosk	reachable
-2027-01-02T06:17:44.571Z	RealPage	network
-2027-01-02T06:17:44.571Z	The Wonderful Company	reachable
-2027-01-02T06:17:44.571Z	Massive Rocket	reachable
-2027-01-02T06:17:44.571Z	SoFi	reachable
-2027-01-02T06:17:44.571Z	AECOM	reachable
-2027-01-02T06:17:44.571Z	Abnormal AI	slug_gone
-2027-01-02T06:17:44.571Z	Nimble Gravity	reachable
-2027-01-02T06:17:44.571Z	Compass	reachable
-2027-01-02T06:17:44.571Z	Phoenix Contact	reachable
-2027-01-02T06:17:44.571Z	SimplePractice	reachable
-2027-01-02T06:17:44.571Z	City of New York	reachable
-2027-01-02T06:17:44.571Z	Merkle Science	reachable
-2027-01-02T06:17:44.571Z	Riverside Research	network
-2027-01-02T06:17:44.571Z	Navitus Health Solutions	network
-2027-01-02T06:17:44.571Z	Liberty Mutual	network
-2027-01-02T06:17:44.571Z	Charles Schwab	network
-2027-01-02T06:17:44.571Z	Intercontinental Exchange	network
-2027-01-02T06:17:44.571Z	Kimley-Horn	network
-2027-01-02T06:17:44.571Z	Sargent & Lundy	network
-2027-01-02T06:17:44.571Z	Inland Empire Health Plan	network
-2027-01-02T06:17:44.571Z	Kastle	reachable
-2027-01-02T06:17:44.571Z	The Coca-Cola Company	unknown
-2027-01-02T06:17:44.571Z	Northwestern Mutual	unknown
-2027-01-02T06:17:44.571Z	Bose	reachable
-2027-01-02T06:17:44.571Z	Abbott	unknown
-2027-01-02T06:17:44.571Z	T. Rowe Price	unknown
-2027-01-02T06:17:44.571Z	Everfox	unknown
-2027-01-02T06:17:44.571Z	SS&C Technologies	unknown
-2027-01-02T06:17:44.571Z	U.S. Bank	unknown
-2027-01-02T06:17:44.571Z	CAI	reachable
-2027-01-02T06:17:44.571Z	Cox Enterprises	unknown
-2027-01-02T06:17:44.571Z	Nelnet	unknown
-2027-01-02T06:17:44.571Z	Rocket Companies	unknown
-2027-01-02T06:17:44.571Z	CNA Financial	unknown
-2027-01-02T06:17:44.571Z	CACI	unknown
-2027-01-02T06:17:44.571Z	Blue Origin	unknown
-2027-01-02T06:17:44.571Z	Fortune	reachable
-2027-01-02T06:17:44.571Z	Magellan Health	unknown
-2027-01-02T06:17:44.571Z	Netsmart	reachable
-2027-01-02T06:17:44.571Z	Blackstone	reachable
-2027-01-02T06:17:44.571Z	Hitachi	unknown
-2027-01-02T06:17:44.571Z	Iowa State University	unknown
-2027-01-02T06:17:44.571Z	Agiliti	unknown
-2027-01-02T06:17:44.571Z	HNTB	unknown
-2027-01-02T06:17:44.571Z	Crystal Group	unknown
-2027-01-02T06:17:44.571Z	Tokyo Electron	reachable
-2027-01-02T06:17:44.571Z	USAA	reachable
-2027-01-02T06:17:44.571Z	The Carlyle Group	reachable
-2027-01-02T06:17:44.571Z	NXP Semiconductors	unknown
-2027-01-02T06:17:44.571Z	Light & Wonder	unknown
-2027-01-02T06:17:44.571Z	Washington University in St. Louis	unknown
-2027-01-02T06:17:44.571Z	Ensemble Health Partners	unknown
-2027-01-02T06:17:44.571Z	Kohl's	unknown
-2027-01-02T06:17:44.571Z	Huntington	reachable
-2027-01-02T06:17:44.571Z	gravity9	reachable
-2027-01-02T06:17:44.571Z	Aderant	reachable
-2027-01-02T06:17:44.571Z	Deepgram	reachable
-2027-01-02T06:17:44.571Z	Best Egg	reachable
-2027-01-02T06:17:44.571Z	EliseAI	reachable
-2027-01-02T06:17:44.571Z	Montefiore Health System	reachable
-2027-01-02T06:17:44.571Z	Allied Universal	network
-2027-01-02T06:17:44.571Z	Ricardo	network
-2027-01-02T06:17:44.571Z	NewYork-Presbyterian Hospital	unknown
-2027-01-02T06:17:44.571Z	Nasscomm	reachable
-2027-01-02T06:17:44.571Z	TTEC Digital	reachable
-2027-01-02T06:17:44.571Z	8090 Solutions Inc.	reachable
-2027-01-02T06:17:44.571Z	a37	slug_gone
-2027-01-02T06:17:44.571Z	Adaptive	reachable
-2027-01-02T06:17:44.571Z	AIM Intelligent Machines Inc.	reachable
-2027-01-02T06:17:44.571Z	Airwallex	reachable
-2027-01-02T06:17:44.571Z	Alan	reachable
-2027-01-02T06:17:44.571Z	Ande	reachable
-2027-01-02T06:17:44.571Z	Antares	reachable
-2027-01-02T06:17:44.571Z	Antimetal	reachable
-2027-01-02T06:17:44.571Z	Antioch	reachable
-2027-01-02T06:17:44.571Z	Applied Compute	reachable
-2027-01-02T06:17:44.571Z	Apron	empty
-2027-01-02T06:17:44.571Z	Arcade	reachable
-2027-01-02T06:17:44.571Z	Lam Research	slug_gone
-2027-01-02T06:17:44.571Z	Architect	reachable
-2027-01-02T06:17:44.571Z	Arena	reachable
-2027-01-02T06:17:44.571Z	Armadin	reachable
-2027-01-02T06:17:44.571Z	LARQ	reachable
-2027-01-02T06:17:44.571Z	Arta	reachable
-2027-01-02T06:17:44.571Z	Artemis	reachable
-2027-01-02T06:17:44.571Z	Ashby	reachable
-2027-01-02T06:17:44.571Z	Astromech	reachable
-2027-01-02T06:17:44.571Z	August	reachable
-2027-01-02T06:17:44.571Z	Augustus	reachable
-2027-01-02T06:17:44.571Z	Aurelius Systems	reachable
-2027-01-02T06:17:44.571Z	Aurora Innovation, Inc.	reachable
-2027-01-02T06:17:44.571Z	Autoscience	reachable
-2027-01-02T06:17:44.571Z	Axelera AI	reachable
-2027-01-02T06:17:44.571Z	BASE	reachable
-2027-01-02T06:17:44.571Z	Basecamp Research	reachable
-2027-01-02T06:17:44.571Z	Baseten	reachable
-2027-01-02T06:17:44.571Z	Basic Capital	reachable
-2027-01-02T06:17:44.571Z	Beacon Software	slug_gone
-2027-01-02T06:17:44.571Z	Bedrock Robotics	reachable
-2027-01-02T06:17:44.571Z	Benchling	reachable
-2027-01-02T06:17:44.571Z	Bespoke Labs	reachable
-2027-01-02T06:17:44.571Z	Bevel	reachable
-2027-01-02T06:17:44.571Z	Boon	empty
-2027-01-02T06:17:44.571Z	Brain Co.	reachable
-2027-01-02T06:17:44.571Z	Brellium	reachable
-2027-01-02T06:17:44.571Z	Brinc	reachable
-2027-01-02T06:17:44.571Z	Callosum	reachable
-2027-01-02T06:17:44.571Z	Cambio	reachable
-2027-01-02T06:17:44.571Z	Candid Health	reachable
-2027-01-02T06:17:44.571Z	Cartesia	reachable
-2027-01-02T06:17:44.571Z	Casca	reachable
-2027-01-02T06:17:44.571Z	Chai Discovery	reachable
-2027-01-02T06:17:44.571Z	Chalk	reachable
-2027-01-02T06:17:44.571Z	CircuitHub	reachable
-2027-01-02T06:17:44.571Z	CivilGrid	reachable
-2027-01-02T06:17:44.571Z	Clipbook	reachable
-2027-01-02T06:17:44.571Z	Cloaked	reachable
-2027-01-02T06:17:44.571Z	Code Metal	reachable
-2027-01-02T06:17:44.571Z	CodeRabbit	reachable
-2027-01-02T06:17:44.571Z	Cognition	reachable
-2027-01-02T06:17:44.571Z	Column	reachable
-2027-01-02T06:17:44.571Z	Comfy Org	reachable
-2027-01-02T06:17:44.571Z	Convex	reachable
-2027-01-02T06:17:44.571Z	Coram AI	reachable
-2027-01-02T06:17:44.571Z	Corridor	slug_gone
-2027-01-02T06:17:44.571Z	Cosine	reachable
-2027-01-02T06:17:44.571Z	Coverbase	reachable
-2027-01-02T06:17:44.571Z	Cowboy Space Corporation	reachable
-2027-01-02T06:17:44.571Z	Crosby	reachable
-2027-01-02T06:17:44.571Z	CTGT	reachable
-2027-01-02T06:17:44.571Z	Cursor	slug_gone
-2027-01-02T06:17:44.571Z	CuspAI	reachable
-2027-01-02T06:17:44.571Z	Cylake	reachable
-2027-01-02T06:17:44.571Z	Delos Data	reachable
-2027-01-02T06:17:44.571Z	Delphi	slug_gone
-2027-01-02T06:17:44.571Z	depthfirst	reachable
-2027-01-02T06:17:44.571Z	Dimensional	reachable
-2027-01-02T06:17:44.571Z	Divine Design Center	reachable
-2027-01-02T06:17:44.571Z	Dominion Dynamics	reachable
-2027-01-02T06:17:44.571Z	Doppel	reachable
-2027-01-02T06:17:44.571Z	DOSS.COM	reachable
-2027-01-02T06:17:44.571Z	Dream	reachable
-2027-01-02T06:17:44.571Z	Drogue	reachable
-2027-01-02T06:17:44.571Z	Dust	reachable
-2027-01-02T06:17:44.571Z	American Eagle Outfitters	reachable
-2027-01-02T06:17:44.571Z	Elliptic	reachable
-2027-01-02T06:17:44.571Z	EMA	reachable
-2027-01-02T06:17:44.571Z	Emerald AI	reachable
-2027-01-02T06:17:44.571Z	Empirical Security	reachable
-2027-01-02T06:17:44.571Z	Encord	reachable
-2027-01-02T06:17:44.571Z	Epsilon Health	reachable
-2027-01-02T06:17:44.571Z	Etched	reachable
-2027-01-02T06:17:44.571Z	Eventual	reachable
-2027-01-02T06:17:44.571Z	Extend	reachable
-2027-01-02T06:17:44.571Z	Eyebot	reachable
-2027-01-02T06:17:44.571Z	fal	reachable
-2027-01-02T06:17:44.571Z	Fieldguide	reachable
-2027-01-02T06:17:44.571Z	Fin	reachable
-2027-01-02T06:17:44.571Z	Firefly	reachable
-2027-01-02T06:17:44.571Z	FleetWorks	reachable
-2027-01-02T06:17:44.571Z	Flink	reachable
-2027-01-02T06:17:44.571Z	Flock Safety	reachable
-2027-01-02T06:17:44.571Z	Flossy	reachable
-2027-01-02T06:17:44.571Z	Flow Engineering	reachable
-2027-01-02T06:17:44.571Z	Fluidstack	reachable
-2027-01-02T06:17:44.571Z	Flux	empty
-2027-01-02T06:17:44.571Z	Forus	reachable
-2027-01-02T06:17:44.571Z	Freehand	reachable
-2027-01-02T06:17:44.571Z	Front	reachable
-2027-01-02T06:17:44.571Z	Fundamental Research Labs	slug_gone
-2027-01-02T06:17:44.571Z	Gallatin AI	reachable
-2027-01-02T06:17:44.571Z	General Medicine	reachable
-2027-01-02T06:17:44.571Z	General Intuition	reachable
-2027-01-02T06:17:44.571Z	Generalist AI	reachable
-2027-01-02T06:17:44.571Z	Genesis	reachable
-2027-01-02T06:17:44.571Z	Glimpse	reachable
-2027-01-02T06:17:44.571Z	Gray Swan AI	reachable
-2027-01-02T06:17:44.571Z	GridCARE	reachable
-2027-01-02T06:17:44.571Z	Ground News	reachable
-2027-01-02T06:17:44.571Z	Hadrian	reachable
-2027-01-02T06:17:44.571Z	Halluminate	reachable
-2027-01-02T06:17:44.571Z	Harmattan AI	reachable
-2027-01-02T06:17:44.571Z	Harmonic	reachable
-2027-01-02T06:17:44.571Z	HavocAI	reachable
-2027-01-02T06:17:44.571Z	H Company	reachable
-2027-01-02T06:17:44.571Z	Heidi	reachable
-2027-01-02T06:17:44.571Z	Helicon	reachable
-2027-01-02T06:17:44.571Z	Helion	reachable
-2027-01-02T06:17:44.571Z	Hex	reachable
-2027-01-02T06:17:44.571Z	Higgsfield AI	reachable
-2027-01-02T06:17:44.571Z	Higharc	reachable
-2027-01-02T06:17:44.571Z	Highlight AI	reachable
-2027-01-02T06:17:44.571Z	Hilbert's AI	slug_gone
-2027-01-02T06:17:44.571Z	Hippocratic AI	reachable
-2027-01-02T06:17:44.571Z	Hone	reachable
-2027-01-02T06:17:44.571Z	Hud	reachable
-2027-01-02T06:17:44.571Z	Human Archive	reachable
-2027-01-02T06:17:44.571Z	ICEYE	reachable
-2027-01-02T06:17:44.571Z	Imprint	reachable
-2027-01-02T06:17:44.571Z	Impulse	reachable
-2027-01-02T06:17:44.571Z	Inferact	reachable
-2027-01-02T06:17:44.571Z	Infinity Constellation	reachable
-2027-01-02T06:17:44.571Z	Infisical	reachable
-2027-01-02T06:17:44.571Z	Inherent	reachable
-2027-01-02T06:17:44.571Z	Inkeep	reachable
-2027-01-02T06:17:44.571Z	InterAction	slug_gone
-2027-01-02T06:17:44.571Z	Variance	slug_gone
-2027-01-02T06:17:44.571Z	Isometric	reachable
-2027-01-02T06:17:44.571Z	Junction	reachable
-2027-01-02T06:17:44.571Z	Kandou AI	reachable
-2027-01-02T06:17:44.571Z	Kindred	reachable
-2027-01-02T06:17:44.571Z	Payward, Inc.	reachable
-2027-01-02T06:17:44.571Z	Krea	reachable
-2027-01-02T06:17:44.571Z	Laurel	reachable
-2027-01-02T06:17:44.571Z	LemFi	reachable
-2027-01-02T06:17:44.571Z	Leona Health	reachable
-2027-01-02T06:17:44.571Z	Lightdash	reachable
-2027-01-02T06:17:44.571Z	Lio	reachable
-2027-01-02T06:17:44.571Z	Listen Labs	reachable
-2027-01-02T06:17:44.571Z	LiveKit	reachable
-2027-01-02T06:17:44.571Z	Lumilens	reachable
-2027-01-02T06:17:44.571Z	Magic Patterns	slug_gone
-2027-01-02T06:17:44.571Z	Manifest OS	reachable
-2027-01-02T06:17:44.571Z	Mariana Minerals	reachable
-2027-01-02T06:17:44.571Z	Matic Robots	reachable
-2027-01-02T06:17:44.571Z	Matter Health	reachable
-2027-01-02T06:17:44.571Z	Maxima	reachable
-2027-01-02T06:17:44.571Z	Maze	reachable
-2027-01-02T06:17:44.571Z	Mecka AI	reachable
-2027-01-02T06:17:44.571Z	Medal	slug_gone
-2027-01-02T06:17:44.571Z	Medra	reachable
-2027-01-02T06:17:44.571Z	Mem0	reachable
-2027-01-02T06:17:44.571Z	Merge Labs	reachable
-2027-01-02T06:17:44.571Z	Method	reachable
-2027-01-02T06:17:44.571Z	Mind Moves	reachable
-2027-01-02T06:17:44.571Z	Mirendil	reachable
-2027-01-02T06:17:44.571Z	Miter	reachable
-2027-01-02T06:17:44.571Z	Mithrl	reachable
-2027-01-02T06:17:44.571Z	Mobasi	slug_gone
-2027-01-02T06:17:44.571Z	Modal	reachable
-2027-01-02T06:17:44.571Z	Modus	reachable
-2027-01-02T06:17:44.571Z	Monk	reachable
-2027-01-02T06:17:44.571Z	Monumental	reachable
-2027-01-02T06:17:44.571Z	Natter	reachable
-2027-01-02T06:17:44.571Z	Nebulock	reachable
-2027-01-02T06:17:44.571Z	Nectar Social	slug_gone
-2027-01-02T06:17:44.571Z	Neko Health	reachable
-2027-01-02T06:17:44.571Z	Nelo	reachable
-2027-01-02T06:17:44.571Z	NerdWallet	reachable
-2027-01-02T06:17:44.571Z	Nestmed	reachable
-2027-01-02T06:17:44.571Z	Netic	reachable
-2027-01-02T06:17:44.571Z	Neural Concept	reachable
-2027-01-02T06:17:44.571Z	Neurophos	reachable
-2027-01-02T06:17:44.571Z	Norm Ai	slug_gone
-2027-01-02T06:17:44.571Z	Normal Computing	reachable
-2027-01-02T06:17:44.571Z	Nova Intelligence	reachable
-2027-01-02T06:17:44.571Z	Novita AI	reachable
-2027-01-02T06:17:44.571Z	Nox Metals	reachable
-2027-01-02T06:17:44.571Z	Numeral	reachable
-2027-01-02T06:17:44.571Z	Olix	reachable
-2027-01-02T06:17:44.571Z	OneCrew	reachable
-2027-01-02T06:17:44.571Z	OpenAI	reachable
-2027-01-02T06:17:44.571Z	OpenEvidence	empty
-2027-01-02T06:17:44.571Z	OpenRouter	reachable
-2027-01-02T06:17:44.571Z	Oratomic	reachable
-2027-01-02T06:17:44.571Z	Orbital Industries	reachable
-2027-01-02T06:17:44.571Z	Outmarket AI	reachable
-2027-01-02T06:17:44.571Z	Pangram Labs	reachable
-2027-01-02T06:17:44.571Z	Paradigm	reachable
-2027-01-02T06:17:44.571Z	Partiful	reachable
-2027-01-02T06:17:44.571Z	Pathwork	reachable
-2027-01-02T06:17:44.571Z	Patreon	reachable
-2027-01-02T06:17:44.571Z	Pennylane	reachable
-2027-01-02T06:17:44.571Z	Perfect Venue	reachable
-2027-01-02T06:17:44.571Z	Periodic	reachable
-2027-01-02T06:17:44.571Z	PermitFlow	reachable
-2027-01-02T06:17:44.571Z	Perry Weather	reachable
-2027-01-02T06:17:44.571Z	Persona AI	reachable
-2027-01-02T06:17:44.571Z	Phantom	reachable
-2027-01-02T06:17:44.571Z	Phoebe	reachable
-2027-01-02T06:17:44.571Z	Physical Intelligence	reachable
-2027-01-02T06:17:44.571Z	Plain	reachable
-2027-01-02T06:17:44.571Z	Poolside AI	reachable
-2027-01-02T06:17:44.571Z	Poseidon Aerospace	reachable
-2027-01-02T06:17:44.571Z	PostHog	reachable
-2027-01-02T06:17:44.571Z	Prime Intellect	reachable
-2027-01-02T06:17:44.571Z	Probook	reachable
-2027-01-02T06:17:44.571Z	Project Eleven	reachable
-2027-01-02T06:17:44.571Z	Protege	reachable
-2027-01-02T06:17:44.571Z	Proxima Fusion	reachable
-2027-01-02T06:17:44.571Z	QuantWare	reachable
-2027-01-02T06:17:44.571Z	Quartermaster	reachable
-2027-01-02T06:17:44.571Z	Quindar	reachable
-2027-01-02T06:17:44.571Z	Railway	reachable
-2027-01-02T06:17:44.571Z	Rain	reachable
-2027-01-02T06:17:44.571Z	Rainmaker Technology Corporation	reachable
-2027-01-02T06:17:44.571Z	Ramp	reachable
-2027-01-02T06:17:44.571Z	Realm Alliance	reachable
-2027-01-02T06:17:44.571Z	Redesign Health	reachable
-2027-01-02T06:17:44.571Z	ReflectionAI	reachable
-2027-01-02T06:17:44.571Z	Relay	reachable
-2027-01-02T06:17:44.571Z	Relevance AI	reachable
-2027-01-02T06:17:44.571Z	Reliable Robotics	reachable
-2027-01-02T06:17:44.571Z	Render	reachable
-2027-01-02T06:17:44.571Z	Replit	reachable
-2027-01-02T06:17:44.571Z	Restate	reachable
-2027-01-02T06:17:44.571Z	Revel	reachable
-2027-01-02T06:17:44.571Z	Rho	reachable
-2027-01-02T06:17:44.571Z	Rhoda AI	reachable
-2027-01-02T06:17:44.571Z	Ricursive Intelligence	reachable
-2027-01-02T06:17:44.571Z	Also.	reachable
-2027-01-02T06:17:44.571Z	River	reachable
-2027-01-02T06:17:44.571Z	Root Access	reachable
-2027-01-02T06:17:44.571Z	RUNE	reachable
-2027-01-02T06:17:44.571Z	Runlayer	reachable
-2027-01-02T06:17:44.571Z	Runway	reachable
-2027-01-02T06:17:44.571Z	Sable	reachable
-2027-01-02T06:17:44.571Z	Sapiom	reachable
-2027-01-02T06:17:44.571Z	Saris	reachable
-2027-01-02T06:17:44.571Z	Sarvam AI	reachable
-2027-01-02T06:17:44.571Z	Wordware	reachable
-2027-01-02T06:17:44.571Z	Scan.com	reachable
-2027-01-02T06:17:44.571Z	Scribe	reachable
-2027-01-02T06:17:44.571Z	Seneca	reachable
-2027-01-02T06:17:44.571Z	Sequence	reachable
-2027-01-02T06:17:44.571Z	Sereact	reachable
-2027-01-02T06:17:44.571Z	Serval	reachable
-2027-01-02T06:17:44.571Z	Sesame	reachable
-2027-01-02T06:17:44.571Z	Siena AI	reachable
-2027-01-02T06:17:44.571Z	Silna	reachable
-2027-01-02T06:17:44.571Z	Slash	reachable
-2027-01-02T06:17:44.571Z	Socket	reachable
-2027-01-02T06:17:44.571Z	Socure	reachable
-2027-01-02T06:17:44.571Z	Sola	reachable
-2027-01-02T06:17:44.571Z	Solstice	reachable
-2027-01-02T06:17:44.571Z	Speakeasy	reachable
-2027-01-02T06:17:44.571Z	SpotOn	reachable
-2027-01-02T06:17:44.571Z	Stacks	reachable
-2027-01-02T06:17:44.571Z	Starbridge	reachable
-2027-01-02T06:17:44.571Z	Strava	reachable
-2027-01-02T06:17:44.571Z	Stuut	reachable
-2027-01-02T06:17:44.571Z	Summation	reachable
-2027-01-02T06:17:44.571Z	sunday	reachable
-2027-01-02T06:17:44.571Z	Suno	reachable
-2027-01-02T06:17:44.571Z	Swarm Aero	reachable
-2027-01-02T06:17:44.571Z	SweatPals	reachable
-2027-01-02T06:17:44.571Z	Synthflow AI	slug_gone
-2027-01-02T06:17:44.571Z	Tabs	reachable
-2027-01-02T06:17:44.571Z	Tacit	reachable
-2027-01-02T06:17:44.571Z	Take2 AI	reachable
-2027-01-02T06:17:44.571Z	Taktile	reachable
-2027-01-02T06:17:44.571Z	Tandem Health	reachable
-2027-01-02T06:17:44.571Z	TAR	reachable
-2027-01-02T06:17:44.571Z	Tarro	reachable
-2027-01-02T06:17:44.571Z	Taxo	reachable
-2027-01-02T06:17:44.571Z	Tenex	reachable
-2027-01-02T06:17:44.571Z	Tennr	reachable
-2027-01-02T06:17:44.571Z	Titan	reachable
-2027-01-02T06:17:44.571Z	TLDR	reachable
-2027-01-02T06:17:44.571Z	Tonic.ai	empty
-2027-01-02T06:17:44.571Z	Tools for Humanity	reachable
-2027-01-02T06:17:44.571Z	Traba	reachable
-2027-01-02T06:17:44.571Z	Trajectory	reachable
-2027-01-02T06:17:44.571Z	TriEdge Investments	reachable
-2027-01-02T06:17:44.571Z	Turnkey	reachable
-2027-01-02T06:17:44.571Z	Turquoise Health	reachable
-2027-01-02T06:17:44.571Z	Twelve Labs	reachable
-2027-01-02T06:17:44.571Z	Two Dots	slug_gone
-2027-01-02T06:17:44.571Z	TypeSafe AI	reachable
-2027-01-02T06:17:44.571Z	UFORCE	reachable
-2027-01-02T06:17:44.571Z	Unit	reachable
-2027-01-02T06:17:44.571Z	PRO Unlimited	reachable
-2027-01-02T06:17:44.571Z	Upside	reachable
-2027-01-02T06:17:44.571Z	Valinor	reachable
-2027-01-02T06:17:44.571Z	Valon	reachable
-2027-01-02T06:17:44.571Z	Vanta	reachable
-2027-01-02T06:17:44.571Z	Vendelux	reachable
-2027-01-02T06:17:44.571Z	Venn	reachable
-2027-01-02T06:17:44.571Z	Vesta	reachable
-2027-01-02T06:17:44.571Z	Viktorious Holdings	empty
-2027-01-02T06:17:44.571Z	Vitalize	reachable
-2027-01-02T06:17:44.571Z	Vizcom	reachable
-2027-01-02T06:17:44.571Z	Vocca	reachable
-2027-01-02T06:17:44.571Z	Volta Infrastructure Holdings Limited	reachable
-2027-01-02T06:17:44.571Z	Warp	reachable
-2027-01-02T06:17:44.571Z	Watney Robotics Inc	reachable
-2027-01-02T06:17:44.571Z	webAI	reachable
-2027-01-02T06:17:44.571Z	WindBorne	reachable
-2027-01-02T06:17:44.571Z	Wispr Flow	reachable
-2027-01-02T06:17:44.571Z	Daydream	reachable
-2027-01-02T06:17:44.571Z	Pace	reachable
-2027-01-02T06:17:44.571Z	Wordsmith AI	reachable
-2027-01-02T06:17:44.571Z	XBOW	reachable
-2027-01-02T06:17:44.571Z	XONA	reachable
-2027-01-02T06:17:44.571Z	Zip	reachable
-2027-01-02T06:17:44.571Z	AcuityMD	reachable
-2027-01-02T06:17:44.571Z	Allen Control Systems	slug_gone
-2027-01-02T06:17:44.571Z	Arc Institute	reachable
-2027-01-02T06:17:44.571Z	Array	unknown
-2027-01-02T06:17:44.571Z	Blend	reachable
-2027-01-02T06:17:44.571Z	Bluefish AI	reachable
-2027-01-02T06:17:44.571Z	Capitolis	empty
-2027-01-02T06:17:44.571Z	Carta	reachable
-2027-01-02T06:17:44.571Z	Chan Zuckerberg Initiative	slug_gone
-2027-01-02T06:17:44.571Z	Checkr	reachable
-2027-01-02T06:17:44.571Z	Claros	slug_gone
-2027-01-02T06:17:44.571Z	Clear Street	reachable
-2027-01-02T06:17:44.571Z	ClickHouse	slug_gone
-2027-01-02T06:17:44.571Z	Cortex	reachable
-2027-01-02T06:17:44.571Z	Curaleaf	reachable
-2027-01-02T06:17:44.571Z	Databento	reachable
-2027-01-02T06:17:44.571Z	Datacor, Inc.	reachable
-2027-01-02T06:17:44.571Z	Dirac, Inc.	reachable
-2027-01-02T06:17:44.571Z	Duolingo	reachable
-2027-01-02T06:17:44.571Z	Efficient Computer	reachable
-2027-01-02T06:17:44.571Z	EQT Corporation	reachable
-2027-01-02T06:17:44.571Z	Farther	reachable
-2027-01-02T06:17:44.571Z	Fay	reachable
-2027-01-02T06:17:44.571Z	Fractile	slug_gone
-2027-01-02T06:17:44.571Z	Garner Health	reachable
-2027-01-02T06:17:44.571Z	Gather AI	reachable
-2027-01-02T06:17:44.571Z	Gelber Group	reachable
-2027-01-02T06:17:44.571Z	GOAT Group	reachable
-2027-01-02T06:17:44.571Z	Gradial	reachable
-2027-01-02T06:17:44.571Z	Hark	reachable
-2027-01-02T06:17:44.571Z	Harness	reachable
-2027-01-02T06:17:44.571Z	Hasbro	reachable
-2027-01-02T06:17:44.571Z	Honeycomb	reachable
-2027-01-02T06:17:44.571Z	Island	reachable
-2027-01-02T06:17:44.571Z	Kargo	reachable
-2027-01-02T06:17:44.571Z	Lightmatter	unknown
-2027-01-02T06:17:44.571Z	Lila Sciences	reachable
-2027-01-02T06:17:44.571Z	Lithic	reachable
-2027-01-02T06:17:44.571Z	Loop	slug_gone
-2027-01-02T06:17:44.571Z	Lucid Bots	slug_gone
-2027-01-02T06:17:44.571Z	M0	reachable
-2027-01-02T06:17:44.571Z	Maven Robotics	reachable
-2027-01-02T06:17:44.571Z	MEMX	reachable
-2027-01-02T06:17:44.571Z	Mixpanel	reachable
-2027-01-02T06:17:44.571Z	Nava	reachable
-2027-01-02T06:17:44.571Z	NavVis	reachable
-2027-01-02T06:17:44.571Z	Nex	reachable
-2027-01-02T06:17:44.571Z	Novig	slug_gone
-2027-01-02T06:17:44.571Z	Orkes	reachable
-2027-01-02T06:17:44.571Z	Pacific Fusion	reachable
-2027-01-02T06:17:44.571Z	Panthalassa	reachable
-2027-01-02T06:17:44.571Z	Parallel Systems	reachable
-2027-01-02T06:17:44.571Z	Pave	reachable
-2027-01-02T06:17:44.571Z	Perplexity	slug_gone
-2027-01-02T06:17:44.571Z	Podium	reachable
-2027-01-02T06:17:44.571Z	Quince	reachable
-2027-01-02T06:17:44.571Z	Relay	reachable
-2027-01-02T06:17:44.571Z	Retool	slug_gone
-2027-01-02T06:17:44.571Z	RF-SMART	reachable
-2027-01-02T06:17:44.571Z	River AI	reachable
-2027-01-02T06:17:44.571Z	RoboForce	reachable
-2027-01-02T06:17:44.571Z	Sage	reachable
-2027-01-02T06:17:44.571Z	SambaNova	reachable
-2027-01-02T06:17:44.571Z	Skyryse	reachable
-2027-01-02T06:17:44.571Z	Spade	empty
-2027-01-02T06:17:44.571Z	State Affairs	reachable
-2027-01-02T06:17:44.571Z	Pillar	slug_gone
-2027-01-02T06:17:44.571Z	Suki	reachable
-2027-01-02T06:17:44.571Z	Tia	reachable
-2027-01-02T06:17:44.571Z	Tines	reachable
-2027-01-02T06:17:44.571Z	True Anomaly	reachable
-2027-01-02T06:17:44.571Z	Twin Health	reachable
-2027-01-02T06:17:44.571Z	Unframe AI	reachable
-2027-01-02T06:17:44.571Z	Vast	unknown
-2027-01-02T06:17:44.571Z	Vestwell	reachable
-2027-01-02T06:17:44.571Z	Visia	slug_gone
-2027-01-02T06:17:44.571Z	Woolpert	reachable
-2027-01-02T06:17:44.571Z	World Labs	slug_gone
-2027-01-02T06:17:44.571Z	You.com	reachable
-2027-01-02T06:17:44.571Z	Acron Aviation	reachable
-2027-01-02T06:17:44.571Z	Airalo	reachable
-2027-01-02T06:17:44.571Z	Alice	reachable
-2027-01-02T06:17:44.571Z	Azul Systems	reachable
-2027-01-02T06:17:44.571Z	Collate	reachable
-2027-01-02T06:17:44.571Z	Finch	reachable
-2027-01-02T06:17:44.571Z	Hustle Fund	reachable
-2027-01-02T06:17:44.571Z	Grand Games	reachable
-2027-01-02T06:17:44.571Z	Gravis Robotics	reachable
-2027-01-02T06:17:44.571Z	Hermeus	reachable
-2027-01-02T06:17:44.571Z	Humble Robotics	reachable
-2027-01-02T06:17:44.571Z	Pivotal Software	empty
-2027-01-02T06:17:44.571Z	Layup Parts	reachable
-2027-01-02T06:17:44.571Z	Lumafield	reachable
-2027-01-02T06:17:44.571Z	Mythic	reachable
-2027-01-02T06:17:44.571Z	Rylo Inc.	slug_gone
-2027-01-02T06:17:44.571Z	Shield AI	empty
-2027-01-02T06:17:44.571Z	Superstate	reachable
-2027-01-02T06:17:44.571Z	UNTIL	reachable
-2027-01-02T06:17:44.571Z	Valarian	reachable
-2027-01-02T06:17:44.571Z	WHOOP	empty
-2027-01-02T06:17:44.571Z	Yuno	reachable
-2027-01-02T06:17:44.571Z	Accenture	reachable
-2027-01-02T06:17:44.571Z	Nissan	unknown
-2027-01-02T06:17:44.571Z	Allstate	unknown
-2027-01-02T06:17:44.571Z	American Family Insurance	unknown
-2027-01-02T06:17:44.571Z	Berkadia	unknown
-2027-01-02T06:17:44.571Z	Boeing	unknown
-2027-01-02T06:17:44.571Z	Boeing	unknown
-2027-01-02T06:17:44.571Z	Boston Dynamics	unknown
-2027-01-02T06:17:44.571Z	Marigold USA, Inc.	unknown
-2027-01-02T06:17:44.571Z	Caterpillar Inc.	unknown
-2027-01-02T06:17:44.571Z	CME Group	unknown
-2027-01-02T06:17:44.571Z	Comcast	reachable
-2027-01-02T06:17:44.571Z	DTN	unknown
-2027-01-02T06:17:44.571Z	Duke Energy	unknown
-2027-01-02T06:17:44.571Z	eBay	unknown
-2027-01-02T06:17:44.571Z	Equifax	unknown
-2027-01-02T06:17:44.571Z	General Dynamics Information Technology	unknown
-2027-01-02T06:17:44.571Z	GE Aerospace	reachable
-2027-01-02T06:17:44.571Z	General Motors	reachable
-2027-01-02T06:17:44.571Z	Gordon Food Service	unknown
-2027-01-02T06:17:44.571Z	RTX	unknown
-2027-01-02T06:17:44.571Z	Highmark Health	unknown
-2027-01-02T06:17:44.571Z	HonorHealth	reachable
-2027-01-02T06:17:44.571Z	IMEG	unknown
-2027-01-02T06:17:44.571Z	Lanteris Space Systems	reachable
-2027-01-02T06:17:44.571Z	Illinois Tool Works	reachable
-2027-01-02T06:17:44.571Z	Blue Yonder	empty
-2027-01-02T06:17:44.571Z	Blue Yonder	empty
-2027-01-02T06:17:44.571Z	JLL	unknown
-2027-01-02T06:17:44.571Z	Relativity	unknown
-2027-01-02T06:17:44.571Z	KION Group	unknown
-2027-01-02T06:17:44.571Z	KLA Corporation	unknown
-2027-01-02T06:17:44.571Z	KLA Corporation	unknown
-2027-01-02T06:17:44.571Z	Kohl's	unknown
-2027-01-02T06:17:44.571Z	Life Fitness	reachable
-2027-01-02T06:17:44.571Z	Eli Lilly and Company	reachable
-2027-01-02T06:17:44.571Z	McKesson Corporation	unknown
-2027-01-02T06:17:44.571Z	Medtronic	unknown
-2027-01-02T06:17:44.571Z	Moog	unknown
-2027-01-02T06:17:44.571Z	Motorola Solutions	reachable
-2027-01-02T06:17:44.571Z	Nationwide	unknown
-2027-01-02T06:17:44.571Z	NVIDIA	unknown
-2027-01-02T06:17:44.571Z	Parsons	unknown
-2027-01-02T06:17:44.571Z	Priority1	unknown
-2027-01-02T06:17:44.571Z	Prologis	unknown
-2027-01-02T06:17:44.571Z	RELX	unknown
-2027-01-02T06:17:44.571Z	Rockwell Automation	unknown
-2027-01-02T06:17:44.571Z	Ryan Companies	unknown
-2027-01-02T06:17:44.571Z	SchoolsFirst Federal Credit Union	unknown
-2027-01-02T06:17:44.571Z	Service Corporation International	unknown
-2027-01-02T06:17:44.571Z	Samsung Electronics	reachable
-2027-01-02T06:17:44.571Z	Schweitzer Engineering Laboratories	unknown
-2027-01-02T06:17:44.571Z	State of Nebraska	reachable
-2027-01-02T06:17:44.571Z	St. Jude Children's Research Hospital	unknown
-2027-01-02T06:17:44.571Z	Stord	reachable
-2027-01-02T06:17:44.571Z	SUSE	unknown
-2027-01-02T06:17:44.571Z	Tandem Diabetes Care	reachable
-2027-01-02T06:17:44.571Z	Callaway	unknown
-2027-01-02T06:17:44.571Z	Thomson Reuters	unknown
-2027-01-02T06:17:44.571Z	Trane Technologies	reachable
-2027-01-02T06:17:44.571Z	Vanguard	reachable
-2027-01-02T06:17:44.571Z	Victaulic	unknown
-2027-01-02T06:17:44.571Z	The Washington Post	unknown
-2027-01-02T06:17:44.571Z	Workiva	reachable
-2027-01-02T06:17:44.571Z	Worldwide Clinical Trials	unknown
-2027-01-02T06:17:44.571Z	Conner Strong & Buckelew	reachable
-2027-01-02T06:17:44.571Z	Gallup	reachable
-2027-01-02T06:17:44.571Z	Nimble Robotics	reachable
-2027-01-02T06:17:44.571Z	Lennar	unknown
-2027-01-02T06:17:44.571Z	Binance.US	reachable
-2027-01-02T06:17:44.571Z	Capable Labs	reachable
-2027-01-02T06:17:44.571Z	Eka Robotics	reachable
-2027-01-02T06:17:44.571Z	LatchBio	reachable
-2027-01-02T06:17:44.571Z	Affirm	reachable
-2027-01-02T06:17:44.571Z	Anduril Industries	unknown
-2027-01-02T06:17:44.571Z	Astera Labs	reachable
-2027-01-02T06:17:44.571Z	Cymulate	reachable
-2027-01-02T06:17:44.571Z	DoorDash	reachable
-2027-01-02T06:17:44.571Z	DV Trading	reachable
-2027-01-02T06:17:44.571Z	Electra.aero	reachable
-2027-01-02T06:17:44.571Z	Enformion	reachable
-2027-01-02T06:17:44.571Z	Figma	unknown
-2027-01-02T06:17:44.571Z	Hyliion	reachable
-2027-01-02T06:17:44.571Z	Justworks	unknown
-2027-01-02T06:17:44.571Z	Neuralink	unknown
-2027-01-02T06:17:44.571Z	OpenEye	reachable
-2027-01-02T06:17:44.571Z	Vestmark	reachable
-2027-01-02T06:17:44.571Z	Voloridge Investment Management	reachable
-2027-01-02T06:17:44.571Z	Cirrus Logic	reachable
-2027-01-02T06:17:44.571Z	EnableComp	reachable
-2027-01-02T06:17:44.571Z	Rainmaker Technology Corporation	reachable
-2027-01-02T06:17:44.571Z	Thea Energy	reachable
-2027-01-02T06:17:44.571Z	Venus Aerospace	reachable
-2027-01-02T06:17:44.571Z	Very Good Security	reachable
-2027-01-02T06:17:44.571Z	Applied Materials	unknown
-2027-01-02T06:17:44.571Z	Ambarella	reachable
-2027-01-02T06:17:44.571Z	AssuranceAmerica	reachable
-2027-01-02T06:17:44.571Z	The Baldwin Group	unknown
-2027-01-02T06:17:44.571Z	Brooks Automation	reachable
-2027-01-02T06:17:44.571Z	Canvas, Inc.	reachable
-2027-01-02T06:17:44.571Z	Capital One	reachable
-2027-01-02T06:17:44.571Z	Solar Turbines	reachable
-2027-01-02T06:17:44.571Z	Cenovus Energy	unknown
-2027-01-02T06:17:44.571Z	CGB Enterprises	reachable
-2027-01-02T06:17:44.571Z	Danaher Corporation	unknown
-2027-01-02T06:17:44.571Z	DaVita	unknown
-2027-01-02T06:17:44.571Z	Fannie Mae	unknown
-2027-01-02T06:17:44.571Z	First Quality Enterprises	unknown
-2027-01-02T06:17:44.571Z	Flex	unknown
-2027-01-02T06:17:44.571Z	Globus Medical	unknown
-2027-01-02T06:17:44.571Z	Harris Computer	unknown
-2027-01-02T06:17:44.571Z	The Home Depot	reachable
-2027-01-02T06:17:44.571Z	ING Group	reachable
-2027-01-02T06:17:44.571Z	Jain Global	unknown
-2027-01-02T06:17:44.571Z	J.B. Hunt Transport Services	reachable
-2027-01-02T06:17:44.571Z	Lighthouse Electric Company, Inc.	reachable
-2027-01-02T06:17:44.571Z	Mars, Incorporated	reachable
-2027-01-02T06:17:44.571Z	McKesson Corporation	unknown
-2027-01-02T06:17:44.571Z	The Mosaic Company	reachable
-2027-01-02T06:17:44.571Z	DPR Construction	unknown
-2027-01-02T06:17:44.571Z	Cencora	unknown
-2027-01-02T06:17:44.571Z	National Indemnity Company	unknown
-2027-01-02T06:17:44.571Z	Parkland Health	reachable
-2027-01-02T06:17:44.571Z	Procter & Gamble	unknown
-2027-01-02T06:17:44.571Z	PHINIA	unknown
-2027-01-02T06:17:44.571Z	ProMach	reachable
-2027-01-02T06:17:44.571Z	San José State University Research Foundation	reachable
-2027-01-02T06:17:44.571Z	Corewell Health	unknown
-2027-01-02T06:17:44.571Z	Surescripts	reachable
-2027-01-02T06:17:44.571Z	Perseus Group	reachable
-2027-01-02T06:17:44.571Z	Tempus AI	unknown
-2027-01-02T06:17:44.571Z	Trinity Life Sciences	reachable
-2027-01-02T06:17:44.571Z	University of Arkansas System	unknown
-2027-01-02T06:17:44.571Z	Wayve	reachable
-2027-01-02T06:17:44.571Z	Micron Technology	reachable
-2027-01-02T06:17:44.571Z	Skydio	reachable
-2027-01-02T06:17:44.571Z	Humana	unknown
-2027-01-02T06:17:44.571Z	Medline	unknown
-2027-01-02T06:17:44.571Z	Stryker	reachable
-2027-01-02T06:17:44.571Z	AnySignal	reachable
-2027-01-02T06:17:44.571Z	Chainalysis	reachable
-2027-01-02T06:17:44.571Z	NTT DATA AIVista	reachable
-2027-01-02T06:17:44.571Z	Outset	reachable
-2027-01-02T06:17:44.571Z	PAR Technology	reachable
-2027-01-02T06:17:44.571Z	Poesis	reachable
-2027-01-02T06:17:44.571Z	Pramaana Labs	reachable
-2027-01-02T06:17:44.571Z	Recall.ai	reachable
-2027-01-02T06:17:44.571Z	Substack	reachable
-2027-01-02T06:17:44.571Z	Whop	reachable
-2027-01-02T06:17:44.571Z	Zefr	reachable
-2027-01-02T06:17:44.571Z	Anaplan	reachable
-2027-01-02T06:17:44.571Z	Cloudflare	unknown
-2027-01-02T06:17:44.571Z	Cayuse	reachable
-2027-01-02T06:17:44.571Z	Element Biosciences	reachable
-2027-01-02T06:17:44.571Z	Minitab	reachable
-2027-01-02T06:17:44.571Z	Planet Labs	reachable
-2027-01-02T06:17:44.571Z	Ridgeline	unknown
-2027-01-02T06:17:44.571Z	Tenstorrent	reachable
-2027-01-02T06:17:44.571Z	Prime Electric	reachable
-2027-01-02T06:17:44.571Z	Rhombus	reachable
-2027-01-02T06:17:44.571Z	CSAA Insurance Group	reachable
-2027-01-02T06:17:44.571Z	Dauch Corporation	reachable
-2027-01-02T06:17:44.571Z	The AES Corporation	reachable
-2027-01-02T06:17:44.571Z	Alkegen	unknown
-2027-01-02T06:17:44.571Z	Viridien	unknown
-2027-01-02T06:17:44.571Z	CIBC	unknown
-2027-01-02T06:17:44.571Z	Jet Propulsion Laboratory	unknown
-2027-01-02T06:17:44.571Z	Extra Space Storage	unknown
-2027-01-02T06:17:44.571Z	Fidelity Investments	unknown
-2027-01-02T06:17:44.571Z	Granite Construction Incorporated	reachable
-2027-01-02T06:17:44.571Z	Greystone Asset Management	reachable
-2027-01-02T06:17:44.571Z	Jain Global	unknown
-2027-01-02T06:17:44.571Z	KLA Corporation	unknown
-2027-01-02T06:17:44.571Z	Kyndryl	unknown
-2027-01-02T06:17:44.571Z	Siemens Healthineers	unknown
-2027-01-02T06:17:44.571Z	The Ohio State University	unknown
-2027-01-02T06:17:44.571Z	Pape-Dawson Engineers	reachable
-2027-01-02T06:17:44.571Z	GBH	unknown
-2027-01-02T06:17:44.571Z	PwC	unknown
-2027-01-02T06:17:44.571Z	Rakuten Group	unknown
-2027-01-02T06:17:44.571Z	Rite-Hite	reachable
-2027-01-02T06:17:44.571Z	Rolls-Royce	unknown
-2027-01-02T06:17:44.571Z	Schnuck Markets	reachable
-2027-01-02T06:17:44.571Z	Southwest Airlines	unknown
-2027-01-02T06:17:44.571Z	Thales	unknown
-2027-01-02T06:17:44.571Z	Thales	unknown
-2027-01-02T06:17:44.571Z	Wilbur-Ellis	reachable
-2027-01-02T06:17:44.571Z	Wonder	unknown
-2027-01-02T06:17:44.571Z	Airbound	reachable
-2027-01-02T06:17:44.571Z	Alta Ares	reachable
-2027-01-02T06:17:44.571Z	Atira	reachable
-2027-01-02T06:17:44.571Z	Braintrust	reachable
-2027-01-02T06:17:44.571Z	Commure	reachable
-2027-01-02T06:17:44.571Z	Convey	reachable
-2027-01-02T06:17:44.571Z	Eight Sleep	reachable
-2027-01-02T06:17:44.571Z	Gimlet Labs, Inc.	reachable
-2027-01-02T06:17:44.571Z	Horizon3.ai	reachable
-2027-01-02T06:17:44.571Z	MERCOR	reachable
-2027-01-02T06:17:44.571Z	Morpho	reachable
-2027-01-02T06:17:44.571Z	Partly	reachable
-2027-01-02T06:17:44.571Z	Salmon	reachable
-2027-01-02T06:17:44.571Z	Sandbar	reachable
-2027-01-02T06:17:44.571Z	Saronic Technologies	reachable
-2027-01-02T06:17:44.571Z	Simile	reachable
-2027-01-02T06:17:44.571Z	Standard Bots	reachable
-2027-01-02T06:17:44.571Z	TensorWave	reachable
-2027-01-02T06:17:44.571Z	Terra AI	reachable
-2027-01-02T06:17:44.571Z	Vega	reachable
-2027-01-02T06:17:44.571Z	AutoNation	unknown
-2027-01-02T06:17:44.571Z	Weave	reachable
-2027-01-02T06:17:44.571Z	GuidePoint Security	unknown
-2027-01-02T06:17:44.571Z	Orenda	reachable
-2027-01-02T06:17:44.571Z	Everpure	reachable
-2027-01-02T06:17:44.571Z	CrowdHealth	reachable
-2027-01-02T06:17:44.571Z	Reply S.p.A.	reachable
-2027-01-02T06:17:44.571Z	Veeva Systems	reachable
-2027-01-02T06:17:44.571Z	Jurgensen Companies	unknown
-2027-01-02T06:17:44.571Z	Latent Health	reachable
-2027-01-02T06:17:44.571Z	Peec AI	reachable
-2027-01-02T06:17:44.571Z	SideShift	reachable
-2027-01-02T06:17:44.571Z	Widget Factory	reachable
-2027-01-02T06:17:44.571Z	AvidXchange	reachable
-2027-01-02T06:17:44.571Z	CHAOS Industries	reachable
-2027-01-02T06:17:44.571Z	American Cancer Society	unknown
-2027-01-02T06:17:44.571Z	City of Baltimore	unknown
-2027-01-02T06:17:44.571Z	BP	reachable
-2027-01-02T06:17:44.571Z	The Chemours Company	unknown
-2027-01-02T06:17:44.571Z	Enbridge	reachable
-2027-01-02T06:17:44.571Z	Teledyne Technologies	reachable
-2027-01-02T06:17:44.571Z	Freddie Mac	unknown
-2027-01-02T06:17:44.571Z	GE Vernova	unknown
-2027-01-02T06:17:44.571Z	Inspire Brands	unknown
-2027-01-02T06:17:44.571Z	State of Maine	reachable
-2027-01-02T06:17:44.571Z	Ryder	unknown
-2027-01-02T06:17:44.571Z	SHI International	reachable
-2027-01-02T06:17:44.571Z	University Medical Center	unknown
-2027-01-02T06:17:44.571Z	WaterBridge	unknown
-2027-01-02T06:17:44.571Z	Backblaze	reachable
-2027-01-02T06:17:44.571Z	Horace Mann Educators Corporation	reachable
-2027-01-02T06:17:44.571Z	IMC	reachable
-2027-01-02T06:17:44.571Z	Point72 Asset Management	unknown
-2027-01-02T06:17:44.571Z	The Farmer's Dog	reachable
-2027-01-02T06:17:44.571Z	Twitch Interactive	reachable
-2027-01-02T06:17:44.571Z	Assurant	unknown
-2027-01-02T06:17:44.571Z	Citi	unknown
-2027-01-02T06:17:44.571Z	Gundersen Health System	unknown
-2027-01-02T06:17:44.571Z	Jabil	unknown
-2027-01-02T06:17:44.571Z	London Stock Exchange Group	unknown
-2027-01-02T06:17:44.571Z	PacificSource	unknown
-2027-01-02T06:17:44.571Z	ProPetro Services	unknown
-2027-01-02T06:17:44.571Z	ProPetro Services	unknown
-2027-01-02T06:17:44.571Z	Lyric	reachable
-2027-01-02T06:17:44.571Z	AeroVironment	reachable
-2027-01-02T06:17:44.571Z	Bright Horizons	unknown
-2027-01-02T06:17:44.571Z	Business Integra	empty
-2027-01-02T06:17:44.571Z	Caris Life Sciences	reachable
-2027-01-02T06:17:44.571Z	Clark Construction	reachable
-2027-01-02T06:17:44.571Z	Copart	reachable
-2027-01-02T06:17:44.571Z	Covestro	unknown
-2027-01-02T06:17:44.571Z	GE HealthCare	unknown
-2027-01-02T06:17:44.571Z	Bank of America	reachable
-2027-01-02T06:17:44.571Z	Hunt Electric	auth
-2027-01-02T06:17:44.571Z	KION Group	unknown
-2027-01-02T06:17:44.571Z	Microchip Technology	unknown
-2027-01-02T06:17:44.571Z	M&T Bank	unknown
-2027-01-02T06:17:44.571Z	Panera Bread	unknown
-2027-01-02T06:17:44.571Z	Sonos	unknown
-2027-01-02T06:17:44.571Z	The University of Texas at Austin	reachable
-2027-01-02T06:17:44.571Z	The Weitz Company	reachable
-2027-01-02T06:17:44.571Z	Yale University	unknown
-2027-01-02T06:17:44.571Z	Affiniti	reachable
-2027-01-02T06:17:44.571Z	Lightyear	reachable
-2027-01-02T06:17:44.571Z	Pursuit	reachable
-2027-01-02T06:17:44.571Z	Spectral Labs	reachable
-2027-01-02T06:17:44.571Z	Upchurch	reachable
-2027-01-02T06:17:44.571Z	Zus Health	reachable
-2027-01-02T06:17:44.571Z	Figure	reachable
-2027-01-02T06:17:44.571Z	iCON	reachable
-2027-01-02T06:17:44.571Z	Inversion Space	reachable
-2027-01-02T06:17:44.571Z	Levanta	reachable
-2027-01-02T06:17:44.571Z	MA Capital	reachable
-2027-01-02T06:17:44.571Z	The Pokémon Company International, Inc.	reachable
-2027-01-02T06:17:44.571Z	SharkNinja	reachable
-2027-01-02T06:17:44.571Z	SirenOpt	reachable
-2027-01-02T06:17:44.571Z	SmartAsset	empty
-2027-01-02T06:17:44.571Z	Truveta	reachable
-2027-01-02T06:17:44.571Z	Commonwealth Fusion Systems	reachable
-2027-01-02T06:17:44.571Z	Aristocrat	unknown
-2027-01-02T06:17:44.571Z	Avis Budget Group	unknown
-2027-01-02T06:17:44.571Z	Booz Allen Hamilton	unknown
-2027-01-02T06:17:44.571Z	BlackRock	unknown
-2027-01-02T06:17:44.571Z	Broadridge	reachable
-2027-01-02T06:17:44.571Z	Viridien	unknown
-2027-01-02T06:17:44.571Z	Carnegie Mellon University	unknown
-2027-01-02T06:17:44.571Z	Cornell University	unknown
-2027-01-02T06:17:44.571Z	Etsy	reachable
-2027-01-02T06:17:44.571Z	Evolent Health	unknown
-2027-01-02T06:17:44.571Z	FINRA	unknown
-2027-01-02T06:17:44.571Z	Health Care Service Corporation	unknown
-2027-01-02T06:17:44.571Z	Health Research, Inc.	unknown
-2027-01-02T06:17:44.571Z	Johnson & Johnson	unknown
-2027-01-02T06:17:44.571Z	JPI	unknown
-2027-01-02T06:17:44.571Z	KeyCorp	reachable
-2027-01-02T06:17:44.571Z	Lee Company	unknown
-2027-01-02T06:17:44.571Z	Nasdaq	unknown
-2027-01-02T06:17:44.571Z	The Pennant Group	unknown
-2027-01-02T06:17:44.571Z	Primerica	unknown
-2027-01-02T06:17:44.571Z	Qualys	reachable
-2027-01-02T06:17:44.571Z	Federal Reserve System	reachable
-2027-01-02T06:17:44.571Z	Rosendin	unknown
-2027-01-02T06:17:44.571Z	Stout	reachable
-2027-01-02T06:17:44.571Z	Stout	reachable
-2027-01-02T06:17:44.571Z	Target	reachable
-2027-01-02T06:17:44.571Z	Thrivent	reachable
-2027-01-02T06:17:44.571Z	TRUMPF	unknown
-2027-01-02T06:17:44.571Z	Milwaukee Tool	unknown
-2027-01-02T06:17:44.571Z	Verizon	reachable
-2027-01-02T06:17:44.571Z	Graphcore	reachable
-2027-01-02T06:17:44.571Z	Eat Just	reachable
-2027-01-02T06:17:44.571Z	Pathstone	reachable
-2027-01-02T06:17:44.571Z	Agilent Technologies	unknown
-2027-01-02T06:17:44.571Z	Ferrovial	unknown
-2027-01-02T06:17:44.571Z	Generac	unknown
-2027-01-02T06:17:44.571Z	Guidewire Software	unknown
-2027-01-02T06:17:44.571Z	Itron	unknown
-2027-01-02T06:17:44.571Z	Itron	unknown
-2027-01-02T06:17:44.571Z	Manulife	unknown
-2027-01-02T06:17:44.571Z	Royal Philips	reachable
-2027-01-02T06:17:44.571Z	Salesforce	reachable
-2027-01-02T06:17:44.571Z	Sandvik	slug_gone
-2027-01-02T06:17:44.571Z	Sandvik	slug_gone
-2027-01-02T06:17:44.571Z	Abby Care	reachable
-2027-01-02T06:17:44.571Z	Bernard	reachable
-2027-01-02T06:17:44.571Z	ClarityPay	reachable
-2027-01-02T06:17:44.571Z	Paraform	reachable
-2027-01-02T06:17:44.571Z	Tessera Labs	reachable
-2027-01-02T06:17:44.571Z	Extend	reachable
-2027-01-02T06:17:44.571Z	EverService	reachable
-2027-01-02T06:17:44.571Z	Cornell University	unknown
-2027-01-02T06:17:44.571Z	Johnson & Johnson	unknown
-2027-01-02T06:17:44.571Z	SpaceXAI	slug_gone
-2027-01-02T06:17:44.571Z	HP Inc.	unknown
-2027-01-02T06:17:44.571Z	Uline	unknown
-2027-01-02T06:17:44.571Z	Ghost	reachable
-2027-01-02T06:17:44.571Z	Thumbtack	reachable
-2027-01-02T06:17:44.571Z	NOETIK	reachable
-2027-01-02T06:17:44.571Z	Nova Credit	reachable
-2027-01-02T06:17:44.571Z	Re:Build Manufacturing	reachable
-2027-01-02T06:17:44.571Z	Schonfeld	reachable
-2027-01-02T06:17:44.571Z	Tusker	reachable
-2027-01-02T06:17:44.571Z	The Aspen Group	unknown
-2027-01-02T06:17:44.571Z	Viridien	unknown
-2027-01-02T06:17:44.571Z	Cambridge Investment Research	reachable
-2027-01-02T06:17:44.571Z	HP Inc.	unknown
-2027-01-02T06:17:44.571Z	PJM Interconnection	unknown
-2027-01-02T06:17:44.571Z	QTS Data Centers	unknown
-2027-01-02T06:17:44.571Z	ChipAgents	reachable
-2027-01-02T06:17:44.571Z	Clair	reachable
-2027-01-02T06:17:44.571Z	Crux	reachable
-2027-01-02T06:17:44.571Z	Humanoid	reachable
-2027-01-02T06:17:44.571Z	Mintlify	reachable
-2027-01-02T06:17:44.571Z	Moxie	reachable
-2027-01-02T06:17:44.571Z	Neara	reachable
-2027-01-02T06:17:44.571Z	Salient	reachable
-2027-01-02T06:17:44.571Z	Lee Company	unknown
-2027-01-02T06:17:44.571Z	Aaru	reachable
-2027-01-02T06:17:44.571Z	Cyberhaven	reachable
-2027-01-02T06:17:44.571Z	Telnyx	reachable
-2027-01-02T06:17:44.571Z	LG Energy Solution Arizona	reachable
-2027-01-02T06:17:44.571Z	AstraZeneca	unknown
-2027-01-02T06:17:44.571Z	Cadence Design Systems	unknown
-2027-01-02T06:17:44.571Z	Freudenberg	reachable
-2027-01-02T06:17:44.571Z	Haleon	unknown
-2027-01-02T06:17:44.571Z	Miami University	unknown
-2027-01-02T06:17:44.571Z	Amentum	unknown
-2027-01-02T06:17:44.571Z	d-Matrix	reachable
-2027-01-02T06:17:44.571Z	Quora	reachable
-2027-01-02T06:17:44.571Z	Tin Can	reachable
-2027-01-02T06:17:44.571Z	Cadence Design Systems	unknown
-2027-01-02T06:17:44.571Z	Jane Street	reachable
-2027-01-02T06:17:44.571Z	Hudson River Trading	reachable
-2027-01-02T06:17:44.571Z	Jump Trading	reachable
-2027-01-02T06:17:44.571Z	Jump Crypto	reachable
-2027-01-02T06:17:44.571Z	Optiver	reachable
-2027-01-02T06:17:44.571Z	IMC Trading	reachable
-2027-01-02T06:17:44.571Z	Five Rings	reachable
-2027-01-02T06:17:44.571Z	Akuna Capital	reachable
-2027-01-02T06:17:44.571Z	Virtu Financial	reachable
-2027-01-02T06:17:44.571Z	Tower Research Capital	reachable
-2027-01-02T06:17:44.571Z	Old Mission	slug_gone
-2027-01-02T06:17:44.571Z	Belvedere Trading	reachable
-2027-01-02T06:17:44.571Z	Bridgewater Associates	reachable
-2027-01-02T06:17:44.571Z	AQR Capital Management	reachable
-2027-01-02T06:17:44.571Z	Squarepoint Capital	reachable
-2027-01-02T06:17:44.571Z	Radix Trading (University)	reachable
-2027-01-02T06:17:44.571Z	Radix Trading (Experienced)	reachable
-2027-01-02T06:17:44.571Z	Headlands Technologies	reachable
-2027-01-02T06:17:44.571Z	Voleon	reachable
-2027-01-02T06:17:44.571Z	PDT Partners	reachable
-2027-01-02T06:17:44.571Z	Qube Research & Technologies	reachable
-2027-01-02T06:17:44.571Z	Flow Traders	reachable
-2027-01-02T06:17:44.571Z	Chicago Trading Company	reachable
-2027-01-02T06:17:44.571Z	Chicago Trading Company (Campus)	reachable
-2027-01-02T06:17:44.571Z	Geneva Trading	reachable
-2027-01-02T06:17:44.571Z	TransMarket Group	reachable
-2027-01-02T06:17:44.571Z	Maven Securities	reachable
-2027-01-02T06:17:44.571Z	Vatic Labs	reachable
-2027-01-02T06:17:44.571Z	WorldQuant	reachable
-2027-01-02T06:17:44.571Z	Engineers Gate	reachable
-2027-01-02T06:17:44.571Z	Graham Capital Management	reachable
-2027-01-02T06:17:44.571Z	Marshall Wace	empty
-2027-01-02T06:17:44.571Z	ExodusPoint	reachable
-2027-01-02T06:17:44.571Z	Tudor Investment Corp	reachable
-2027-01-02T06:17:44.571Z	Verition Fund Management	reachable
-2027-01-02T06:17:44.571Z	Garda Capital Partners	reachable
-2027-01-02T06:17:44.571Z	Davidson Kempner	reachable
-2027-01-02T06:17:44.571Z	Valkyrie Trading	reachable
-2027-01-02T06:17:44.571Z	Ansatz Capital	reachable
-2027-01-02T06:17:44.571Z	Teza Technologies	reachable
-2027-01-02T06:17:44.571Z	Aquatic Capital Management	reachable
-2027-01-02T06:17:44.571Z	Grasshopper	reachable
-2027-01-02T06:17:44.571Z	Mako Trading	reachable
-2027-01-02T06:17:44.571Z	Eclipse Trading	reachable
-2027-01-02T06:17:44.571Z	Simplex Trading	reachable
-2027-01-02T06:17:44.571Z	Trexquant	reachable
-2027-01-02T06:17:44.571Z	Walleye Capital (Internships)	empty
-2027-01-02T06:17:44.571Z	Weiss Asset Management	reachable
-2027-01-02T06:17:44.571Z	Man Group	reachable
-2027-01-02T06:17:44.571Z	Winton	reachable
-2027-01-02T06:17:44.571Z	XTX Markets	reachable
-2027-01-02T06:17:44.571Z	Capstone Investment Advisors	reachable
-2027-01-02T06:17:44.571Z	Da Vinci Trading	reachable
-2027-01-02T06:17:44.571Z	Quantbot Technologies	reachable
-2027-01-02T06:17:44.571Z	Atto Trading Technologies	reachable
-2027-01-02T06:17:44.571Z	BlackEdge Capital	reachable
-2027-01-02T06:17:44.571Z	Quadrature Capital	reachable
-2027-01-02T06:17:44.571Z	Acadian Asset Management	reachable
-2027-01-02T06:17:44.571Z	AlphaGrep	reachable
-2027-01-02T06:17:44.571Z	Graviton Research Capital	reachable
-2027-01-02T06:17:44.571Z	BlueCrest Capital Management	slug_gone
-2027-01-02T06:17:44.571Z	Selini Capital	reachable
-2027-01-02T06:17:44.571Z	GSR	reachable
-2027-01-02T06:17:44.571Z	Wintermute	reachable
-2027-01-02T06:17:44.571Z	B2C2	reachable
-2027-01-02T06:17:44.571Z	Galaxy Digital	reachable
-2027-01-02T06:17:44.571Z	FalconX	reachable
-2027-01-02T06:17:44.571Z	Talos	reachable
-2027-01-02T06:17:44.571Z	Pico	reachable
-2027-01-02T06:17:44.571Z	IEX Group	reachable
-2027-01-02T06:17:44.571Z	MarketAxess	empty
-2027-01-02T06:17:44.571Z	Robinhood	reachable
-2027-01-02T06:17:44.571Z	Coinbase	reachable
-2027-01-02T06:17:44.571Z	Kalshi	reachable
-2027-01-02T06:17:44.571Z	Gemini	reachable
-2027-01-02T06:17:44.571Z	PEAK6	unknown
-2027-01-02T06:17:44.571Z	Apex Fintech Solutions (PEAK6)	unknown
-2027-01-02T06:17:44.571Z	G-Research	unknown
-2027-01-02T06:17:44.571Z	Options Clearing Corporation (OCC)	unknown
-2027-01-02T06:17:44.571Z	LSEG	unknown
-2027-01-02T06:17:44.571Z	S&P Global	unknown
-2027-01-02T06:17:44.571Z	FactSet	reachable
-2027-01-02T06:17:44.571Z	Barclays	unknown
-2027-01-02T06:17:44.571Z	Morgan Stanley	unknown
-2027-01-02T06:17:44.571Z	Wells Fargo	unknown
-2027-01-02T06:17:44.571Z	Deutsche Bank	unknown
-2027-01-02T06:17:44.571Z	RBC (Early Talent)	unknown
-2027-01-02T06:17:44.571Z	Mizuho Americas	unknown
-2027-01-02T06:17:44.571Z	Wellington Management (Campus)	unknown
-2027-01-02T06:17:44.571Z	Wellington Management	unknown
-2027-01-02T06:17:44.571Z	PIMCO	unknown
-2027-01-02T06:17:44.571Z	Dimensional Fund Advisors	unknown
-2027-01-02T06:17:44.571Z	Mistral AI	reachable
-2027-01-02T06:17:44.571Z	Character.AI	empty
-2027-01-02T06:17:44.571Z	Reka AI	reachable
-2027-01-02T06:17:44.571Z	Imbue	reachable
-2027-01-02T06:17:44.571Z	Liquid AI	reachable
-2027-01-02T06:17:44.571Z	Magic	slug_gone
-2027-01-02T06:17:44.571Z	World Labs	slug_gone
-2027-01-02T06:17:44.571Z	Skild AI	reachable
-2027-01-02T06:17:44.571Z	1X Technologies	reachable
-2027-01-02T06:17:44.571Z	Agility Robotics	reachable
-2027-01-02T06:17:44.571Z	Nuro	reachable
-2027-01-02T06:17:44.571Z	Motional	reachable
-2027-01-02T06:17:44.571Z	Hebbia	reachable
-2027-01-02T06:17:44.571Z	Abridge	reachable
-2027-01-02T06:17:44.571Z	Recursion	reachable
-2027-01-02T06:17:44.571Z	insitro	reachable
-2027-01-02T06:17:44.571Z	Genesis Molecular AI (fka Genesis Therapeutics)	reachable
-2027-01-02T06:17:44.571Z	Fireworks AI	reachable
-2027-01-02T06:17:44.571Z	Cerebras	reachable
-2027-01-02T06:17:44.571Z	CoreWeave (Europe)	reachable
-2027-01-02T06:17:44.571Z	Weights & Biases (CoreWeave)	slug_gone
-2027-01-02T06:17:44.571Z	Anyscale	reachable
-2027-01-02T06:17:44.571Z	Weaviate	reachable
-2027-01-02T06:17:44.571Z	Chroma	slug_gone
-2027-01-02T06:17:44.571Z	Writer	reachable
-2027-01-02T06:17:44.571Z	Jasper	empty
-2027-01-02T06:17:44.571Z	Descript	reachable
-2027-01-02T06:17:44.571Z	Notion	reachable
-2027-01-02T06:17:44.571Z	Duolingo	reachable
-2027-01-02T06:17:44.571Z	Pinterest	reachable
-2027-01-02T06:17:44.571Z	Airbnb	reachable
-2027-01-02T06:17:44.571Z	Lyft	reachable
-2027-01-02T06:17:44.571Z	Instacart	reachable
-2027-01-02T06:17:44.571Z	Stripe	reachable
-2027-01-02T06:17:44.571Z	Brex	reachable
-2027-01-02T06:17:44.571Z	Plaid	reachable
-2027-01-02T06:17:44.571Z	Roblox	reachable
-2027-01-02T06:17:44.571Z	Snap	unknown
-2027-01-02T06:17:44.571Z	Samsara	reachable
-2027-01-02T06:17:44.571Z	Adobe	unknown
-2027-01-02T06:17:44.571Z	Databricks	reachable
-2027-01-02T06:17:44.571Z	Runway	reachable
-2027-01-02T06:17:44.571Z	Pika	reachable
-2027-01-02T06:17:44.571Z	Luma AI	reachable
-2027-01-02T06:17:44.571Z	Black Forest Labs	reachable
-2027-01-02T06:17:44.571Z	Midjourney	reachable
-2027-01-02T06:17:44.571Z	Snorkel AI	reachable
-2027-01-02T06:17:44.571Z	Labelbox	reachable
-2027-01-02T06:17:44.571Z	Handshake (incl. Handshake AI)	reachable
-2027-01-02T06:17:44.571Z	Ambience Healthcare	reachable
-2027-01-02T06:17:44.571Z	AssemblyAI	reachable
-2027-01-02T06:17:44.571Z	HeyGen	reachable
-2027-01-02T06:17:44.571Z	Ideogram	reachable
-2027-01-02T06:17:44.571Z	Hedra	reachable
-2027-01-02T06:17:44.571Z	Tavus	reachable
-2027-01-02T06:17:44.571Z	Factory	reachable
-2027-01-02T06:17:44.571Z	Sourcegraph	reachable
-2027-01-02T06:17:44.571Z	MatX	reachable
-2027-01-02T06:17:44.571Z	Tenstorrent	reachable
-2027-01-02T06:17:44.571Z	Unstructured	reachable
-2027-01-02T06:17:44.571Z	Goodfire	reachable
-2027-01-02T06:17:44.571Z	Apollo Research	reachable
-2027-01-02T06:17:44.571Z	Ai2 (Allen Institute for AI)	reachable
-2027-01-02T06:17:44.571Z	Generate Biomedicines	reachable
-2027-01-02T06:17:44.571Z	Xaira Therapeutics	reachable
-2027-01-02T06:17:44.571Z	Formation Bio	empty
-2027-01-02T06:17:44.571Z	PathAI	reachable
-2027-01-02T06:17:44.571Z	Apptronik	reachable
-2027-01-02T06:17:44.571Z	Zipline	reachable
-2027-01-02T06:17:44.571Z	Kodiak	reachable
-2027-01-02T06:17:44.571Z	Waabi	reachable
-2027-01-02T06:17:44.571Z	Stack AV	reachable
-2027-01-02T06:17:44.571Z	May Mobility	reachable
-2027-01-02T06:17:44.571Z	Toyota Research Institute	reachable
-2027-01-02T06:17:44.571Z	Samsung Research America	reachable
-2027-01-02T06:17:44.571Z	Samsung Research America (Internships)	reachable
-2027-01-02T06:17:44.571Z	QuantCo	reachable
-2027-01-02T06:17:44.571Z	Collaborative Robotics	reachable
-2027-01-02T06:17:44.571Z	Datadog	reachable
-2027-01-02T06:17:44.571Z	MongoDB	reachable
-2027-01-02T06:17:44.571Z	Workday (Early Career)	unknown
-2027-01-02T06:17:44.571Z	Autodesk	reachable
-2027-01-02T06:17:44.571Z	Autodesk (University)	unknown
-2027-01-02T06:17:44.571Z	Kensho (S&P Global)	unknown
-2027-01-02T06:17:44.571Z	Inflection AI	reachable
-2027-01-02T06:17:44.571Z	Zyphra	reachable
-2027-01-02T06:17:44.571Z	Gamma	reachable
-2027-01-02T06:17:44.571Z	Turing	reachable
-2027-01-02T06:17:44.571Z	Invisible Technologies	reachable
-2027-01-02T06:17:44.571Z	Surge AI	reachable
-2027-01-02T06:17:44.571Z	Cresta	reachable
-2027-01-02T06:17:44.571Z	Observe.AI	reachable
-2027-01-02T06:17:44.571Z	Gong	reachable
-2027-01-02T06:17:44.571Z	Rogo	reachable
-2027-01-02T06:17:44.571Z	Dyna Robotics	reachable
-2027-01-02T06:17:44.571Z	The Bot Company	reachable
-2027-01-02T06:17:44.571Z	Formic	reachable
-2027-01-02T06:17:44.571Z	Locus Robotics	reachable
-2027-01-02T06:17:44.571Z	Torc Robotics	reachable
-2027-01-02T06:17:44.571Z	RAI Institute	empty
-2027-01-02T06:17:44.571Z	Pony.ai	reachable
-2027-01-02T06:17:44.571Z	Gatik	reachable
-2027-01-02T06:17:44.571Z	National Life Group - Interns	reachable
-2027-01-02T06:17:44.571Z	Ardian	unknown
-2027-01-02T06:17:44.571Z	Cystic Fibrosis Foundation	unknown
 2027-01-02T06:38:38.115Z	SWIFT	unknown
 2027-01-02T06:38:38.115Z	Hewlett Packard Enterprise	unknown
 2027-01-02T06:38:38.115Z	Hewlett Packard Enterprise	unknown
@@ -14009,3 +12608,1404 @@ timestamp	company	status
 2027-01-02T09:24:54.950Z	National Life Group - Interns	reachable
 2027-01-02T09:24:54.950Z	Ardian	unknown
 2027-01-02T09:24:54.950Z	Cystic Fibrosis Foundation	reachable
+2027-01-02T09:42:06.632Z	SWIFT	reachable
+2027-01-02T09:42:06.632Z	Hewlett Packard Enterprise	reachable
+2027-01-02T09:42:06.632Z	Hewlett Packard Enterprise	reachable
+2027-01-02T09:42:06.632Z	CDM Smith	unknown
+2027-01-02T09:42:06.632Z	Michels	reachable
+2027-01-02T09:42:06.632Z	Coffman Engineers	reachable
+2027-01-02T09:42:06.632Z	NCR Voyix	unknown
+2027-01-02T09:42:06.632Z	Fidelity Investments	unknown
+2027-01-02T09:42:06.632Z	Vanden Recycling	reachable
+2027-01-02T09:42:06.632Z	Omnissa	unknown
+2027-01-02T09:42:06.632Z	Varda Space Industries	reachable
+2027-01-02T09:42:06.632Z	Langan	reachable
+2027-01-02T09:42:06.632Z	Accordion	reachable
+2027-01-02T09:42:06.632Z	Acme Corp	empty
+2027-01-02T09:42:06.632Z	Alpaca	reachable
+2027-01-02T09:42:06.632Z	Amperesand	reachable
+2027-01-02T09:42:06.632Z	Applytocuebox	reachable
+2027-01-02T09:42:06.632Z	Aptoslabs	reachable
+2027-01-02T09:42:06.632Z	Armada	reachable
+2027-01-02T09:42:06.632Z	Arvaintelligence	reachable
+2027-01-02T09:42:06.632Z	Aurora Innovation	slug_gone
+2027-01-02T09:42:06.632Z	Bandwidth	reachable
+2027-01-02T09:42:06.632Z	Boxinc	reachable
+2027-01-02T09:42:06.632Z	Btig27	reachable
+2027-01-02T09:42:06.632Z	Calyxo	reachable
+2027-01-02T09:42:06.632Z	Chainguard	reachable
+2027-01-02T09:42:06.632Z	Chime	reachable
+2027-01-02T09:42:06.632Z	Clear	reachable
+2027-01-02T09:42:06.632Z	Clockworksystems	reachable
+2027-01-02T09:42:06.632Z	Cloudflare	unknown
+2027-01-02T09:42:06.632Z	Cssmerge	reachable
+2027-01-02T09:42:06.632Z	Ctccampusboard	reachable
+2027-01-02T09:42:06.632Z	Debtbook	slug_gone
+2027-01-02T09:42:06.632Z	Discord	reachable
+2027-01-02T09:42:06.632Z	Dnsfilter	slug_gone
+2027-01-02T09:42:06.632Z	Drweng	reachable
+2027-01-02T09:42:06.632Z	Flexport	reachable
+2027-01-02T09:42:06.632Z	Flock Homes	reachable
+2027-01-02T09:42:06.632Z	Forwardnetworks	reachable
+2027-01-02T09:42:06.632Z	Fourkites	reachable
+2027-01-02T09:42:06.632Z	Gitlab	reachable
+2027-01-02T09:42:06.632Z	Goldenstate	reachable
+2027-01-02T09:42:06.632Z	Hyannisportresearch	reachable
+2027-01-02T09:42:06.632Z	Impact	reachable
+2027-01-02T09:42:06.632Z	Incidentiq	reachable
+2027-01-02T09:42:06.632Z	Instawork	reachable
+2027-01-02T09:42:06.632Z	Katalyst	reachable
+2027-01-02T09:42:06.632Z	Li Thermal Works	reachable
+2027-01-02T09:42:06.632Z	Lumimeds	reachable
+2027-01-02T09:42:06.632Z	Mitratech	reachable
+2027-01-02T09:42:06.632Z	Mozilla	reachable
+2027-01-02T09:42:06.632Z	Muonspace	reachable
+2027-01-02T09:42:06.632Z	Mw Tech Grad	reachable
+2027-01-02T09:42:06.632Z	Neo4j	reachable
+2027-01-02T09:42:06.632Z	Neweratech	reachable
+2027-01-02T09:42:06.632Z	Nortal	reachable
+2027-01-02T09:42:06.632Z	OneTrust	reachable
+2027-01-02T09:42:06.632Z	Pansophiclearning	reachable
+2027-01-02T09:42:06.632Z	Pathrobotics	reachable
+2027-01-02T09:42:06.632Z	Perfectserve	reachable
+2027-01-02T09:42:06.632Z	Prophet	reachable
+2027-01-02T09:42:06.632Z	Qualia	reachable
+2027-01-02T09:42:06.632Z	Radiclehealth	reachable
+2027-01-02T09:42:06.632Z	Reddit	reachable
+2027-01-02T09:42:06.632Z	Reliant	empty
+2027-01-02T09:42:06.632Z	Roo	reachable
+2027-01-02T09:42:06.632Z	Scaleai	reachable
+2027-01-02T09:42:06.632Z	Scopely	reachable
+2027-01-02T09:42:06.632Z	Scotch	reachable
+2027-01-02T09:42:06.632Z	Simplisafe	empty
+2027-01-02T09:42:06.632Z	Slideinsurance	slug_gone
+2027-01-02T09:42:06.632Z	Smartbear	reachable
+2027-01-02T09:42:06.632Z	Smartsheet	reachable
+2027-01-02T09:42:06.632Z	Sonyinteractiveentertainmentglobal	reachable
+2027-01-02T09:42:06.632Z	Thetradedesk	reachable
+2027-01-02T09:42:06.632Z	Theweathercompany	reachable
+2027-01-02T09:42:06.632Z	Togetherai	reachable
+2027-01-02T09:42:06.632Z	Topsort	reachable
+2027-01-02T09:42:06.632Z	Tripledotstudios	reachable
+2027-01-02T09:42:06.632Z	Twilio	reachable
+2027-01-02T09:42:06.632Z	Zyngacareers	reachable
+2027-01-02T09:42:06.632Z	a2z Radiology AI	reachable
+2027-01-02T09:42:06.632Z	AKASA	reachable
+2027-01-02T09:42:06.632Z	Ambrook	reachable
+2027-01-02T09:42:06.632Z	Anomaly	reachable
+2027-01-02T09:42:06.632Z	Applied Intuition	reachable
+2027-01-02T09:42:06.632Z	Augmodo	reachable
+2027-01-02T09:42:06.632Z	Beacon AI	reachable
+2027-01-02T09:42:06.632Z	Blissway Inc.	reachable
+2027-01-02T09:42:06.632Z	Blossom Health	reachable
+2027-01-02T09:42:06.632Z	Careerswift	reachable
+2027-01-02T09:42:06.632Z	Centerfield	reachable
+2027-01-02T09:42:06.632Z	Ciridae	reachable
+2027-01-02T09:42:06.632Z	Clark	reachable
+2027-01-02T09:42:06.632Z	Clera	reachable
+2027-01-02T09:42:06.632Z	Cogent Security	reachable
+2027-01-02T09:42:06.632Z	Cohere	reachable
+2027-01-02T09:42:06.632Z	Conversion	reachable
+2027-01-02T09:42:06.632Z	Crogl	reachable
+2027-01-02T09:42:06.632Z	Crusoe	reachable
+2027-01-02T09:42:06.632Z	Edra	reachable
+2027-01-02T09:42:06.632Z	Ent	reachable
+2027-01-02T09:42:06.632Z	Exa	reachable
+2027-01-02T09:42:06.632Z	Exegy	reachable
+2027-01-02T09:42:06.632Z	Finch	reachable
+2027-01-02T09:42:06.632Z	Fireworks	slug_gone
+2027-01-02T09:42:06.632Z	Folio	reachable
+2027-01-02T09:42:06.632Z	Forward Deployed Engineer @ Sift Stack, Inc.	reachable
+2027-01-02T09:42:06.632Z	GovWell	reachable
+2027-01-02T09:42:06.632Z	GrabAGun	reachable
+2027-01-02T09:42:06.632Z	Gumloop	reachable
+2027-01-02T09:42:06.632Z	Harvey	reachable
+2027-01-02T09:42:06.632Z	Hatz AI	reachable
+2027-01-02T09:42:06.632Z	Hinge Health	reachable
+2027-01-02T09:42:06.632Z	interface.ai	reachable
+2027-01-02T09:42:06.632Z	Julius AI	reachable
+2027-01-02T09:42:06.632Z	Kustomer	empty
+2027-01-02T09:42:06.632Z	Lambda	reachable
+2027-01-02T09:42:06.632Z	Lightfield	reachable
+2027-01-02T09:42:06.632Z	LiteLLM	reachable
+2027-01-02T09:42:06.632Z	LlamaIndex	reachable
+2027-01-02T09:42:06.632Z	LM Studio	reachable
+2027-01-02T09:42:06.632Z	Melius	reachable
+2027-01-02T09:42:06.632Z	MeridianLink	reachable
+2027-01-02T09:42:06.632Z	MintMCP	slug_gone
+2027-01-02T09:42:06.632Z	Mirage	reachable
+2027-01-02T09:42:06.632Z	Namespace	reachable
+2027-01-02T09:42:06.632Z	Niural	reachable
+2027-01-02T09:42:06.632Z	Northwood Space	reachable
+2027-01-02T09:42:06.632Z	Novig	slug_gone
+2027-01-02T09:42:06.632Z	Nuna	reachable
+2027-01-02T09:42:06.632Z	Ollama	reachable
+2027-01-02T09:42:06.632Z	Oscilar	reachable
+2027-01-02T09:42:06.632Z	Outpost	reachable
+2027-01-02T09:42:06.632Z	Pariveda	reachable
+2027-01-02T09:42:06.632Z	Plane Software, Inc.	reachable
+2027-01-02T09:42:06.632Z	Plaud	reachable
+2027-01-02T09:42:06.632Z	Pogo Technologies, Inc.	reachable
+2027-01-02T09:42:06.632Z	Polymarket	reachable
+2027-01-02T09:42:06.632Z	Reframe Systems	reachable
+2027-01-02T09:42:06.632Z	Retell AI	reachable
+2027-01-02T09:42:06.632Z	Runpod	reachable
+2027-01-02T09:42:06.632Z	Sage Care Inc	reachable
+2027-01-02T09:42:06.632Z	SecureBio	reachable
+2027-01-02T09:42:06.632Z	Snowflake	reachable
+2027-01-02T09:42:06.632Z	SPAN	reachable
+2027-01-02T09:42:06.632Z	Spear AI	reachable
+2027-01-02T09:42:06.632Z	Strala	reachable
+2027-01-02T09:42:06.632Z	Tempo	reachable
+2027-01-02T09:42:06.632Z	Terranova	reachable
+2027-01-02T09:42:06.632Z	Thinking Machines Lab	reachable
+2027-01-02T09:42:06.632Z	Trovy	reachable
+2027-01-02T09:42:06.632Z	Valstad	reachable
+2027-01-02T09:42:06.632Z	Watershed	reachable
+2027-01-02T09:42:06.632Z	WeaveGrid, Inc.	empty
+2027-01-02T09:42:06.632Z	Whatnot	slug_gone
+2027-01-02T09:42:06.632Z	Whoop	reachable
+2027-01-02T09:42:06.632Z	Zoomlogi	reachable
+2027-01-02T09:42:06.632Z	Agate Software	reachable
+2027-01-02T09:42:06.632Z	AIFund	reachable
+2027-01-02T09:42:06.632Z	FieldAI	reachable
+2027-01-02T09:42:06.632Z	Greenlight Financial Technology	reachable
+2027-01-02T09:42:06.632Z	Ketch	reachable
+2027-01-02T09:42:06.632Z	Lyra Health	reachable
+2027-01-02T09:42:06.632Z	Palantir Technologies	reachable
+2027-01-02T09:42:06.632Z	PlusAI	reachable
+2027-01-02T09:42:06.632Z	Qrypt	reachable
+2027-01-02T09:42:06.632Z	Simbe Robotics	reachable
+2027-01-02T09:42:06.632Z	Software Engineer	reachable
+2027-01-02T09:42:06.632Z	Zanskar	reachable
+2027-01-02T09:42:06.632Z	Aaon	reachable
+2027-01-02T09:42:06.632Z	Abbott	unknown
+2027-01-02T09:42:06.632Z	Amainc	reachable
+2027-01-02T09:42:06.632Z	Amgen	unknown
+2027-01-02T09:42:06.632Z	Arrowstreetcapital	unknown
+2027-01-02T09:42:06.632Z	Aveva	unknown
+2027-01-02T09:42:06.632Z	Axos	unknown
+2027-01-02T09:42:06.632Z	Ballardspahr	unknown
+2027-01-02T09:42:06.632Z	Bcbst	unknown
+2027-01-02T09:42:06.632Z	Bmo	unknown
+2027-01-02T09:42:06.632Z	Cboe	unknown
+2027-01-02T09:42:06.632Z	Cisco	unknown
+2027-01-02T09:42:06.632Z	Costar	unknown
+2027-01-02T09:42:06.632Z	Crateandbarrel	unknown
+2027-01-02T09:42:06.632Z	Cvshealth	unknown
+2027-01-02T09:42:06.632Z	Enovis	unknown
+2027-01-02T09:42:06.632Z	Entrust	unknown
+2027-01-02T09:42:06.632Z	Equiniti	slug_gone
+2027-01-02T09:42:06.632Z	Expedia	reachable
+2027-01-02T09:42:06.632Z	Fiserv	unknown
+2027-01-02T09:42:06.632Z	Gartner	unknown
+2027-01-02T09:42:06.632Z	Genpact	reachable
+2027-01-02T09:42:06.632Z	Gtlaw	unknown
+2027-01-02T09:42:06.632Z	Harbourvest	unknown
+2027-01-02T09:42:06.632Z	Hmhw	reachable
+2027-01-02T09:42:06.632Z	Hpe	unknown
+2027-01-02T09:42:06.632Z	Intel	unknown
+2027-01-02T09:42:06.632Z	Jd	unknown
+2027-01-02T09:42:06.632Z	Jj	unknown
+2027-01-02T09:42:06.632Z	Lowes	unknown
+2027-01-02T09:42:06.632Z	Manh	unknown
+2027-01-02T09:42:06.632Z	Masco	unknown
+2027-01-02T09:42:06.632Z	Medtronic	unknown
+2027-01-02T09:42:06.632Z	Mimecast	unknown
+2027-01-02T09:42:06.632Z	My7elevenhr	reachable
+2027-01-02T09:42:06.632Z	Ncino	auth
+2027-01-02T09:42:06.632Z	Ncr	unknown
+2027-01-02T09:42:06.632Z	Nike	unknown
+2027-01-02T09:42:06.632Z	Nordsonhcm	reachable
+2027-01-02T09:42:06.632Z	Nordstrom	reachable
+2027-01-02T09:42:06.632Z	Onedigital	reachable
+2027-01-02T09:42:06.632Z	Onehealthineers	unknown
+2027-01-02T09:42:06.632Z	Osv Amerisure	unknown
+2027-01-02T09:42:06.632Z	Pnc	unknown
+2027-01-02T09:42:06.632Z	Redfcu	reachable
+2027-01-02T09:42:06.632Z	Redhat	reachable
+2027-01-02T09:42:06.632Z	Regeneron	unknown
+2027-01-02T09:42:06.632Z	Remitly	unknown
+2027-01-02T09:42:06.632Z	Repligen	reachable
+2027-01-02T09:42:06.632Z	Rockwellautomation	unknown
+2027-01-02T09:42:06.632Z	Sailpoint	unknown
+2027-01-02T09:42:06.632Z	Salesforce	reachable
+2027-01-02T09:42:06.632Z	Sallie Mae	unknown
+2027-01-02T09:42:06.632Z	Scj	unknown
+2027-01-02T09:42:06.632Z	Shipt	unknown
+2027-01-02T09:42:06.632Z	Signetjewelers	unknown
+2027-01-02T09:42:06.632Z	Statestreet	unknown
+2027-01-02T09:42:06.632Z	Synchronyfinancial	unknown
+2027-01-02T09:42:06.632Z	Tamus	unknown
+2027-01-02T09:42:06.632Z	Td	unknown
+2027-01-02T09:42:06.632Z	Tmobile	unknown
+2027-01-02T09:42:06.632Z	Towerloan	reachable
+2027-01-02T09:42:06.632Z	Transunion	unknown
+2027-01-02T09:42:06.632Z	Travelers	unknown
+2027-01-02T09:42:06.632Z	Truist	unknown
+2027-01-02T09:42:06.632Z	Uhaul	unknown
+2027-01-02T09:42:06.632Z	vanguard	unknown
+2027-01-02T09:42:06.632Z	Verizon	reachable
+2027-01-02T09:42:06.632Z	Walmart	reachable
+2027-01-02T09:42:06.632Z	Warnerbros	unknown
+2027-01-02T09:42:06.632Z	Afficiency	reachable
+2027-01-02T09:42:06.632Z	Bertelsmann Jobs	reachable
+2027-01-02T09:42:06.632Z	Cint	empty
+2027-01-02T09:42:06.632Z	Eurofins	reachable
+2027-01-02T09:42:06.632Z	Experian	reachable
+2027-01-02T09:42:06.632Z	IPTGlobal	reachable
+2027-01-02T09:42:06.632Z	LinkedIn3	reachable
+2027-01-02T09:42:06.632Z	NBCUniversal3	reachable
+2027-01-02T09:42:06.632Z	ServiceNow	reachable
+2027-01-02T09:42:06.632Z	WellmarkInc	reachable
+2027-01-02T09:42:06.632Z	Alaskaair	network
+2027-01-02T09:42:06.632Z	Arccorp	network
+2027-01-02T09:42:06.632Z	Benjaminmoore	network
+2027-01-02T09:42:06.632Z	Berkley	network
+2027-01-02T09:42:06.632Z	Cadmusgroup	network
+2027-01-02T09:42:06.632Z	Career Schwab	network
+2027-01-02T09:42:06.632Z	Cdcmcareers Ulta	network
+2027-01-02T09:42:06.632Z	Cirrusaircraft	network
+2027-01-02T09:42:06.632Z	Confidential Mheducation	network
+2027-01-02T09:42:06.632Z	Directapply Origamirisk	network
+2027-01-02T09:42:06.632Z	External Firstcitizens	network
+2027-01-02T09:42:06.632Z	Githubinc	network
+2027-01-02T09:42:06.632Z	Greensky	network
+2027-01-02T09:42:06.632Z	Heb	network
+2027-01-02T09:42:06.632Z	Hrblock	network
+2027-01-02T09:42:06.632Z	Iehp	network
+2027-01-02T09:42:06.632Z	Kimley Horn	network
+2027-01-02T09:42:06.632Z	Leviton	network
+2027-01-02T09:42:06.632Z	Nffinc	network
+2027-01-02T09:42:06.632Z	Nfiindustries	network
+2027-01-02T09:42:06.632Z	Panasonic	network
+2027-01-02T09:42:06.632Z	Primehealthcare	network
+2027-01-02T09:42:06.632Z	Publicis Groupe	network
+2027-01-02T09:42:06.632Z	Publicisgroupe	network
+2027-01-02T09:42:06.632Z	Republic Finance	network
+2027-01-02T09:42:06.632Z	Sas	network
+2027-01-02T09:42:06.632Z	Studentopportunities Lutron	network
+2027-01-02T09:42:06.632Z	Tdindustries	network
+2027-01-02T09:42:06.632Z	Uhsinc	network
+2027-01-02T09:42:06.632Z	Us Careers Rivian	network
+2027-01-02T09:42:06.632Z	Uscareers Docusign	network
+2027-01-02T09:42:06.632Z	Uscareers2 Asm	network
+2027-01-02T09:42:06.632Z	Wendys	network
+2027-01-02T09:42:06.632Z	Applied	reachable
+2027-01-02T09:42:06.632Z	Battleface	empty
+2027-01-02T09:42:06.632Z	Investure	reachable
+2027-01-02T09:42:06.632Z	Selector	reachable
+2027-01-02T09:42:06.632Z	Softerware	empty
+2027-01-02T09:42:06.632Z	Visiquate	reachable
+2027-01-02T09:42:06.632Z	BrightPlan	empty
+2027-01-02T09:42:06.632Z	Solidigm	reachable
+2027-01-02T09:42:06.632Z	NewsBreak	reachable
+2027-01-02T09:42:06.632Z	Facet	reachable
+2027-01-02T09:42:06.632Z	SiFive	unknown
+2027-01-02T09:42:06.632Z	Wells Fargo	unknown
+2027-01-02T09:42:06.632Z	Waymo	reachable
+2027-01-02T09:42:06.632Z	SBT Global	reachable
+2027-01-02T09:42:06.632Z	K2 Space	reachable
+2027-01-02T09:42:06.632Z	Radiant	reachable
+2027-01-02T09:42:06.632Z	SpaceX	reachable
+2027-01-02T09:42:06.632Z	Axon	reachable
+2027-01-02T09:42:06.632Z	Redwood Materials	reachable
+2027-01-02T09:42:06.632Z	Freeform	reachable
+2027-01-02T09:42:06.632Z	Greenhouse	reachable
+2027-01-02T09:42:06.632Z	BIP Ventures	slug_gone
+2027-01-02T09:42:06.632Z	JobNimbus	reachable
+2027-01-02T09:42:06.632Z	Glydways	reachable
+2027-01-02T09:42:06.632Z	KPFF	reachable
+2027-01-02T09:42:06.632Z	Kelso Industries	reachable
+2027-01-02T09:42:06.632Z	GRVTY	reachable
+2027-01-02T09:42:06.632Z	Eventual	reachable
+2027-01-02T09:42:06.632Z	K Health	reachable
+2027-01-02T09:42:06.632Z	Mach Industries	slug_gone
+2027-01-02T09:42:06.632Z	Burns Engineering	reachable
+2027-01-02T09:42:06.632Z	GPTZero	empty
+2027-01-02T09:42:06.632Z	Zoox	reachable
+2027-01-02T09:42:06.632Z	Latitude AI	reachable
+2027-01-02T09:42:06.632Z	SageOx	reachable
+2027-01-02T09:42:06.632Z	K Group Companies	reachable
+2027-01-02T09:42:06.632Z	Systems Engineering Solutions	slug_gone
+2027-01-02T09:42:06.632Z	The Nuclear Company	reachable
+2027-01-02T09:42:06.632Z	Skilled Wound Care	reachable
+2027-01-02T09:42:06.632Z	Worldwide TechServices	reachable
+2027-01-02T09:42:06.632Z	TeleTracking	reachable
+2027-01-02T09:42:06.632Z	GrayMatter Robotics	reachable
+2027-01-02T09:42:06.632Z	Renew Home	slug_gone
+2027-01-02T09:42:06.632Z	Translucent	reachable
+2027-01-02T09:42:06.632Z	Trillium	reachable
+2027-01-02T09:42:06.632Z	Ziosk	reachable
+2027-01-02T09:42:06.632Z	RealPage	network
+2027-01-02T09:42:06.632Z	The Wonderful Company	reachable
+2027-01-02T09:42:06.632Z	Massive Rocket	reachable
+2027-01-02T09:42:06.632Z	SoFi	reachable
+2027-01-02T09:42:06.632Z	AECOM	reachable
+2027-01-02T09:42:06.632Z	Abnormal AI	slug_gone
+2027-01-02T09:42:06.632Z	Nimble Gravity	reachable
+2027-01-02T09:42:06.632Z	Compass	reachable
+2027-01-02T09:42:06.632Z	Phoenix Contact	reachable
+2027-01-02T09:42:06.632Z	SimplePractice	reachable
+2027-01-02T09:42:06.632Z	City of New York	reachable
+2027-01-02T09:42:06.632Z	Merkle Science	reachable
+2027-01-02T09:42:06.632Z	Riverside Research	network
+2027-01-02T09:42:06.632Z	Navitus Health Solutions	network
+2027-01-02T09:42:06.632Z	Liberty Mutual	network
+2027-01-02T09:42:06.632Z	Charles Schwab	network
+2027-01-02T09:42:06.632Z	Intercontinental Exchange	network
+2027-01-02T09:42:06.632Z	Kimley-Horn	network
+2027-01-02T09:42:06.632Z	Sargent & Lundy	network
+2027-01-02T09:42:06.632Z	Inland Empire Health Plan	network
+2027-01-02T09:42:06.632Z	Kastle	reachable
+2027-01-02T09:42:06.632Z	The Coca-Cola Company	unknown
+2027-01-02T09:42:06.632Z	Northwestern Mutual	unknown
+2027-01-02T09:42:06.632Z	Bose	reachable
+2027-01-02T09:42:06.632Z	Abbott	unknown
+2027-01-02T09:42:06.632Z	T. Rowe Price	unknown
+2027-01-02T09:42:06.632Z	Everfox	unknown
+2027-01-02T09:42:06.632Z	SS&C Technologies	reachable
+2027-01-02T09:42:06.632Z	U.S. Bank	reachable
+2027-01-02T09:42:06.632Z	CAI	unknown
+2027-01-02T09:42:06.632Z	Cox Enterprises	reachable
+2027-01-02T09:42:06.632Z	Nelnet	reachable
+2027-01-02T09:42:06.632Z	Rocket Companies	unknown
+2027-01-02T09:42:06.632Z	CNA Financial	reachable
+2027-01-02T09:42:06.632Z	CACI	unknown
+2027-01-02T09:42:06.632Z	Blue Origin	unknown
+2027-01-02T09:42:06.632Z	Fortune	reachable
+2027-01-02T09:42:06.632Z	Magellan Health	unknown
+2027-01-02T09:42:06.632Z	Netsmart	unknown
+2027-01-02T09:42:06.632Z	Blackstone	unknown
+2027-01-02T09:42:06.632Z	Hitachi	unknown
+2027-01-02T09:42:06.632Z	Iowa State University	unknown
+2027-01-02T09:42:06.632Z	Agiliti	unknown
+2027-01-02T09:42:06.632Z	HNTB	unknown
+2027-01-02T09:42:06.632Z	Crystal Group	reachable
+2027-01-02T09:42:06.632Z	Tokyo Electron	unknown
+2027-01-02T09:42:06.632Z	USAA	unknown
+2027-01-02T09:42:06.632Z	The Carlyle Group	unknown
+2027-01-02T09:42:06.632Z	NXP Semiconductors	unknown
+2027-01-02T09:42:06.632Z	Light & Wonder	unknown
+2027-01-02T09:42:06.632Z	Washington University in St. Louis	unknown
+2027-01-02T09:42:06.632Z	Ensemble Health Partners	unknown
+2027-01-02T09:42:06.632Z	Kohl's	reachable
+2027-01-02T09:42:06.632Z	Huntington	reachable
+2027-01-02T09:42:06.632Z	gravity9	reachable
+2027-01-02T09:42:06.632Z	Aderant	unknown
+2027-01-02T09:42:06.632Z	Deepgram	reachable
+2027-01-02T09:42:06.632Z	Best Egg	reachable
+2027-01-02T09:42:06.632Z	EliseAI	reachable
+2027-01-02T09:42:06.632Z	Montefiore Health System	reachable
+2027-01-02T09:42:06.632Z	Allied Universal	network
+2027-01-02T09:42:06.632Z	Ricardo	network
+2027-01-02T09:42:06.632Z	NewYork-Presbyterian Hospital	unknown
+2027-01-02T09:42:06.632Z	Nasscomm	reachable
+2027-01-02T09:42:06.632Z	TTEC Digital	reachable
+2027-01-02T09:42:06.632Z	8090 Solutions Inc.	reachable
+2027-01-02T09:42:06.632Z	a37	slug_gone
+2027-01-02T09:42:06.632Z	Adaptive	reachable
+2027-01-02T09:42:06.632Z	AIM Intelligent Machines Inc.	reachable
+2027-01-02T09:42:06.632Z	Airwallex	reachable
+2027-01-02T09:42:06.632Z	Alan	reachable
+2027-01-02T09:42:06.632Z	Ande	reachable
+2027-01-02T09:42:06.632Z	Antares	reachable
+2027-01-02T09:42:06.632Z	Antimetal	reachable
+2027-01-02T09:42:06.632Z	Antioch	reachable
+2027-01-02T09:42:06.632Z	Applied Compute	reachable
+2027-01-02T09:42:06.632Z	Apron	empty
+2027-01-02T09:42:06.632Z	Arcade	reachable
+2027-01-02T09:42:06.632Z	Lam Research	slug_gone
+2027-01-02T09:42:06.632Z	Architect	reachable
+2027-01-02T09:42:06.632Z	Arena	reachable
+2027-01-02T09:42:06.632Z	Armadin	reachable
+2027-01-02T09:42:06.632Z	LARQ	reachable
+2027-01-02T09:42:06.632Z	Arta	reachable
+2027-01-02T09:42:06.632Z	Artemis	reachable
+2027-01-02T09:42:06.632Z	Ashby	reachable
+2027-01-02T09:42:06.632Z	Astromech	reachable
+2027-01-02T09:42:06.632Z	August	reachable
+2027-01-02T09:42:06.632Z	Augustus	reachable
+2027-01-02T09:42:06.632Z	Aurelius Systems	reachable
+2027-01-02T09:42:06.632Z	Aurora Innovation, Inc.	reachable
+2027-01-02T09:42:06.632Z	Autoscience	reachable
+2027-01-02T09:42:06.632Z	Axelera AI	reachable
+2027-01-02T09:42:06.632Z	BASE	reachable
+2027-01-02T09:42:06.632Z	Basecamp Research	reachable
+2027-01-02T09:42:06.632Z	Baseten	reachable
+2027-01-02T09:42:06.632Z	Basic Capital	reachable
+2027-01-02T09:42:06.632Z	Beacon Software	slug_gone
+2027-01-02T09:42:06.632Z	Bedrock Robotics	reachable
+2027-01-02T09:42:06.632Z	Benchling	reachable
+2027-01-02T09:42:06.632Z	Bespoke Labs	reachable
+2027-01-02T09:42:06.632Z	Bevel	reachable
+2027-01-02T09:42:06.632Z	Boon	empty
+2027-01-02T09:42:06.632Z	Brain Co.	reachable
+2027-01-02T09:42:06.632Z	Brellium	reachable
+2027-01-02T09:42:06.632Z	Brinc	reachable
+2027-01-02T09:42:06.632Z	Callosum	reachable
+2027-01-02T09:42:06.632Z	Cambio	reachable
+2027-01-02T09:42:06.632Z	Candid Health	reachable
+2027-01-02T09:42:06.632Z	Cartesia	reachable
+2027-01-02T09:42:06.632Z	Casca	reachable
+2027-01-02T09:42:06.632Z	Chai Discovery	reachable
+2027-01-02T09:42:06.632Z	Chalk	reachable
+2027-01-02T09:42:06.632Z	CircuitHub	reachable
+2027-01-02T09:42:06.632Z	CivilGrid	reachable
+2027-01-02T09:42:06.632Z	Clipbook	reachable
+2027-01-02T09:42:06.632Z	Cloaked	reachable
+2027-01-02T09:42:06.632Z	Code Metal	reachable
+2027-01-02T09:42:06.632Z	CodeRabbit	reachable
+2027-01-02T09:42:06.632Z	Cognition	reachable
+2027-01-02T09:42:06.632Z	Column	reachable
+2027-01-02T09:42:06.632Z	Comfy Org	reachable
+2027-01-02T09:42:06.632Z	Convex	reachable
+2027-01-02T09:42:06.632Z	Coram AI	reachable
+2027-01-02T09:42:06.632Z	Corridor	slug_gone
+2027-01-02T09:42:06.632Z	Cosine	reachable
+2027-01-02T09:42:06.632Z	Coverbase	reachable
+2027-01-02T09:42:06.632Z	Cowboy Space Corporation	reachable
+2027-01-02T09:42:06.632Z	Crosby	reachable
+2027-01-02T09:42:06.632Z	CTGT	reachable
+2027-01-02T09:42:06.632Z	Cursor	slug_gone
+2027-01-02T09:42:06.632Z	CuspAI	reachable
+2027-01-02T09:42:06.632Z	Cylake	reachable
+2027-01-02T09:42:06.632Z	Delos Data	reachable
+2027-01-02T09:42:06.632Z	Delphi	slug_gone
+2027-01-02T09:42:06.632Z	depthfirst	reachable
+2027-01-02T09:42:06.632Z	Dimensional	reachable
+2027-01-02T09:42:06.632Z	Divine Design Center	reachable
+2027-01-02T09:42:06.632Z	Dominion Dynamics	reachable
+2027-01-02T09:42:06.632Z	Doppel	reachable
+2027-01-02T09:42:06.632Z	DOSS.COM	reachable
+2027-01-02T09:42:06.632Z	Dream	reachable
+2027-01-02T09:42:06.632Z	Drogue	reachable
+2027-01-02T09:42:06.632Z	Dust	reachable
+2027-01-02T09:42:06.632Z	American Eagle Outfitters	reachable
+2027-01-02T09:42:06.632Z	Elliptic	reachable
+2027-01-02T09:42:06.632Z	EMA	reachable
+2027-01-02T09:42:06.632Z	Emerald AI	reachable
+2027-01-02T09:42:06.632Z	Empirical Security	reachable
+2027-01-02T09:42:06.632Z	Encord	reachable
+2027-01-02T09:42:06.632Z	Epsilon Health	reachable
+2027-01-02T09:42:06.632Z	Etched	reachable
+2027-01-02T09:42:06.632Z	Eventual	reachable
+2027-01-02T09:42:06.632Z	Extend	reachable
+2027-01-02T09:42:06.632Z	Eyebot	reachable
+2027-01-02T09:42:06.632Z	fal	reachable
+2027-01-02T09:42:06.632Z	Fieldguide	reachable
+2027-01-02T09:42:06.632Z	Fin	reachable
+2027-01-02T09:42:06.632Z	Firefly	reachable
+2027-01-02T09:42:06.632Z	FleetWorks	reachable
+2027-01-02T09:42:06.632Z	Flink	reachable
+2027-01-02T09:42:06.632Z	Flock Safety	reachable
+2027-01-02T09:42:06.632Z	Flossy	reachable
+2027-01-02T09:42:06.632Z	Flow Engineering	reachable
+2027-01-02T09:42:06.632Z	Fluidstack	reachable
+2027-01-02T09:42:06.632Z	Flux	empty
+2027-01-02T09:42:06.632Z	Forus	reachable
+2027-01-02T09:42:06.632Z	Freehand	reachable
+2027-01-02T09:42:06.632Z	Front	reachable
+2027-01-02T09:42:06.632Z	Fundamental Research Labs	slug_gone
+2027-01-02T09:42:06.632Z	Gallatin AI	reachable
+2027-01-02T09:42:06.632Z	General Medicine	reachable
+2027-01-02T09:42:06.632Z	General Intuition	reachable
+2027-01-02T09:42:06.632Z	Generalist AI	reachable
+2027-01-02T09:42:06.632Z	Genesis	reachable
+2027-01-02T09:42:06.632Z	Glimpse	reachable
+2027-01-02T09:42:06.632Z	Gray Swan AI	reachable
+2027-01-02T09:42:06.632Z	GridCARE	reachable
+2027-01-02T09:42:06.632Z	Ground News	reachable
+2027-01-02T09:42:06.632Z	Hadrian	reachable
+2027-01-02T09:42:06.632Z	Halluminate	reachable
+2027-01-02T09:42:06.632Z	Harmattan AI	reachable
+2027-01-02T09:42:06.632Z	Harmonic	reachable
+2027-01-02T09:42:06.632Z	HavocAI	reachable
+2027-01-02T09:42:06.632Z	H Company	reachable
+2027-01-02T09:42:06.632Z	Heidi	reachable
+2027-01-02T09:42:06.632Z	Helicon	reachable
+2027-01-02T09:42:06.632Z	Helion	reachable
+2027-01-02T09:42:06.632Z	Hex	reachable
+2027-01-02T09:42:06.632Z	Higgsfield AI	reachable
+2027-01-02T09:42:06.632Z	Higharc	reachable
+2027-01-02T09:42:06.632Z	Highlight AI	reachable
+2027-01-02T09:42:06.632Z	Hilbert's AI	slug_gone
+2027-01-02T09:42:06.632Z	Hippocratic AI	reachable
+2027-01-02T09:42:06.632Z	Hone	reachable
+2027-01-02T09:42:06.632Z	Hud	reachable
+2027-01-02T09:42:06.632Z	Human Archive	reachable
+2027-01-02T09:42:06.632Z	ICEYE	reachable
+2027-01-02T09:42:06.632Z	Imprint	reachable
+2027-01-02T09:42:06.632Z	Impulse	reachable
+2027-01-02T09:42:06.632Z	Inferact	reachable
+2027-01-02T09:42:06.632Z	Infinity Constellation	reachable
+2027-01-02T09:42:06.632Z	Infisical	reachable
+2027-01-02T09:42:06.632Z	Inherent	reachable
+2027-01-02T09:42:06.632Z	Inkeep	reachable
+2027-01-02T09:42:06.632Z	InterAction	slug_gone
+2027-01-02T09:42:06.632Z	Variance	slug_gone
+2027-01-02T09:42:06.632Z	Isometric	reachable
+2027-01-02T09:42:06.632Z	Junction	reachable
+2027-01-02T09:42:06.632Z	Kandou AI	reachable
+2027-01-02T09:42:06.632Z	Kindred	reachable
+2027-01-02T09:42:06.632Z	Payward, Inc.	reachable
+2027-01-02T09:42:06.632Z	Krea	reachable
+2027-01-02T09:42:06.632Z	Laurel	reachable
+2027-01-02T09:42:06.632Z	LemFi	reachable
+2027-01-02T09:42:06.632Z	Leona Health	reachable
+2027-01-02T09:42:06.632Z	Lightdash	reachable
+2027-01-02T09:42:06.632Z	Lio	reachable
+2027-01-02T09:42:06.632Z	Listen Labs	reachable
+2027-01-02T09:42:06.632Z	LiveKit	reachable
+2027-01-02T09:42:06.632Z	Lumilens	reachable
+2027-01-02T09:42:06.632Z	Magic Patterns	slug_gone
+2027-01-02T09:42:06.632Z	Manifest OS	reachable
+2027-01-02T09:42:06.632Z	Mariana Minerals	reachable
+2027-01-02T09:42:06.632Z	Matic Robots	reachable
+2027-01-02T09:42:06.632Z	Matter Health	reachable
+2027-01-02T09:42:06.632Z	Maxima	reachable
+2027-01-02T09:42:06.632Z	Maze	reachable
+2027-01-02T09:42:06.632Z	Mecka AI	reachable
+2027-01-02T09:42:06.632Z	Medal	slug_gone
+2027-01-02T09:42:06.632Z	Medra	reachable
+2027-01-02T09:42:06.632Z	Mem0	reachable
+2027-01-02T09:42:06.632Z	Merge Labs	reachable
+2027-01-02T09:42:06.632Z	Method	reachable
+2027-01-02T09:42:06.632Z	Mind Moves	reachable
+2027-01-02T09:42:06.632Z	Mirendil	reachable
+2027-01-02T09:42:06.632Z	Miter	reachable
+2027-01-02T09:42:06.632Z	Mithrl	reachable
+2027-01-02T09:42:06.632Z	Mobasi	slug_gone
+2027-01-02T09:42:06.632Z	Modal	reachable
+2027-01-02T09:42:06.632Z	Modus	reachable
+2027-01-02T09:42:06.632Z	Monk	reachable
+2027-01-02T09:42:06.632Z	Monumental	reachable
+2027-01-02T09:42:06.632Z	Natter	reachable
+2027-01-02T09:42:06.632Z	Nebulock	reachable
+2027-01-02T09:42:06.632Z	Nectar Social	slug_gone
+2027-01-02T09:42:06.632Z	Neko Health	reachable
+2027-01-02T09:42:06.632Z	Nelo	reachable
+2027-01-02T09:42:06.632Z	NerdWallet	reachable
+2027-01-02T09:42:06.632Z	Nestmed	reachable
+2027-01-02T09:42:06.632Z	Netic	reachable
+2027-01-02T09:42:06.632Z	Neural Concept	reachable
+2027-01-02T09:42:06.632Z	Neurophos	reachable
+2027-01-02T09:42:06.632Z	Norm Ai	slug_gone
+2027-01-02T09:42:06.632Z	Normal Computing	reachable
+2027-01-02T09:42:06.632Z	Nova Intelligence	reachable
+2027-01-02T09:42:06.632Z	Novita AI	reachable
+2027-01-02T09:42:06.632Z	Nox Metals	reachable
+2027-01-02T09:42:06.632Z	Numeral	reachable
+2027-01-02T09:42:06.632Z	Olix	reachable
+2027-01-02T09:42:06.632Z	OneCrew	reachable
+2027-01-02T09:42:06.632Z	OpenAI	reachable
+2027-01-02T09:42:06.632Z	OpenEvidence	empty
+2027-01-02T09:42:06.632Z	OpenRouter	reachable
+2027-01-02T09:42:06.632Z	Oratomic	reachable
+2027-01-02T09:42:06.632Z	Orbital Industries	reachable
+2027-01-02T09:42:06.632Z	Outmarket AI	reachable
+2027-01-02T09:42:06.632Z	Pangram Labs	reachable
+2027-01-02T09:42:06.632Z	Paradigm	reachable
+2027-01-02T09:42:06.632Z	Partiful	reachable
+2027-01-02T09:42:06.632Z	Pathwork	reachable
+2027-01-02T09:42:06.632Z	Patreon	reachable
+2027-01-02T09:42:06.632Z	Pennylane	reachable
+2027-01-02T09:42:06.632Z	Perfect Venue	reachable
+2027-01-02T09:42:06.632Z	Periodic	reachable
+2027-01-02T09:42:06.632Z	PermitFlow	reachable
+2027-01-02T09:42:06.632Z	Perry Weather	reachable
+2027-01-02T09:42:06.632Z	Persona AI	reachable
+2027-01-02T09:42:06.632Z	Phantom	reachable
+2027-01-02T09:42:06.632Z	Phoebe	reachable
+2027-01-02T09:42:06.632Z	Physical Intelligence	reachable
+2027-01-02T09:42:06.632Z	Plain	reachable
+2027-01-02T09:42:06.632Z	Poolside AI	reachable
+2027-01-02T09:42:06.632Z	Poseidon Aerospace	reachable
+2027-01-02T09:42:06.632Z	PostHog	reachable
+2027-01-02T09:42:06.632Z	Prime Intellect	reachable
+2027-01-02T09:42:06.632Z	Probook	reachable
+2027-01-02T09:42:06.632Z	Project Eleven	reachable
+2027-01-02T09:42:06.632Z	Protege	reachable
+2027-01-02T09:42:06.632Z	Proxima Fusion	reachable
+2027-01-02T09:42:06.632Z	QuantWare	reachable
+2027-01-02T09:42:06.632Z	Quartermaster	reachable
+2027-01-02T09:42:06.632Z	Quindar	reachable
+2027-01-02T09:42:06.632Z	Railway	reachable
+2027-01-02T09:42:06.632Z	Rain	reachable
+2027-01-02T09:42:06.632Z	Rainmaker Technology Corporation	reachable
+2027-01-02T09:42:06.632Z	Ramp	reachable
+2027-01-02T09:42:06.632Z	Realm Alliance	reachable
+2027-01-02T09:42:06.632Z	Redesign Health	reachable
+2027-01-02T09:42:06.632Z	ReflectionAI	reachable
+2027-01-02T09:42:06.632Z	Relay	reachable
+2027-01-02T09:42:06.632Z	Relevance AI	reachable
+2027-01-02T09:42:06.632Z	Reliable Robotics	reachable
+2027-01-02T09:42:06.632Z	Render	reachable
+2027-01-02T09:42:06.632Z	Replit	reachable
+2027-01-02T09:42:06.632Z	Restate	reachable
+2027-01-02T09:42:06.632Z	Revel	reachable
+2027-01-02T09:42:06.632Z	Rho	reachable
+2027-01-02T09:42:06.632Z	Rhoda AI	reachable
+2027-01-02T09:42:06.632Z	Ricursive Intelligence	reachable
+2027-01-02T09:42:06.632Z	Also.	reachable
+2027-01-02T09:42:06.632Z	River	reachable
+2027-01-02T09:42:06.632Z	Root Access	reachable
+2027-01-02T09:42:06.632Z	RUNE	reachable
+2027-01-02T09:42:06.632Z	Runlayer	reachable
+2027-01-02T09:42:06.632Z	Runway	reachable
+2027-01-02T09:42:06.632Z	Sable	reachable
+2027-01-02T09:42:06.632Z	Sapiom	reachable
+2027-01-02T09:42:06.632Z	Saris	reachable
+2027-01-02T09:42:06.632Z	Sarvam AI	reachable
+2027-01-02T09:42:06.632Z	Wordware	reachable
+2027-01-02T09:42:06.632Z	Scan.com	reachable
+2027-01-02T09:42:06.632Z	Scribe	reachable
+2027-01-02T09:42:06.632Z	Seneca	reachable
+2027-01-02T09:42:06.632Z	Sequence	reachable
+2027-01-02T09:42:06.632Z	Sereact	reachable
+2027-01-02T09:42:06.632Z	Serval	reachable
+2027-01-02T09:42:06.632Z	Sesame	reachable
+2027-01-02T09:42:06.632Z	Siena AI	reachable
+2027-01-02T09:42:06.632Z	Silna	reachable
+2027-01-02T09:42:06.632Z	Slash	reachable
+2027-01-02T09:42:06.632Z	Socket	reachable
+2027-01-02T09:42:06.632Z	Socure	reachable
+2027-01-02T09:42:06.632Z	Sola	reachable
+2027-01-02T09:42:06.632Z	Solstice	reachable
+2027-01-02T09:42:06.632Z	Speakeasy	reachable
+2027-01-02T09:42:06.632Z	SpotOn	reachable
+2027-01-02T09:42:06.632Z	Stacks	reachable
+2027-01-02T09:42:06.632Z	Starbridge	reachable
+2027-01-02T09:42:06.632Z	Strava	reachable
+2027-01-02T09:42:06.632Z	Stuut	reachable
+2027-01-02T09:42:06.632Z	Summation	reachable
+2027-01-02T09:42:06.632Z	sunday	reachable
+2027-01-02T09:42:06.632Z	Suno	reachable
+2027-01-02T09:42:06.632Z	Swarm Aero	reachable
+2027-01-02T09:42:06.632Z	SweatPals	reachable
+2027-01-02T09:42:06.632Z	Synthflow AI	slug_gone
+2027-01-02T09:42:06.632Z	Tabs	reachable
+2027-01-02T09:42:06.632Z	Tacit	reachable
+2027-01-02T09:42:06.632Z	Take2 AI	reachable
+2027-01-02T09:42:06.632Z	Taktile	reachable
+2027-01-02T09:42:06.632Z	Tandem Health	reachable
+2027-01-02T09:42:06.632Z	TAR	reachable
+2027-01-02T09:42:06.632Z	Tarro	reachable
+2027-01-02T09:42:06.632Z	Taxo	reachable
+2027-01-02T09:42:06.632Z	Tenex	reachable
+2027-01-02T09:42:06.632Z	Tennr	reachable
+2027-01-02T09:42:06.632Z	Titan	reachable
+2027-01-02T09:42:06.632Z	TLDR	reachable
+2027-01-02T09:42:06.632Z	Tonic.ai	empty
+2027-01-02T09:42:06.632Z	Tools for Humanity	reachable
+2027-01-02T09:42:06.632Z	Traba	reachable
+2027-01-02T09:42:06.632Z	Trajectory	reachable
+2027-01-02T09:42:06.632Z	TriEdge Investments	reachable
+2027-01-02T09:42:06.632Z	Turnkey	reachable
+2027-01-02T09:42:06.632Z	Turquoise Health	reachable
+2027-01-02T09:42:06.632Z	Twelve Labs	reachable
+2027-01-02T09:42:06.632Z	Two Dots	slug_gone
+2027-01-02T09:42:06.632Z	TypeSafe AI	reachable
+2027-01-02T09:42:06.632Z	UFORCE	reachable
+2027-01-02T09:42:06.632Z	Unit	reachable
+2027-01-02T09:42:06.632Z	PRO Unlimited	reachable
+2027-01-02T09:42:06.632Z	Upside	reachable
+2027-01-02T09:42:06.632Z	Valinor	reachable
+2027-01-02T09:42:06.632Z	Valon	reachable
+2027-01-02T09:42:06.632Z	Vanta	reachable
+2027-01-02T09:42:06.632Z	Vendelux	reachable
+2027-01-02T09:42:06.632Z	Venn	reachable
+2027-01-02T09:42:06.632Z	Vesta	reachable
+2027-01-02T09:42:06.632Z	Viktorious Holdings	empty
+2027-01-02T09:42:06.632Z	Vitalize	reachable
+2027-01-02T09:42:06.632Z	Vizcom	reachable
+2027-01-02T09:42:06.632Z	Vocca	reachable
+2027-01-02T09:42:06.632Z	Volta Infrastructure Holdings Limited	reachable
+2027-01-02T09:42:06.632Z	Warp	reachable
+2027-01-02T09:42:06.632Z	Watney Robotics Inc	reachable
+2027-01-02T09:42:06.632Z	webAI	reachable
+2027-01-02T09:42:06.632Z	WindBorne	reachable
+2027-01-02T09:42:06.632Z	Wispr Flow	reachable
+2027-01-02T09:42:06.632Z	Daydream	reachable
+2027-01-02T09:42:06.632Z	Pace	reachable
+2027-01-02T09:42:06.632Z	Wordsmith AI	reachable
+2027-01-02T09:42:06.632Z	XBOW	reachable
+2027-01-02T09:42:06.632Z	XONA	reachable
+2027-01-02T09:42:06.632Z	Zip	reachable
+2027-01-02T09:42:06.632Z	AcuityMD	reachable
+2027-01-02T09:42:06.632Z	Allen Control Systems	slug_gone
+2027-01-02T09:42:06.632Z	Arc Institute	reachable
+2027-01-02T09:42:06.632Z	Array	unknown
+2027-01-02T09:42:06.632Z	Blend	reachable
+2027-01-02T09:42:06.632Z	Bluefish AI	reachable
+2027-01-02T09:42:06.632Z	Capitolis	empty
+2027-01-02T09:42:06.632Z	Carta	reachable
+2027-01-02T09:42:06.632Z	Chan Zuckerberg Initiative	slug_gone
+2027-01-02T09:42:06.632Z	Checkr	reachable
+2027-01-02T09:42:06.632Z	Claros	slug_gone
+2027-01-02T09:42:06.632Z	Clear Street	reachable
+2027-01-02T09:42:06.632Z	ClickHouse	slug_gone
+2027-01-02T09:42:06.632Z	Cortex	reachable
+2027-01-02T09:42:06.632Z	Curaleaf	reachable
+2027-01-02T09:42:06.632Z	Databento	reachable
+2027-01-02T09:42:06.632Z	Datacor, Inc.	reachable
+2027-01-02T09:42:06.632Z	Dirac, Inc.	reachable
+2027-01-02T09:42:06.632Z	Duolingo	reachable
+2027-01-02T09:42:06.632Z	Efficient Computer	reachable
+2027-01-02T09:42:06.632Z	EQT Corporation	reachable
+2027-01-02T09:42:06.632Z	Farther	reachable
+2027-01-02T09:42:06.632Z	Fay	reachable
+2027-01-02T09:42:06.632Z	Fractile	slug_gone
+2027-01-02T09:42:06.632Z	Garner Health	reachable
+2027-01-02T09:42:06.632Z	Gather AI	reachable
+2027-01-02T09:42:06.632Z	Gelber Group	reachable
+2027-01-02T09:42:06.632Z	GOAT Group	reachable
+2027-01-02T09:42:06.632Z	Gradial	reachable
+2027-01-02T09:42:06.632Z	Hark	reachable
+2027-01-02T09:42:06.632Z	Harness	reachable
+2027-01-02T09:42:06.632Z	Hasbro	reachable
+2027-01-02T09:42:06.632Z	Honeycomb	reachable
+2027-01-02T09:42:06.632Z	Island	reachable
+2027-01-02T09:42:06.632Z	Kargo	reachable
+2027-01-02T09:42:06.632Z	Lightmatter	unknown
+2027-01-02T09:42:06.632Z	Lila Sciences	reachable
+2027-01-02T09:42:06.632Z	Lithic	reachable
+2027-01-02T09:42:06.632Z	Loop	slug_gone
+2027-01-02T09:42:06.632Z	Lucid Bots	slug_gone
+2027-01-02T09:42:06.632Z	M0	reachable
+2027-01-02T09:42:06.632Z	Maven Robotics	reachable
+2027-01-02T09:42:06.632Z	MEMX	reachable
+2027-01-02T09:42:06.632Z	Mixpanel	reachable
+2027-01-02T09:42:06.632Z	Nava	reachable
+2027-01-02T09:42:06.632Z	NavVis	reachable
+2027-01-02T09:42:06.632Z	Nex	reachable
+2027-01-02T09:42:06.632Z	Novig	slug_gone
+2027-01-02T09:42:06.632Z	Orkes	reachable
+2027-01-02T09:42:06.632Z	Pacific Fusion	reachable
+2027-01-02T09:42:06.632Z	Panthalassa	reachable
+2027-01-02T09:42:06.632Z	Parallel Systems	reachable
+2027-01-02T09:42:06.632Z	Pave	reachable
+2027-01-02T09:42:06.632Z	Perplexity	slug_gone
+2027-01-02T09:42:06.632Z	Podium	reachable
+2027-01-02T09:42:06.632Z	Quince	reachable
+2027-01-02T09:42:06.632Z	Relay	reachable
+2027-01-02T09:42:06.632Z	Retool	slug_gone
+2027-01-02T09:42:06.632Z	RF-SMART	reachable
+2027-01-02T09:42:06.632Z	River AI	reachable
+2027-01-02T09:42:06.632Z	RoboForce	reachable
+2027-01-02T09:42:06.632Z	Sage	reachable
+2027-01-02T09:42:06.632Z	SambaNova	reachable
+2027-01-02T09:42:06.632Z	Skyryse	reachable
+2027-01-02T09:42:06.632Z	Spade	empty
+2027-01-02T09:42:06.632Z	State Affairs	reachable
+2027-01-02T09:42:06.632Z	Pillar	slug_gone
+2027-01-02T09:42:06.632Z	Suki	reachable
+2027-01-02T09:42:06.632Z	Tia	reachable
+2027-01-02T09:42:06.632Z	Tines	reachable
+2027-01-02T09:42:06.632Z	True Anomaly	reachable
+2027-01-02T09:42:06.632Z	Twin Health	reachable
+2027-01-02T09:42:06.632Z	Unframe AI	reachable
+2027-01-02T09:42:06.632Z	Vast	unknown
+2027-01-02T09:42:06.632Z	Vestwell	reachable
+2027-01-02T09:42:06.632Z	Visia	slug_gone
+2027-01-02T09:42:06.632Z	Woolpert	reachable
+2027-01-02T09:42:06.632Z	World Labs	slug_gone
+2027-01-02T09:42:06.632Z	You.com	reachable
+2027-01-02T09:42:06.632Z	Acron Aviation	reachable
+2027-01-02T09:42:06.632Z	Airalo	reachable
+2027-01-02T09:42:06.632Z	Alice	reachable
+2027-01-02T09:42:06.632Z	Azul Systems	reachable
+2027-01-02T09:42:06.632Z	Collate	reachable
+2027-01-02T09:42:06.632Z	Finch	reachable
+2027-01-02T09:42:06.632Z	Hustle Fund	reachable
+2027-01-02T09:42:06.632Z	Grand Games	reachable
+2027-01-02T09:42:06.632Z	Gravis Robotics	reachable
+2027-01-02T09:42:06.632Z	Hermeus	reachable
+2027-01-02T09:42:06.632Z	Humble Robotics	reachable
+2027-01-02T09:42:06.632Z	Pivotal Software	empty
+2027-01-02T09:42:06.632Z	Layup Parts	reachable
+2027-01-02T09:42:06.632Z	Lumafield	reachable
+2027-01-02T09:42:06.632Z	Mythic	reachable
+2027-01-02T09:42:06.632Z	Rylo Inc.	slug_gone
+2027-01-02T09:42:06.632Z	Shield AI	empty
+2027-01-02T09:42:06.632Z	Superstate	reachable
+2027-01-02T09:42:06.632Z	UNTIL	reachable
+2027-01-02T09:42:06.632Z	Valarian	reachable
+2027-01-02T09:42:06.632Z	WHOOP	empty
+2027-01-02T09:42:06.632Z	Yuno	reachable
+2027-01-02T09:42:06.632Z	Accenture	unknown
+2027-01-02T09:42:06.632Z	Nissan	unknown
+2027-01-02T09:42:06.632Z	Allstate	unknown
+2027-01-02T09:42:06.632Z	American Family Insurance	unknown
+2027-01-02T09:42:06.632Z	Berkadia	unknown
+2027-01-02T09:42:06.632Z	Boeing	unknown
+2027-01-02T09:42:06.632Z	Boeing	unknown
+2027-01-02T09:42:06.632Z	Boston Dynamics	unknown
+2027-01-02T09:42:06.632Z	Marigold USA, Inc.	reachable
+2027-01-02T09:42:06.632Z	Caterpillar Inc.	reachable
+2027-01-02T09:42:06.632Z	CME Group	unknown
+2027-01-02T09:42:06.632Z	Comcast	reachable
+2027-01-02T09:42:06.632Z	DTN	unknown
+2027-01-02T09:42:06.632Z	Duke Energy	unknown
+2027-01-02T09:42:06.632Z	eBay	unknown
+2027-01-02T09:42:06.632Z	Equifax	unknown
+2027-01-02T09:42:06.632Z	General Dynamics Information Technology	reachable
+2027-01-02T09:42:06.632Z	GE Aerospace	reachable
+2027-01-02T09:42:06.632Z	General Motors	unknown
+2027-01-02T09:42:06.632Z	Gordon Food Service	unknown
+2027-01-02T09:42:06.632Z	RTX	reachable
+2027-01-02T09:42:06.632Z	Highmark Health	unknown
+2027-01-02T09:42:06.632Z	HonorHealth	reachable
+2027-01-02T09:42:06.632Z	IMEG	unknown
+2027-01-02T09:42:06.632Z	Lanteris Space Systems	unknown
+2027-01-02T09:42:06.632Z	Illinois Tool Works	unknown
+2027-01-02T09:42:06.632Z	Blue Yonder	unknown
+2027-01-02T09:42:06.632Z	Blue Yonder	unknown
+2027-01-02T09:42:06.632Z	JLL	unknown
+2027-01-02T09:42:06.632Z	Relativity	unknown
+2027-01-02T09:42:06.632Z	KION Group	unknown
+2027-01-02T09:42:06.632Z	KLA Corporation	unknown
+2027-01-02T09:42:06.632Z	KLA Corporation	unknown
+2027-01-02T09:42:06.632Z	Kohl's	reachable
+2027-01-02T09:42:06.632Z	Life Fitness	unknown
+2027-01-02T09:42:06.632Z	Eli Lilly and Company	unknown
+2027-01-02T09:42:06.632Z	McKesson Corporation	unknown
+2027-01-02T09:42:06.632Z	Medtronic	unknown
+2027-01-02T09:42:06.632Z	Moog	unknown
+2027-01-02T09:42:06.632Z	Motorola Solutions	unknown
+2027-01-02T09:42:06.632Z	Nationwide	unknown
+2027-01-02T09:42:06.632Z	NVIDIA	unknown
+2027-01-02T09:42:06.632Z	Parsons	unknown
+2027-01-02T09:42:06.632Z	Priority1	unknown
+2027-01-02T09:42:06.632Z	Prologis	unknown
+2027-01-02T09:42:06.632Z	RELX	unknown
+2027-01-02T09:42:06.632Z	Rockwell Automation	unknown
+2027-01-02T09:42:06.632Z	Ryan Companies	unknown
+2027-01-02T09:42:06.632Z	SchoolsFirst Federal Credit Union	unknown
+2027-01-02T09:42:06.632Z	Service Corporation International	unknown
+2027-01-02T09:42:06.632Z	Samsung Electronics	reachable
+2027-01-02T09:42:06.632Z	Schweitzer Engineering Laboratories	unknown
+2027-01-02T09:42:06.632Z	State of Nebraska	reachable
+2027-01-02T09:42:06.632Z	St. Jude Children's Research Hospital	unknown
+2027-01-02T09:42:06.632Z	Stord	reachable
+2027-01-02T09:42:06.632Z	SUSE	unknown
+2027-01-02T09:42:06.632Z	Tandem Diabetes Care	reachable
+2027-01-02T09:42:06.632Z	Callaway	unknown
+2027-01-02T09:42:06.632Z	Thomson Reuters	unknown
+2027-01-02T09:42:06.632Z	Trane Technologies	reachable
+2027-01-02T09:42:06.632Z	Vanguard	unknown
+2027-01-02T09:42:06.632Z	Victaulic	unknown
+2027-01-02T09:42:06.632Z	The Washington Post	unknown
+2027-01-02T09:42:06.632Z	Workiva	reachable
+2027-01-02T09:42:06.632Z	Worldwide Clinical Trials	unknown
+2027-01-02T09:42:06.632Z	Conner Strong & Buckelew	reachable
+2027-01-02T09:42:06.632Z	Gallup	reachable
+2027-01-02T09:42:06.632Z	Nimble Robotics	reachable
+2027-01-02T09:42:06.632Z	Lennar	unknown
+2027-01-02T09:42:06.632Z	Binance.US	reachable
+2027-01-02T09:42:06.632Z	Capable Labs	reachable
+2027-01-02T09:42:06.632Z	Eka Robotics	reachable
+2027-01-02T09:42:06.632Z	LatchBio	reachable
+2027-01-02T09:42:06.632Z	Affirm	reachable
+2027-01-02T09:42:06.632Z	Anduril Industries	unknown
+2027-01-02T09:42:06.632Z	Astera Labs	reachable
+2027-01-02T09:42:06.632Z	Cymulate	reachable
+2027-01-02T09:42:06.632Z	DoorDash	reachable
+2027-01-02T09:42:06.632Z	DV Trading	reachable
+2027-01-02T09:42:06.632Z	Electra.aero	reachable
+2027-01-02T09:42:06.632Z	Enformion	reachable
+2027-01-02T09:42:06.632Z	Figma	unknown
+2027-01-02T09:42:06.632Z	Hyliion	reachable
+2027-01-02T09:42:06.632Z	Justworks	unknown
+2027-01-02T09:42:06.632Z	Neuralink	unknown
+2027-01-02T09:42:06.632Z	OpenEye	reachable
+2027-01-02T09:42:06.632Z	Vestmark	reachable
+2027-01-02T09:42:06.632Z	Voloridge Investment Management	reachable
+2027-01-02T09:42:06.632Z	Cirrus Logic	reachable
+2027-01-02T09:42:06.632Z	EnableComp	reachable
+2027-01-02T09:42:06.632Z	Rainmaker Technology Corporation	reachable
+2027-01-02T09:42:06.632Z	Thea Energy	reachable
+2027-01-02T09:42:06.632Z	Venus Aerospace	reachable
+2027-01-02T09:42:06.632Z	Very Good Security	reachable
+2027-01-02T09:42:06.632Z	Applied Materials	unknown
+2027-01-02T09:42:06.632Z	Ambarella	reachable
+2027-01-02T09:42:06.632Z	AssuranceAmerica	reachable
+2027-01-02T09:42:06.632Z	The Baldwin Group	unknown
+2027-01-02T09:42:06.632Z	Brooks Automation	unknown
+2027-01-02T09:42:06.632Z	Canvas, Inc.	reachable
+2027-01-02T09:42:06.632Z	Capital One	reachable
+2027-01-02T09:42:06.632Z	Solar Turbines	unknown
+2027-01-02T09:42:06.632Z	Cenovus Energy	unknown
+2027-01-02T09:42:06.632Z	CGB Enterprises	unknown
+2027-01-02T09:42:06.632Z	Danaher Corporation	unknown
+2027-01-02T09:42:06.632Z	DaVita	unknown
+2027-01-02T09:42:06.632Z	Fannie Mae	unknown
+2027-01-02T09:42:06.632Z	First Quality Enterprises	unknown
+2027-01-02T09:42:06.632Z	Flex	reachable
+2027-01-02T09:42:06.632Z	Globus Medical	unknown
+2027-01-02T09:42:06.632Z	Harris Computer	unknown
+2027-01-02T09:42:06.632Z	The Home Depot	unknown
+2027-01-02T09:42:06.632Z	ING Group	reachable
+2027-01-02T09:42:06.632Z	Jain Global	unknown
+2027-01-02T09:42:06.632Z	J.B. Hunt Transport Services	reachable
+2027-01-02T09:42:06.632Z	Lighthouse Electric Company, Inc.	reachable
+2027-01-02T09:42:06.632Z	Mars, Incorporated	unknown
+2027-01-02T09:42:06.632Z	McKesson Corporation	unknown
+2027-01-02T09:42:06.632Z	The Mosaic Company	reachable
+2027-01-02T09:42:06.632Z	DPR Construction	unknown
+2027-01-02T09:42:06.632Z	Cencora	unknown
+2027-01-02T09:42:06.632Z	National Indemnity Company	unknown
+2027-01-02T09:42:06.632Z	Parkland Health	reachable
+2027-01-02T09:42:06.632Z	Procter & Gamble	unknown
+2027-01-02T09:42:06.632Z	PHINIA	reachable
+2027-01-02T09:42:06.632Z	ProMach	reachable
+2027-01-02T09:42:06.632Z	San José State University Research Foundation	unknown
+2027-01-02T09:42:06.632Z	Corewell Health	unknown
+2027-01-02T09:42:06.632Z	Surescripts	reachable
+2027-01-02T09:42:06.632Z	Perseus Group	unknown
+2027-01-02T09:42:06.632Z	Tempus AI	unknown
+2027-01-02T09:42:06.632Z	Trinity Life Sciences	reachable
+2027-01-02T09:42:06.632Z	University of Arkansas System	unknown
+2027-01-02T09:42:06.632Z	Wayve	reachable
+2027-01-02T09:42:06.632Z	Micron Technology	unknown
+2027-01-02T09:42:06.632Z	Skydio	reachable
+2027-01-02T09:42:06.632Z	Humana	unknown
+2027-01-02T09:42:06.632Z	Medline	unknown
+2027-01-02T09:42:06.632Z	Stryker	unknown
+2027-01-02T09:42:06.632Z	AnySignal	reachable
+2027-01-02T09:42:06.632Z	Chainalysis	reachable
+2027-01-02T09:42:06.632Z	NTT DATA AIVista	reachable
+2027-01-02T09:42:06.632Z	Outset	reachable
+2027-01-02T09:42:06.632Z	PAR Technology	reachable
+2027-01-02T09:42:06.632Z	Poesis	reachable
+2027-01-02T09:42:06.632Z	Pramaana Labs	reachable
+2027-01-02T09:42:06.632Z	Recall.ai	reachable
+2027-01-02T09:42:06.632Z	Substack	reachable
+2027-01-02T09:42:06.632Z	Whop	reachable
+2027-01-02T09:42:06.632Z	Zefr	reachable
+2027-01-02T09:42:06.632Z	Anaplan	reachable
+2027-01-02T09:42:06.632Z	Cloudflare	unknown
+2027-01-02T09:42:06.632Z	Cayuse	reachable
+2027-01-02T09:42:06.632Z	Element Biosciences	reachable
+2027-01-02T09:42:06.632Z	Minitab	reachable
+2027-01-02T09:42:06.632Z	Planet Labs	reachable
+2027-01-02T09:42:06.632Z	Ridgeline	unknown
+2027-01-02T09:42:06.632Z	Tenstorrent	reachable
+2027-01-02T09:42:06.632Z	Prime Electric	reachable
+2027-01-02T09:42:06.632Z	Rhombus	reachable
+2027-01-02T09:42:06.632Z	CSAA Insurance Group	unknown
+2027-01-02T09:42:06.632Z	Dauch Corporation	unknown
+2027-01-02T09:42:06.632Z	The AES Corporation	unknown
+2027-01-02T09:42:06.632Z	Alkegen	unknown
+2027-01-02T09:42:06.632Z	Viridien	unknown
+2027-01-02T09:42:06.632Z	CIBC	unknown
+2027-01-02T09:42:06.632Z	Jet Propulsion Laboratory	unknown
+2027-01-02T09:42:06.632Z	Extra Space Storage	unknown
+2027-01-02T09:42:06.632Z	Fidelity Investments	unknown
+2027-01-02T09:42:06.632Z	Granite Construction Incorporated	unknown
+2027-01-02T09:42:06.632Z	Greystone Asset Management	reachable
+2027-01-02T09:42:06.632Z	Jain Global	unknown
+2027-01-02T09:42:06.632Z	KLA Corporation	unknown
+2027-01-02T09:42:06.632Z	Kyndryl	unknown
+2027-01-02T09:42:06.632Z	Siemens Healthineers	unknown
+2027-01-02T09:42:06.632Z	The Ohio State University	reachable
+2027-01-02T09:42:06.632Z	Pape-Dawson Engineers	reachable
+2027-01-02T09:42:06.632Z	GBH	empty
+2027-01-02T09:42:06.632Z	PwC	unknown
+2027-01-02T09:42:06.632Z	Rakuten Group	reachable
+2027-01-02T09:42:06.632Z	Rite-Hite	reachable
+2027-01-02T09:42:06.632Z	Rolls-Royce	unknown
+2027-01-02T09:42:06.632Z	Schnuck Markets	reachable
+2027-01-02T09:42:06.632Z	Southwest Airlines	unknown
+2027-01-02T09:42:06.632Z	Thales	unknown
+2027-01-02T09:42:06.632Z	Thales	unknown
+2027-01-02T09:42:06.632Z	Wilbur-Ellis	reachable
+2027-01-02T09:42:06.632Z	Wonder	unknown
+2027-01-02T09:42:06.632Z	Airbound	reachable
+2027-01-02T09:42:06.632Z	Alta Ares	reachable
+2027-01-02T09:42:06.632Z	Atira	reachable
+2027-01-02T09:42:06.632Z	Braintrust	reachable
+2027-01-02T09:42:06.632Z	Commure	reachable
+2027-01-02T09:42:06.632Z	Convey	reachable
+2027-01-02T09:42:06.632Z	Eight Sleep	reachable
+2027-01-02T09:42:06.632Z	Gimlet Labs, Inc.	reachable
+2027-01-02T09:42:06.632Z	Horizon3.ai	reachable
+2027-01-02T09:42:06.632Z	MERCOR	reachable
+2027-01-02T09:42:06.632Z	Morpho	reachable
+2027-01-02T09:42:06.632Z	Partly	reachable
+2027-01-02T09:42:06.632Z	Salmon	reachable
+2027-01-02T09:42:06.632Z	Sandbar	reachable
+2027-01-02T09:42:06.632Z	Saronic Technologies	reachable
+2027-01-02T09:42:06.632Z	Simile	reachable
+2027-01-02T09:42:06.632Z	Standard Bots	reachable
+2027-01-02T09:42:06.632Z	TensorWave	reachable
+2027-01-02T09:42:06.632Z	Terra AI	reachable
+2027-01-02T09:42:06.632Z	Vega	reachable
+2027-01-02T09:42:06.632Z	AutoNation	unknown
+2027-01-02T09:42:06.632Z	Weave	reachable
+2027-01-02T09:42:06.632Z	GuidePoint Security	unknown
+2027-01-02T09:42:06.632Z	Orenda	reachable
+2027-01-02T09:42:06.632Z	Everpure	reachable
+2027-01-02T09:42:06.632Z	CrowdHealth	reachable
+2027-01-02T09:42:06.632Z	Reply S.p.A.	reachable
+2027-01-02T09:42:06.632Z	Veeva Systems	reachable
+2027-01-02T09:42:06.632Z	Jurgensen Companies	unknown
+2027-01-02T09:42:06.632Z	Latent Health	reachable
+2027-01-02T09:42:06.632Z	Peec AI	reachable
+2027-01-02T09:42:06.632Z	SideShift	reachable
+2027-01-02T09:42:06.632Z	Widget Factory	reachable
+2027-01-02T09:42:06.632Z	AvidXchange	reachable
+2027-01-02T09:42:06.632Z	CHAOS Industries	reachable
+2027-01-02T09:42:06.632Z	American Cancer Society	unknown
+2027-01-02T09:42:06.632Z	City of Baltimore	unknown
+2027-01-02T09:42:06.632Z	BP	unknown
+2027-01-02T09:42:06.632Z	The Chemours Company	unknown
+2027-01-02T09:42:06.632Z	Enbridge	unknown
+2027-01-02T09:42:06.632Z	Teledyne Technologies	unknown
+2027-01-02T09:42:06.632Z	Freddie Mac	unknown
+2027-01-02T09:42:06.632Z	GE Vernova	unknown
+2027-01-02T09:42:06.632Z	Inspire Brands	unknown
+2027-01-02T09:42:06.632Z	State of Maine	unknown
+2027-01-02T09:42:06.632Z	Ryder	unknown
+2027-01-02T09:42:06.632Z	SHI International	reachable
+2027-01-02T09:42:06.632Z	University Medical Center	unknown
+2027-01-02T09:42:06.632Z	WaterBridge	unknown
+2027-01-02T09:42:06.632Z	Backblaze	reachable
+2027-01-02T09:42:06.632Z	Horace Mann Educators Corporation	reachable
+2027-01-02T09:42:06.632Z	IMC	reachable
+2027-01-02T09:42:06.632Z	Point72 Asset Management	unknown
+2027-01-02T09:42:06.632Z	The Farmer's Dog	reachable
+2027-01-02T09:42:06.632Z	Twitch Interactive	reachable
+2027-01-02T09:42:06.632Z	Assurant	unknown
+2027-01-02T09:42:06.632Z	Citi	unknown
+2027-01-02T09:42:06.632Z	Gundersen Health System	unknown
+2027-01-02T09:42:06.632Z	Jabil	unknown
+2027-01-02T09:42:06.632Z	London Stock Exchange Group	unknown
+2027-01-02T09:42:06.632Z	PacificSource	unknown
+2027-01-02T09:42:06.632Z	ProPetro Services	unknown
+2027-01-02T09:42:06.632Z	ProPetro Services	unknown
+2027-01-02T09:42:06.632Z	Lyric	reachable
+2027-01-02T09:42:06.632Z	AeroVironment	reachable
+2027-01-02T09:42:06.632Z	Bright Horizons	unknown
+2027-01-02T09:42:06.632Z	Business Integra	empty
+2027-01-02T09:42:06.632Z	Caris Life Sciences	reachable
+2027-01-02T09:42:06.632Z	Clark Construction	reachable
+2027-01-02T09:42:06.632Z	Copart	reachable
+2027-01-02T09:42:06.632Z	Covestro	reachable
+2027-01-02T09:42:06.632Z	GE HealthCare	reachable
+2027-01-02T09:42:06.632Z	Bank of America	unknown
+2027-01-02T09:42:06.632Z	Hunt Electric	auth
+2027-01-02T09:42:06.632Z	KION Group	unknown
+2027-01-02T09:42:06.632Z	Microchip Technology	reachable
+2027-01-02T09:42:06.632Z	M&T Bank	reachable
+2027-01-02T09:42:06.632Z	Panera Bread	reachable
+2027-01-02T09:42:06.632Z	Sonos	unknown
+2027-01-02T09:42:06.632Z	The University of Texas at Austin	unknown
+2027-01-02T09:42:06.632Z	The Weitz Company	reachable
+2027-01-02T09:42:06.632Z	Yale University	unknown
+2027-01-02T09:42:06.632Z	Affiniti	reachable
+2027-01-02T09:42:06.632Z	Lightyear	reachable
+2027-01-02T09:42:06.632Z	Pursuit	reachable
+2027-01-02T09:42:06.632Z	Spectral Labs	reachable
+2027-01-02T09:42:06.632Z	Upchurch	reachable
+2027-01-02T09:42:06.632Z	Zus Health	reachable
+2027-01-02T09:42:06.632Z	Figure	reachable
+2027-01-02T09:42:06.632Z	iCON	reachable
+2027-01-02T09:42:06.632Z	Inversion Space	reachable
+2027-01-02T09:42:06.632Z	Levanta	reachable
+2027-01-02T09:42:06.632Z	MA Capital	reachable
+2027-01-02T09:42:06.632Z	The Pokémon Company International, Inc.	reachable
+2027-01-02T09:42:06.632Z	SharkNinja	reachable
+2027-01-02T09:42:06.632Z	SirenOpt	reachable
+2027-01-02T09:42:06.632Z	SmartAsset	empty
+2027-01-02T09:42:06.632Z	Truveta	reachable
+2027-01-02T09:42:06.632Z	Commonwealth Fusion Systems	reachable
+2027-01-02T09:42:06.632Z	Aristocrat	unknown
+2027-01-02T09:42:06.632Z	Avis Budget Group	unknown
+2027-01-02T09:42:06.632Z	Booz Allen Hamilton	unknown
+2027-01-02T09:42:06.632Z	BlackRock	unknown
+2027-01-02T09:42:06.632Z	Broadridge	unknown
+2027-01-02T09:42:06.632Z	Viridien	unknown
+2027-01-02T09:42:06.632Z	Carnegie Mellon University	reachable
+2027-01-02T09:42:06.632Z	Cornell University	unknown
+2027-01-02T09:42:06.632Z	Etsy	unknown
+2027-01-02T09:42:06.632Z	Evolent Health	unknown
+2027-01-02T09:42:06.632Z	FINRA	unknown
+2027-01-02T09:42:06.632Z	Health Care Service Corporation	unknown
+2027-01-02T09:42:06.632Z	Health Research, Inc.	unknown
+2027-01-02T09:42:06.632Z	Johnson & Johnson	unknown
+2027-01-02T09:42:06.632Z	JPI	unknown
+2027-01-02T09:42:06.632Z	KeyCorp	unknown
+2027-01-02T09:42:06.632Z	Lee Company	unknown
+2027-01-02T09:42:06.632Z	Nasdaq	unknown
+2027-01-02T09:42:06.632Z	The Pennant Group	unknown
+2027-01-02T09:42:06.632Z	Primerica	unknown
+2027-01-02T09:42:06.632Z	Qualys	unknown
+2027-01-02T09:42:06.632Z	Federal Reserve System	unknown
+2027-01-02T09:42:06.632Z	Rosendin	unknown
+2027-01-02T09:42:06.632Z	Stout	unknown
+2027-01-02T09:42:06.632Z	Stout	unknown
+2027-01-02T09:42:06.632Z	Target	unknown
+2027-01-02T09:42:06.632Z	Thrivent	unknown
+2027-01-02T09:42:06.632Z	TRUMPF	unknown
+2027-01-02T09:42:06.632Z	Milwaukee Tool	unknown
+2027-01-02T09:42:06.632Z	Verizon	reachable
+2027-01-02T09:42:06.632Z	Graphcore	reachable
+2027-01-02T09:42:06.632Z	Eat Just	reachable
+2027-01-02T09:42:06.632Z	Pathstone	reachable
+2027-01-02T09:42:06.632Z	Agilent Technologies	unknown
+2027-01-02T09:42:06.632Z	Ferrovial	unknown
+2027-01-02T09:42:06.632Z	Generac	unknown
+2027-01-02T09:42:06.632Z	Guidewire Software	unknown
+2027-01-02T09:42:06.632Z	Itron	unknown
+2027-01-02T09:42:06.632Z	Itron	unknown
+2027-01-02T09:42:06.632Z	Manulife	unknown
+2027-01-02T09:42:06.632Z	Royal Philips	unknown
+2027-01-02T09:42:06.632Z	Salesforce	reachable
+2027-01-02T09:42:06.632Z	Sandvik	unknown
+2027-01-02T09:42:06.632Z	Sandvik	unknown
+2027-01-02T09:42:06.632Z	Abby Care	reachable
+2027-01-02T09:42:06.632Z	Bernard	reachable
+2027-01-02T09:42:06.632Z	ClarityPay	reachable
+2027-01-02T09:42:06.632Z	Paraform	reachable
+2027-01-02T09:42:06.632Z	Tessera Labs	reachable
+2027-01-02T09:42:06.632Z	Extend	reachable
+2027-01-02T09:42:06.632Z	EverService	reachable
+2027-01-02T09:42:06.632Z	Cornell University	unknown
+2027-01-02T09:42:06.632Z	Johnson & Johnson	unknown
+2027-01-02T09:42:06.632Z	SpaceXAI	slug_gone
+2027-01-02T09:42:06.632Z	HP Inc.	unknown
+2027-01-02T09:42:06.632Z	Uline	unknown
+2027-01-02T09:42:06.632Z	Ghost	reachable
+2027-01-02T09:42:06.632Z	Thumbtack	reachable
+2027-01-02T09:42:06.632Z	NOETIK	reachable
+2027-01-02T09:42:06.632Z	Nova Credit	reachable
+2027-01-02T09:42:06.632Z	Re:Build Manufacturing	reachable
+2027-01-02T09:42:06.632Z	Schonfeld	reachable
+2027-01-02T09:42:06.632Z	Tusker	reachable
+2027-01-02T09:42:06.632Z	The Aspen Group	unknown
+2027-01-02T09:42:06.632Z	Viridien	unknown
+2027-01-02T09:42:06.632Z	Cambridge Investment Research	reachable
+2027-01-02T09:42:06.632Z	HP Inc.	unknown
+2027-01-02T09:42:06.632Z	PJM Interconnection	unknown
+2027-01-02T09:42:06.632Z	QTS Data Centers	unknown
+2027-01-02T09:42:06.632Z	ChipAgents	reachable
+2027-01-02T09:42:06.632Z	Clair	reachable
+2027-01-02T09:42:06.632Z	Crux	reachable
+2027-01-02T09:42:06.632Z	Humanoid	reachable
+2027-01-02T09:42:06.632Z	Mintlify	reachable
+2027-01-02T09:42:06.632Z	Moxie	reachable
+2027-01-02T09:42:06.632Z	Neara	reachable
+2027-01-02T09:42:06.632Z	Salient	reachable
+2027-01-02T09:42:06.632Z	Lee Company	unknown
+2027-01-02T09:42:06.632Z	Aaru	reachable
+2027-01-02T09:42:06.632Z	Cyberhaven	reachable
+2027-01-02T09:42:06.632Z	Telnyx	reachable
+2027-01-02T09:42:06.632Z	LG Energy Solution Arizona	reachable
+2027-01-02T09:42:06.632Z	AstraZeneca	unknown
+2027-01-02T09:42:06.632Z	Cadence Design Systems	unknown
+2027-01-02T09:42:06.632Z	Freudenberg	unknown
+2027-01-02T09:42:06.632Z	Haleon	unknown
+2027-01-02T09:42:06.632Z	Miami University	unknown
+2027-01-02T09:42:06.632Z	Amentum	unknown
+2027-01-02T09:42:06.632Z	d-Matrix	reachable
+2027-01-02T09:42:06.632Z	Quora	reachable
+2027-01-02T09:42:06.632Z	Tin Can	reachable
+2027-01-02T09:42:06.632Z	Cadence Design Systems	unknown
+2027-01-02T09:42:06.632Z	Jane Street	reachable
+2027-01-02T09:42:06.632Z	Hudson River Trading	reachable
+2027-01-02T09:42:06.632Z	Jump Trading	reachable
+2027-01-02T09:42:06.632Z	Jump Crypto	reachable
+2027-01-02T09:42:06.632Z	Optiver	reachable
+2027-01-02T09:42:06.632Z	IMC Trading	reachable
+2027-01-02T09:42:06.632Z	Five Rings	reachable
+2027-01-02T09:42:06.632Z	Akuna Capital	reachable
+2027-01-02T09:42:06.632Z	Virtu Financial	reachable
+2027-01-02T09:42:06.632Z	Tower Research Capital	reachable
+2027-01-02T09:42:06.632Z	Old Mission	slug_gone
+2027-01-02T09:42:06.632Z	Belvedere Trading	reachable
+2027-01-02T09:42:06.632Z	Bridgewater Associates	reachable
+2027-01-02T09:42:06.632Z	AQR Capital Management	reachable
+2027-01-02T09:42:06.632Z	Squarepoint Capital	reachable
+2027-01-02T09:42:06.632Z	Radix Trading (University)	reachable
+2027-01-02T09:42:06.632Z	Radix Trading (Experienced)	reachable
+2027-01-02T09:42:06.632Z	Headlands Technologies	reachable
+2027-01-02T09:42:06.632Z	Voleon	reachable
+2027-01-02T09:42:06.632Z	PDT Partners	reachable
+2027-01-02T09:42:06.632Z	Qube Research & Technologies	reachable
+2027-01-02T09:42:06.632Z	Flow Traders	reachable
+2027-01-02T09:42:06.632Z	Chicago Trading Company	reachable
+2027-01-02T09:42:06.632Z	Chicago Trading Company (Campus)	reachable
+2027-01-02T09:42:06.632Z	Geneva Trading	reachable
+2027-01-02T09:42:06.632Z	TransMarket Group	reachable
+2027-01-02T09:42:06.632Z	Maven Securities	reachable
+2027-01-02T09:42:06.632Z	Vatic Labs	reachable
+2027-01-02T09:42:06.632Z	WorldQuant	reachable
+2027-01-02T09:42:06.632Z	Engineers Gate	reachable
+2027-01-02T09:42:06.632Z	Graham Capital Management	reachable
+2027-01-02T09:42:06.632Z	Marshall Wace	empty
+2027-01-02T09:42:06.632Z	ExodusPoint	reachable
+2027-01-02T09:42:06.632Z	Tudor Investment Corp	reachable
+2027-01-02T09:42:06.632Z	Verition Fund Management	reachable
+2027-01-02T09:42:06.632Z	Garda Capital Partners	reachable
+2027-01-02T09:42:06.632Z	Davidson Kempner	reachable
+2027-01-02T09:42:06.632Z	Valkyrie Trading	reachable
+2027-01-02T09:42:06.632Z	Ansatz Capital	reachable
+2027-01-02T09:42:06.632Z	Teza Technologies	reachable
+2027-01-02T09:42:06.632Z	Aquatic Capital Management	reachable
+2027-01-02T09:42:06.632Z	Grasshopper	reachable
+2027-01-02T09:42:06.632Z	Mako Trading	reachable
+2027-01-02T09:42:06.632Z	Eclipse Trading	reachable
+2027-01-02T09:42:06.632Z	Simplex Trading	reachable
+2027-01-02T09:42:06.632Z	Trexquant	reachable
+2027-01-02T09:42:06.632Z	Walleye Capital (Internships)	empty
+2027-01-02T09:42:06.632Z	Weiss Asset Management	reachable
+2027-01-02T09:42:06.632Z	Man Group	reachable
+2027-01-02T09:42:06.632Z	Winton	reachable
+2027-01-02T09:42:06.632Z	XTX Markets	reachable
+2027-01-02T09:42:06.632Z	Capstone Investment Advisors	reachable
+2027-01-02T09:42:06.632Z	Da Vinci Trading	reachable
+2027-01-02T09:42:06.632Z	Quantbot Technologies	reachable
+2027-01-02T09:42:06.632Z	Atto Trading Technologies	reachable
+2027-01-02T09:42:06.632Z	BlackEdge Capital	reachable
+2027-01-02T09:42:06.632Z	Quadrature Capital	reachable
+2027-01-02T09:42:06.632Z	Acadian Asset Management	reachable
+2027-01-02T09:42:06.632Z	AlphaGrep	reachable
+2027-01-02T09:42:06.632Z	Graviton Research Capital	reachable
+2027-01-02T09:42:06.632Z	BlueCrest Capital Management	slug_gone
+2027-01-02T09:42:06.632Z	Selini Capital	reachable
+2027-01-02T09:42:06.632Z	GSR	reachable
+2027-01-02T09:42:06.632Z	Wintermute	reachable
+2027-01-02T09:42:06.632Z	B2C2	reachable
+2027-01-02T09:42:06.632Z	Galaxy Digital	reachable
+2027-01-02T09:42:06.632Z	FalconX	reachable
+2027-01-02T09:42:06.632Z	Talos	reachable
+2027-01-02T09:42:06.632Z	Pico	reachable
+2027-01-02T09:42:06.632Z	IEX Group	reachable
+2027-01-02T09:42:06.632Z	MarketAxess	empty
+2027-01-02T09:42:06.632Z	Robinhood	reachable
+2027-01-02T09:42:06.632Z	Coinbase	reachable
+2027-01-02T09:42:06.632Z	Kalshi	reachable
+2027-01-02T09:42:06.632Z	Gemini	reachable
+2027-01-02T09:42:06.632Z	PEAK6	unknown
+2027-01-02T09:42:06.632Z	Apex Fintech Solutions (PEAK6)	unknown
+2027-01-02T09:42:06.632Z	G-Research	reachable
+2027-01-02T09:42:06.632Z	Options Clearing Corporation (OCC)	unknown
+2027-01-02T09:42:06.632Z	LSEG	unknown
+2027-01-02T09:42:06.632Z	S&P Global	unknown
+2027-01-02T09:42:06.632Z	FactSet	reachable
+2027-01-02T09:42:06.632Z	Barclays	unknown
+2027-01-02T09:42:06.632Z	Morgan Stanley	unknown
+2027-01-02T09:42:06.632Z	Wells Fargo	unknown
+2027-01-02T09:42:06.632Z	Deutsche Bank	unknown
+2027-01-02T09:42:06.632Z	RBC (Early Talent)	unknown
+2027-01-02T09:42:06.632Z	Mizuho Americas	unknown
+2027-01-02T09:42:06.632Z	Wellington Management (Campus)	unknown
+2027-01-02T09:42:06.632Z	Wellington Management	unknown
+2027-01-02T09:42:06.632Z	PIMCO	unknown
+2027-01-02T09:42:06.632Z	Dimensional Fund Advisors	reachable
+2027-01-02T09:42:06.632Z	Mistral AI	reachable
+2027-01-02T09:42:06.632Z	Character.AI	empty
+2027-01-02T09:42:06.632Z	Reka AI	reachable
+2027-01-02T09:42:06.632Z	Imbue	reachable
+2027-01-02T09:42:06.632Z	Liquid AI	reachable
+2027-01-02T09:42:06.632Z	Magic	slug_gone
+2027-01-02T09:42:06.632Z	World Labs	slug_gone
+2027-01-02T09:42:06.632Z	Skild AI	reachable
+2027-01-02T09:42:06.632Z	1X Technologies	reachable
+2027-01-02T09:42:06.632Z	Agility Robotics	reachable
+2027-01-02T09:42:06.632Z	Nuro	reachable
+2027-01-02T09:42:06.632Z	Motional	reachable
+2027-01-02T09:42:06.632Z	Hebbia	reachable
+2027-01-02T09:42:06.632Z	Abridge	reachable
+2027-01-02T09:42:06.632Z	Recursion	reachable
+2027-01-02T09:42:06.632Z	insitro	reachable
+2027-01-02T09:42:06.632Z	Genesis Molecular AI (fka Genesis Therapeutics)	reachable
+2027-01-02T09:42:06.632Z	Fireworks AI	reachable
+2027-01-02T09:42:06.632Z	Cerebras	reachable
+2027-01-02T09:42:06.632Z	CoreWeave (Europe)	reachable
+2027-01-02T09:42:06.632Z	Weights & Biases (CoreWeave)	slug_gone
+2027-01-02T09:42:06.632Z	Anyscale	reachable
+2027-01-02T09:42:06.632Z	Weaviate	reachable
+2027-01-02T09:42:06.632Z	Chroma	slug_gone
+2027-01-02T09:42:06.632Z	Writer	reachable
+2027-01-02T09:42:06.632Z	Jasper	empty
+2027-01-02T09:42:06.632Z	Descript	reachable
+2027-01-02T09:42:06.632Z	Notion	reachable
+2027-01-02T09:42:06.632Z	Duolingo	reachable
+2027-01-02T09:42:06.632Z	Pinterest	reachable
+2027-01-02T09:42:06.632Z	Airbnb	reachable
+2027-01-02T09:42:06.632Z	Lyft	reachable
+2027-01-02T09:42:06.632Z	Instacart	reachable
+2027-01-02T09:42:06.632Z	Stripe	reachable
+2027-01-02T09:42:06.632Z	Brex	reachable
+2027-01-02T09:42:06.632Z	Plaid	reachable
+2027-01-02T09:42:06.632Z	Roblox	reachable
+2027-01-02T09:42:06.632Z	Snap	unknown
+2027-01-02T09:42:06.632Z	Samsara	reachable
+2027-01-02T09:42:06.632Z	Adobe	unknown
+2027-01-02T09:42:06.632Z	Databricks	reachable
+2027-01-02T09:42:06.632Z	Runway	reachable
+2027-01-02T09:42:06.632Z	Pika	reachable
+2027-01-02T09:42:06.632Z	Luma AI	reachable
+2027-01-02T09:42:06.632Z	Black Forest Labs	reachable
+2027-01-02T09:42:06.632Z	Midjourney	reachable
+2027-01-02T09:42:06.632Z	Snorkel AI	reachable
+2027-01-02T09:42:06.632Z	Labelbox	reachable
+2027-01-02T09:42:06.632Z	Handshake (incl. Handshake AI)	reachable
+2027-01-02T09:42:06.632Z	Ambience Healthcare	reachable
+2027-01-02T09:42:06.632Z	AssemblyAI	reachable
+2027-01-02T09:42:06.632Z	HeyGen	reachable
+2027-01-02T09:42:06.632Z	Ideogram	reachable
+2027-01-02T09:42:06.632Z	Hedra	reachable
+2027-01-02T09:42:06.632Z	Tavus	reachable
+2027-01-02T09:42:06.632Z	Factory	reachable
+2027-01-02T09:42:06.632Z	Sourcegraph	reachable
+2027-01-02T09:42:06.632Z	MatX	reachable
+2027-01-02T09:42:06.632Z	Tenstorrent	reachable
+2027-01-02T09:42:06.632Z	Unstructured	reachable
+2027-01-02T09:42:06.632Z	Goodfire	reachable
+2027-01-02T09:42:06.632Z	Apollo Research	reachable
+2027-01-02T09:42:06.632Z	Ai2 (Allen Institute for AI)	reachable
+2027-01-02T09:42:06.632Z	Generate Biomedicines	reachable
+2027-01-02T09:42:06.632Z	Xaira Therapeutics	reachable
+2027-01-02T09:42:06.632Z	Formation Bio	empty
+2027-01-02T09:42:06.632Z	PathAI	reachable
+2027-01-02T09:42:06.632Z	Apptronik	reachable
+2027-01-02T09:42:06.632Z	Zipline	reachable
+2027-01-02T09:42:06.632Z	Kodiak	reachable
+2027-01-02T09:42:06.632Z	Waabi	reachable
+2027-01-02T09:42:06.632Z	Stack AV	reachable
+2027-01-02T09:42:06.632Z	May Mobility	reachable
+2027-01-02T09:42:06.632Z	Toyota Research Institute	reachable
+2027-01-02T09:42:06.632Z	Samsung Research America	reachable
+2027-01-02T09:42:06.632Z	Samsung Research America (Internships)	reachable
+2027-01-02T09:42:06.632Z	QuantCo	reachable
+2027-01-02T09:42:06.632Z	Collaborative Robotics	reachable
+2027-01-02T09:42:06.632Z	Datadog	reachable
+2027-01-02T09:42:06.632Z	MongoDB	reachable
+2027-01-02T09:42:06.632Z	Workday (Early Career)	unknown
+2027-01-02T09:42:06.632Z	Autodesk	reachable
+2027-01-02T09:42:06.632Z	Autodesk (University)	empty
+2027-01-02T09:42:06.632Z	Kensho (S&P Global)	unknown
+2027-01-02T09:42:06.632Z	Inflection AI	reachable
+2027-01-02T09:42:06.632Z	Zyphra	reachable
+2027-01-02T09:42:06.632Z	Gamma	reachable
+2027-01-02T09:42:06.632Z	Turing	reachable
+2027-01-02T09:42:06.632Z	Invisible Technologies	reachable
+2027-01-02T09:42:06.632Z	Surge AI	reachable
+2027-01-02T09:42:06.632Z	Cresta	reachable
+2027-01-02T09:42:06.632Z	Observe.AI	reachable
+2027-01-02T09:42:06.632Z	Gong	reachable
+2027-01-02T09:42:06.632Z	Rogo	reachable
+2027-01-02T09:42:06.632Z	Dyna Robotics	reachable
+2027-01-02T09:42:06.632Z	The Bot Company	reachable
+2027-01-02T09:42:06.632Z	Formic	reachable
+2027-01-02T09:42:06.632Z	Locus Robotics	reachable
+2027-01-02T09:42:06.632Z	Torc Robotics	reachable
+2027-01-02T09:42:06.632Z	RAI Institute	empty
+2027-01-02T09:42:06.632Z	Pony.ai	reachable
+2027-01-02T09:42:06.632Z	Gatik	reachable
+2027-01-02T09:42:06.632Z	National Life Group - Interns	reachable
+2027-01-02T09:42:06.632Z	Ardian	unknown
+2027-01-02T09:42:06.632Z	Cystic Fibrosis Foundation	reachable
